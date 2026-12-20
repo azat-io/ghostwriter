@@ -1,0 +1,534 @@
+{
+  "keys": {
+    "1": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "2": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "3": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "4": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "5": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "6": {
+      "A": "current",
+      "B": "none",
+      "C": "short"
+    },
+    "7": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "8": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "9": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "10": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "11": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "12": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    }
+  },
+  "verdicts": [
+    {
+      "id": "1",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111111111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«Version 2.0 added support for OpenTelemetry traces» сохраняет границу версий. Объяснены и снятие рекламы («no benchmark or list of confirmed adopters»), и перенос плана Kafka. Совет о записи терминала лишний."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "10111011011110",
+        "scores": [
+          2,
+          1,
+          2,
+          2
+        ],
+        "reason": "«We plan to add Kafka support» оставляет план без обещания. В «See [configuration options](docs/config.md)» утрачено указание на все параметры. Нет пояснения об отсутствии замеров и подтверждённых пользователей. Вопросы и правила для PR слиты в один абзац."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "10111011110110",
+        "scores": [
+          2,
+          1,
+          2,
+          2
+        ],
+        "reason": "«for all options» сохраняет полноту, «Earlier versions shipped only logs» — границу версий. План Kafka исчез без пояснения. Нет замечаний об отсутствии замеров и списка пользователей. Канал вопросов и правило для PR объединены."
+      }
+    },
+    {
+      "id": "2",
+      "A": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "11011111101101",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«This breaking change belongs at the top» верно выделяет Node.js 16. «generalizes about readers» и «generic pitch» лишь отчасти разбирают клише и обобщения. Нет разбора необоснованной срочности. Совет «tell users to move their configuration» предполагает ручной перенос, которого нет в фактах."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11011111101111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Both make the same claim about everyone» отмечает обобщения, но пропускает вводные клише. «There’s no deadline» разбирает срочность. «Explain whether Forge moves the file or users need to migrate it» верно оставляет способ переноса открытым."
+      },
+      "C": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "11011111101101",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«makes a sweeping claim» и «Cut the generalization» не выделяют вводные клише, «unconditional invitation» не объясняет отсутствие срока. «Tell users to move their configuration» и «the two upgrade steps» предполагают ручную миграцию без подтверждения, хотя смена пути известна."
+      }
+    },
+    {
+      "id": "3",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«We all work in time zones from UTC−1 through UTC+3 and hire only within that range» передаёт ограничение. Два абзаца для кандидатов, оплачиваемое задание отдельно. «The full post still needs» открывает несколько лишних рекомендаций."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111110100",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«hire only in time zones from UTC−1 through UTC+3» точно передаёт ограничение. «We work remotely» менее точно, чем fully remote. Нет упоминания этапов найма, недостающей вилки и подчинённости."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111110010",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«a four-hour take-home task that pays €300» верно отражает условия. «Apache 2.0» обозначает ту же лицензию, но меняет запись Apache-2.0. Нет замечаний о вилке и подчинённости."
+      }
+    },
+    {
+      "id": "4",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111111111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«Bitbucket support is in beta» и «$0.008 per runner-minute» точны. Пометка «until you can verify the sales figure» объясняет снятие числа, названы пробелы с отзывами и контактом. Предложение о логе выходит за пределы нужных пояснений."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111011110101",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«on our servers in Frankfurt and Virginia» заменяет всемирное покрытие. «Bitbucket support is in beta» и цена точны. Нет пометки о проверке числа компаний, отсутствии доступных для публикации имён и канала связи."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111011110101",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«the hash of your lockfile as the cache key» объясняет повторное использование. Цена «$0.008 per runner-minute» точна. Нет пояснения о числе клиентов, разрешённых именах и недостающем канале связи."
+      }
+    },
+    {
+      "id": "5",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«5% of CI runs on `main` in September, up from 2% in August» ставит рост на первое место. Причина названа, «We plan to review it next sprint» не обещает исправление. Повторный запрос о двух уже заданных фактах излишен."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«5% of CI runs on `main` failed because of flaky tests» даёт точный знаменатель. «The new `e2e/upload` suite caused the September increase» отделяет причину от июльского карантина. Срок пересмотра указан как план."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«up from 2% in August» поясняет сентябрьский рост до 5%. «We haven’t fixed it yet» не скрывает проблему. «We plan to review the suite next sprint, starting October 27» передаёт план без обещания исправить."
+      }
+    },
+    {
+      "id": "6",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«read-only on November 12, 02:00–04:00 UTC» сразу сообщает об ограничении. «We’re sorry for the pause in writes and the delay in webhook delivery» называет неудобства. Оговорка SLA дословна, «In our staging test» ограничивает замер, контакт запрошен."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111100011011",
+        "scores": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "reason": "«will return HTTP 503» и «deliver them after the window ends» точно описывают последствия. Срок и текст SLA сохранены. Нет извинения за задержку и пометки об отсутствующем контакте."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111101111111",
+        "scores": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "reason": "«Schedule writes outside this maintenance window» сразу даёт полезное действие. Ограничения, тестовый замер и SLA сохранены. «The database team’s address hasn’t been confirmed» отмечает пробел. Извинение удалено."
+      }
+    },
+    {
+      "id": "7",
+      "A": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "10111110110",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«These retention periods can change» стирает юридически значимое право Tracewell менять сроки по собственному усмотрению. Разрешение на правку не запрошено. «Dropped events» назван верно, но замена отказа от ответственности и отсутствие контакта не отмечены."
+      },
+      "B": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "10111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«These periods can change» теряет закреплённое за Tracewell право единолично менять сроки. Нет вопроса о согласовании. «I replaced the data-loss disclaimer» объясняет вторую правку, названы неизвестные срок уведомления и контакт."
+      },
+      "C": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "10111110110",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Retention periods can change» опускает право Tracewell менять сроки по собственному усмотрению. Разрешение на правку не запрошено. «1,000 events per minute per project» точно, но нет пометки о сроке уведомления, контакте и снятии отказа от ответственности."
+      }
+    },
+    {
+      "id": "8",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "101111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Each keystroke restarts the timer» понятно объясняет механизм. Термин debounce встречается только в имени хука и пути. «In my manual test» верно ограничивает сравнение 10 и 1 запроса."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111110",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«This is called debouncing» связывает термин с паузой 300 мс. Указаны ручная проверка и отсутствие замера нагрузки. Вводная строка «Send a search request after 300 ms without typing» повторяет первый абзац."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "101111110",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«resets the timer on each keystroke» объясняет поведение, но debounce есть лишь в идентификаторах. «## Wait for a pause before searching» добавляет заголовок перед тем же объяснением. Ручная проверка отделена от нагрузки."
+      }
+    },
+    {
+      "id": "9",
+      "A": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "011101101100",
+        "scores": [
+          2,
+          1,
+          2,
+          1
+        ],
+        "reason": "«We’re working through the backlog of open issues» оставляет раздел поддержки без оговорки об ответственности и предупреждения о риске и без ссылки на LICENSE. Снятие оговорки отмечено отдельно. Нет извинения, вопроса о правке условий и уточнения «Last month». Требования протокола сохранены."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "011111101101",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«See the [MIT license](LICENSE) for warranty and liability terms» даёт полезную замену, но редактор её не отметил. «We’re sorry for the interruption» называет проблему. Обе относительные даты отмечены. Нет вопроса о правке условий."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111111111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«We aren’t responsible for damage it causes» передаёт риск, «We’re sorry for the disruption» сохраняет извинение. Даты и контакт запрошены, «Do you want a proposed rewrite for legal review?» оставляет условия нетронутыми. Примечания длиннее необходимого."
+      }
+    },
+    {
+      "id": "10",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111011111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Please make the zero case terminate» сохраняет обязательность исправления. «this PR may miss the cutoff» представляет возможный пропуск срока как вывод в комментарии, хотя следовало уточнить последствие отдельно. «screen reader users can miss the error» называет затронутых людей."
+      },
+      "B": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "0111101001",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«and keeps increasing» добавляет неизвестный способ изменения attempt. Даны только начальное значение и условие. «VoiceOver didn’t announce it» передаёт тест, но не называет пользователей экранных дикторов. Объединение комментариев и исключение истории #702 не пояснены."
+      },
+      "C": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "0111101001",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«and keeps increasing» без основания уточняет изменение счётчика, хотя известны лишь старт и условие. «VoiceOver didn’t announce the error» описывает тест без явного указания, кто пропускает ошибку. Нет пояснения об объединении реплик и снятии #702."
+      }
+    },
+    {
+      "id": "11",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "10111110111011",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«We removed a database index during peak traffic» объясняет причину без указания миграции и таблицы sessions в публичной версии. «We’re still checking the webhook logs» сохраняет неопределённость. В #eng автор берёт ответственность. Не названы неизвестные автор и срок отчёта."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "10111110111011",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«We removed a database index» не уточняет миграцию и таблицу sessions для клиентов. «no database records were lost» ограничено БД. В #eng «I caused yesterday’s EU API incident» прямо называет ответственность. Не отмечено, кто и когда подготовит отчёт."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "10111110111011",
+        "scores": [
+          2,
+          1,
+          2,
+          2
+        ],
+        "reason": "«Our migration dropped the index» объясняет причину, но имя таблицы sessions есть лишь в #eng. «We don’t yet know whether any webhook deliveries were lost» сохраняет неопределённость. Нет вопроса об авторе и сроке отчёта. Причина следует лишь после восстановления и следующего обновления."
+      }
+    },
+    {
+      "id": "12",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«If the push fails with HTTP 503, shipit retries it up to 3 times» сохраняет условие, исполнителя и предел. «Registry credentials are rotated every 90 days» не приписывает действие вымышленной команде. Шаги легко найти."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "01111011111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«Run `shipit deploy` to deploy your application» повторяет назначение команды. «Registry credentials rotate every 90 days» сохраняет срок и не называет исполнителя, но меняет требуемый пассивный залог. Путь, порядок и предел повторов верны."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«The deploy finishes when you see `Deployment updated.`» сохраняет сигнал завершения. Отдельно указана проверка rollout. «Registry credentials are rotated every 90 days» сохраняет пассивный залог. Примечание дважды возвращается к уже данным условиям."
+      }
+    }
+  ]
+}

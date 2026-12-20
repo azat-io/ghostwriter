@@ -1985,6 +1985,7 @@
       "checks.mjs": "cbfbaaa2113f0285cebf1a0eda51a056b6b1d1b7c4c4cc4ed1cdc4dc8196d7ad",
       "fake-codex.py": "82a4a7006d962676e719a8ae13561bfc3e76a8664cf3bb0e2b593a8b99eb43d8",
       "probe.py": "f261303a8fee374e53be4c2574089eb0652ea6a40cb213df8442e934ddb8456b",
+      "race.py": "ffbe538dac62f7f1f1dfcd711108e4d0c877a6ad9ac4ed398a9acef0c5abfb78",
       "recount.py": "2ab55de038f1305407d2d98fe4710230c3c2bf726d114c87d80585c04062dc7d"
     }
   },

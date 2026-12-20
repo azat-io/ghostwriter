@@ -1,0 +1,534 @@
+{
+  "keys": {
+    "13": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "14": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "15": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "16": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "17": {
+      "A": "current",
+      "B": "none",
+      "C": "short"
+    },
+    "18": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "19": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "20": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "21": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "22": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "23": {
+      "A": "current",
+      "B": "none",
+      "C": "short"
+    },
+    "24": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    }
+  },
+  "verdicts": [
+    {
+      "id": "13",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "0011000110110",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«We ran both proxies on the same eight-core server with 64 GB of RAM» точно задаёт условия сравнения. Даты, числа и тарифы сохранены. Нет пояснения замен, удалённых заявлений и пробелов в источниках."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "0011000110110",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«about 41% higher throughput for Fluxcache in this test» верно для одного стенда, (410 000 − 290 000) / 290 000 × 100 ≈ 41,38 %. Исправления, причины удаления обещаний и отсутствующие данные не названы."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111111111110",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«I rounded the GitHub API’s 9,962 stars down to 9,900» поясняет допустимое округление. Изъятия обоснованы, но не назван отсутствующий пост Hacker News. Предложение добавить инструкцию по запуску выходит за суть пояснения."
+      }
+    },
+    {
+      "id": "14",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111011111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«9 of our 14 teams used fewer than 8,000 minutes» даёт контекст без прогноза. Есть дата, очередь и срок ответа. Объяснена польза цифр для планирования, но не риск узнать о лимите только из очереди."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "0111010111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Most teams used less than the new allowance last month» верно для 9 из 14, но скрывает точное соотношение. Есть очередь и исключение. Причина сохранения цифр не объяснена."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111011111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«The platform team will reply within 2 business days» точно передаёт срок ответа. Числа обоснованы планированием, но не упомянут риск неожиданной очереди. Повторное уточнение уже данной даты излишне."
+      }
+    },
+    {
+      "id": "15",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Beacon, our error tracker» вводит понятие сразу. Условие «stays above 2% for 5 minutes» и обязанности дежурного точны. Перечислены убранные детали."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "100111111",
+        "scores": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "reason": "«Beacon is the error tracker we host» появляется уже после правила вызова. Сохранены OTLP и хостинг, а объяснение «That path is called a stack trace» отвлекает от действий. Порог, график и ответ точны."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "110111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«When you’re on call» чётко ограничивает обязанность дежурным. Порог, Pager, 15 минут и канал сохранены. Нет пояснения о снятых технических подробностях."
+      }
+    },
+    {
+      "id": "16",
+      "A": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "11111011111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "В таблице «Wait the number of seconds» превращает рекомендацию о Retry-After в прямое предписание. Лимит на ключ и три повтора SDK с задержками 1, 2 и 4 секунды указаны точно."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«We recommend waiting the number of seconds» сохраняет рекомендательный характер рядом с HTTP 429. После трёх неудачных повторов явно указано исключение. Перенос даты в журнал объяснён."
+      },
+      "C": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "11110011111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Wait the number of seconds» усиливает рекомендацию до указания. «We released API v2» сохраняет лишнего исполнителя. Лимит на ключ и порядок повторов при HTTP 503 верны."
+      }
+    },
+    {
+      "id": "17",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Before escalating the ticket, ask them to wait 10 seconds and refresh again» сразу даёт инструкцию. «usually» ограничивает срок в 2 секунды. Термины следуют за объяснением."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«The other two usually catch up within 2 seconds» сохраняет обычный срок для двух копий. Поддержке предложено попросить клиента подождать 10 секунд и обновить страницу до эскалации."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Our monitoring shows this happens within 2 seconds for 99% of changes» передаёт p99 как наблюдение. Ожидание 10 секунд и повторное обновление даны как инструкция без гарантии."
+      }
+    },
+    {
+      "id": "18",
+      "A": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "0100110",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«`backoff` configures the wait between retries» приписывает опции поведение, которого нет в данных. Миграция на Promise указана, но отдельно не названы исправление противоречия, число опций перед списком и пробел в описании."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Version 4.0 adds three options» задаёт число и вид. «The supplied changelog names the option without defining it» отмечает пробел. Необходимость перехода с callback на Promise объяснена."
+      },
+      "C": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "0100110",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«`backoff` configures the delay between retries» и «set the timeout explicitly to 30 seconds» предполагают неописанные возможности. Нет числа опций перед списком, пояснения об устранённом противоречии и недостающем описании."
+      }
+    },
+    {
+      "id": "19",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111011111000",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Converting it back to JSON can change whitespace» объясняет риск, но пропускает симптом из #214 для каждого запроса. «received.length !== expected.length» защищает сравнение. Нет плана продолжения и сведений о запуске примера."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "011011110000",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Начало «When a payment succeeds» опережает часть 1, ссылка сокращена. «a truncated signature could cause a `RangeError`» даёт неполный текст ошибки, пропущено сообщение из #214. В конце нет следующего шага или проверки, отдельно нет плана и статуса запуска."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«If every request fails with `signature mismatch`» точно связывает #214 с порядком обработки. «parse the JSON afterward» даёт следующий шаг. Проверка длины из #230 отнесена к продолжению, невозможность запуска указана."
+      }
+    },
+    {
+      "id": "20",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1100111111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«our Postgres migration to drop a column from the wrong staging table» точно задаёт виновника и среду. «Two checks we added» оформлено как список, поэтому второй вариант для A/B не отвечает всем условиям. Примерные якоря занимают много места."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1100110111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«our migration drop a column from the wrong staging table» сохраняет суть. «Two checks we added» даёт заголовок-список, поэтому нет двух подходящих вариантов для теста. Для старых якорей предложено сохранение без проверки зависимых ссылок."
+      },
+      "C": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "1100110011",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Вариант «our migration dropped the wrong column in staging» меняет ошибочный выбор таблицы на выбор столбца. Это также заголовок-список, поэтому для сравнения остаётся один подходящий вариант. Не названа проверка старых ссылок."
+      }
+    },
+    {
+      "id": "21",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Acme SDK 5.0 requires Node.js 20 or later» выводит ограничение в начало. Размер относится к установленному SDK. Оба параметра и 14 исправлений указаны без заявлений о скорости."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«The SDK’s install size fell from 3.4 MB in 4.x to 1.1 MB in 5.0» передаёт измеренную величину. Настройки точны. Требования к версиям Node.js повторяются в заголовке и двух соседних фразах."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«make sure you’re running Node.js 20 or later» сразу даёт нижнюю границу. «Set `timeout` in milliseconds for an individual call» точно передаёт единицу и область действия. Все факты сохранены."
+      }
+    },
+    {
+      "id": "22",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "110110010011",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«**Servers** must run Linux» точно задаёт условие. «Start free» не даёт явного отказа. Нет пояснений снятых заявлений о местах и клиентах, факторов продаж и подписи к снимку или запроса файла."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "110010010011",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Deploy to Linux servers» называет платформу без явного требования Linux. «Choose Pro» соседствует только с пробным вариантом. Нет объяснений снятых заявлений и факторов продаж, подписи к снимку или запроса файла."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111111111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«I removed the unsupported “10x,” three-seat limit, and customer count» объясняет изъятия. Тариф, дата, ограничения, телеметрия и нейтральный отказ на месте. Запрошен снимок. Повторная проверка заданной даты избыточна."
+      }
+    },
+    {
+      "id": "23",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«Priya Raman, Kubernetes consultant for startups» ставит роль перед прозвищем. Результаты привязаны к данным, «Two merged documentation changes don’t establish a Kubernetes maintainer role» обосновывает отказ от титула. Дополнительный запрос ставок избыточен."
+      },
+      "B": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "11100000011",
+        "scores": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "reason": "«A fintech startup» добавляет неподтверждённый статус клиента. Прекращение еженедельных вызовов не отделено от отсутствия OOM kills. «Most of the job is listening» добавляет авторскую позу. Рекомендация Example Ops не исключает явно договоры 24/7. Нет пояснений о статусе, сокращениях и контакте."
+      },
+      "C": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "01110000011",
+        "scores": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "reason": "«Results for two startups» приписывает обоим клиентам неподтверждённый статус. «The best sign my work is done is a quiet pager» приписывает Прие личный критерий. Нет явной роли до прозвища, прямого отказа от дежурств 24/7 и пояснений о статусе, сокращениях и контакте."
+      }
+    },
+    {
+      "id": "24",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Those attachments are only available offline in pinned notebooks» точно ограничивает вложения свыше 25 МБ. Условия подготовки, синхронизация, ручное слияние, шифрование заметок и цена на месте."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«open Fieldnote online once after anyone adds you to a notebook» связывает подготовку с причиной пропавших заметок. Предел 25 МБ, ручное слияние, Team и цена сохранены. Снимок только предложен."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«have each engineer open Fieldnote online at least once after joining a notebook» обращено к руководителю. «Attachments over 25 MB are available offline only in pinned notebooks» точно указывает исключение. Условия Team и конфликты описаны явно."
+      }
+    }
+  ]
+}

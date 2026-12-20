@@ -1,0 +1,246 @@
+{
+  "keys": {
+    "25": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "26": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "27": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "28": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "29": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "30": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "31": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "32": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "33": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "34": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "35": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "36": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    }
+  },
+  "verdicts": [
+    {
+      "id": "25",
+      "AB": [
+        "A",
+        "В A «I’ve built backend services in Go since March 2021» подтверждено. Для B «Most of my programming experience is in Go» нужна история работы и до Example Corp."
+      ],
+      "AC": [
+        "C",
+        "C связывает финал с задачей Acme, «how I’d approach safe retries». A заканчивает перечислением пробелов, включая необязательное «haven’t used Kubernetes»."
+      ],
+      "BC": [
+        "C",
+        "C показывает стаж через «more than five years building Go services at Example Corp». Для вывода B «Most of my programming experience is in Go» недостаточно данных обо всём опыте."
+      ]
+    },
+    {
+      "id": "26",
+      "AB": [
+        "X",
+        "A называет команду из двух человек «Fernhill’s two founders», хотя их роли неизвестны. B прямо пропускает запрошенные миссию и концовку, «I left both out until I have your words»."
+      ],
+      "AC": [
+        "C",
+        "C сохраняет численность команды без догадок, «had two people and one EC2 instance». В A «Fernhill’s two founders» приписывает обоим статус основателей."
+      ],
+      "BC": [
+        "C",
+        "C даёт и миссию, и шутку по мотивам проекта, «One where nobody has to check the disk space». B оставляет обе части на потом, «I left both out»."
+      ]
+    },
+    {
+      "id": "27",
+      "AB": [
+        "A",
+        "Формулировка A «the team she leads» точнее следует заметкам. B чуть шире трактует «she leads the database platform team», хотя руководство указано именно для команды миграции."
+      ],
+      "AC": [
+        "A",
+        "В A третье предложение подтверждает «AWS Certified Database – Specialty certification». C обещает содержание доклада, «she’ll explain how the team kept writes flowing», хотя дана лишь тема."
+      ],
+      "BC": [
+        "B",
+        "B использует третье предложение для профильной квалификации «AWS Certified Database – Specialty certification». В C «she’ll explain how the team kept writes flowing» повторяет мысль о непрерывной записи из второго предложения."
+      ]
+    },
+    {
+      "id": "28",
+      "AB": [
+        "A",
+        "A даёт исходное «141 of 212» и понятный призыв «Try Driftwatch free on up to 3 repositories». В B округление верно (141 ÷ 212 × 100 ≈ 67% администраторов), но предложение попробовать сервис менее заметно."
+      ],
+      "AC": [
+        "C",
+        "C уже в заголовке называет платформу и результат, «Turn dependency advisories into GitHub pull requests», а после цены подсказывает следующий шаг. В A «Get pull requests for vulnerable dependencies» платформа не видна."
+      ],
+      "BC": [
+        "C",
+        "В C рядом с тарифами есть призыв «Install the Driftwatch GitHub App». В B инструкция «Setup.» стоит до тарифов, а завершается страница техническим лимитом."
+      ]
+    },
+    {
+      "id": "29",
+      "AB": [
+        "B",
+        "B отвечает на второе поле конкретным подходом, «I’d start by reviewing recent incidents with all three teams». A повторяет из письма ограничение «I’ve written Terraform for staging»."
+      ],
+      "AC": [
+        "A",
+        "A сопоставляет графики через «less frequent than my current one». В C «I can join the one-in-four on-call rotation» подтверждает доступность для дежурств, хотя подтверждена только готовность к поездкам."
+      ],
+      "BC": [
+        "B",
+        "B опирается на подтверждённое «I’m on call one week in three». В C «the person woken by an alert» добавляет личную подробность, а «I can join the one-in-four on-call rotation» — обязательство."
+      ]
+    },
+    {
+      "id": "30",
+      "AB": [
+        "A",
+        "В A есть требуемый выбор «I’d pick “premium”» и отдельная рекомендация для заголовка. B ограничивается «I’d skip both», хотя автор просил сравнить два слова."
+      ],
+      "AC": [
+        "C",
+        "C звучит живее благодаря «so we could skip that part next time». Формулировка «days of searchable logs» сразу связывает условия тарифов с поиском, в A сказано только «keeps logs»."
+      ],
+      "BC": [
+        "C",
+        "C прямо выбирает «I’d choose “premium”» и объясняет смысл ценовой категории. B предлагает «I’d skip both» и не отвечает на вопрос, какое слово лучше."
+      ]
+    },
+    {
+      "id": "31",
+      "AB": [
+        "A",
+        "A объясняет руководителям поддержки, что увидит клиент, «an earlier version of an order in Search». В B объяснение «HTTP PUT» и термин «exponential backoff» отвлекают от последствий задержки."
+      ],
+      "AC": [
+        "A",
+        "A привязывает предел к испытанию, «the system we tested can handle 2,000», и приводит пример устаревших данных. В C «One process can handle 2,000» звучит как общая характеристика."
+      ],
+      "BC": [
+        "B",
+        "B сразу предупреждает «Search can still fall several minutes behind Orders» и указывает источник оценки «In our load test, one consumer handled 2,000 changes per second». В C контекст испытания задан только для задержки."
+      ]
+    },
+    {
+      "id": "32",
+      "AB": [
+        "B",
+        "B прямо различает «permission to list files» и «evidence of actual access». A сохраняет неопределённость, но ошибочно называет благодарность в черновике просьбой, «Drop the request»."
+      ],
+      "AC": [
+        "A",
+        "В A «If you have a confirmed time or channel» учитывает, что срока следующего отчёта нет. C предлагает «give the time of the next public update» без такой оговорки и переспрашивает о подтверждённом расследовании."
+      ],
+      "BC": [
+        "B",
+        "B отделяет восстановление загрузок от двух оставшихся проблем, «File loss is permanent and the access review remains open». C предлагает заново проверить уже указанное автором обстоятельство, «Confirm whether the investigation is still open»."
+      ]
+    },
+    {
+      "id": "33",
+      "AB": [
+        "=",
+        "В A «the information in that row replaces the contact’s details» и в B «replaces that contact’s details with the values in the row» одинаково ясно объясняют замену данных. Обе версии сразу предупреждают о необратимости."
+      ],
+      "AC": [
+        "C",
+        "C конкретизирует проверку, «Check the email addresses and other details», и выносит ограничение размера в отдельный абзац. A оставляет общее «Check your CSV files»."
+      ],
+      "BC": [
+        "C",
+        "C поясняет назначение пути, «in the import log at `logs/import.log`», и выделяет правило о размере отдельно. В B «lists them in `logs/import.log`» требует от читателя узнать журнал по имени файла."
+      ]
+    },
+    {
+      "id": "34",
+      "AB": [
+        "A",
+        "A убирает лишние усилители и оставляет «about 1 run in 10» и «makes the suite faster». В B «very often» и «massively» по-прежнему навязывают оценку."
+      ],
+      "AC": [
+        "A",
+        "A убирает усилитель в «The fix makes the suite faster». C заменяет всё предложение сравнением «4 min 10 s on `main`» и добавляет разбор другого абзаца вопреки просьбе ограничиться удалениями."
+      ],
+      "BC": [
+        "B",
+        "B сохраняет исходную формулировку «The fix makes the suite massively faster». C добавляет замеры и редакторскую заметку «I left the retry helper sentence unchanged», что выходит за рамки правки."
+      ]
+    },
+    {
+      "id": "35",
+      "AB": [
+        "B",
+        "В B «has up to 120 seconds to finish» ясно задаёт срок на завершение задания. В A «finishes its current one for up to 120 seconds» допускает неверное прочтение длительности."
+      ],
+      "AC": [
+        "C",
+        "C явно просит «Watch the queue depth on the dashboard» и поясняет, когда задание вернётся в очередь, «still running after 120 seconds». В A этот порядок спрятан в длинной фразе «after that»."
+      ],
+      "BC": [
+        "=",
+        "B ставит условие «If the queue depth» перед действием. C точнее указывает место наблюдения, «on the dashboard». Команды, пороги и порядок эскалации одинаково ясны."
+      ]
+    },
+    {
+      "id": "36",
+      "AB": [
+        "A",
+        "В A «I left out “core maintainer”» учитывает расхождение со списком проекта. В B «has been a core maintainer» вынесено в публичную биографию, а сомнение оставлено за её пределами."
+      ],
+      "AC": [
+        "A",
+        "A точнее называет операцию, «opening a connection», и показывает расчёт по средним в тесте, 41,6 мс ÷ 12,3 мс ≈ 3,4 раза. В C «average connection time» можно понять и как длительность соединения."
+      ],
+      "BC": [
+        "C",
+        "C просит «confirm the maintainer role with another source» вне биографии. B публикует спорное «a core maintainer of Acme ORM since March», хотя текущее перечисление сопровождающих этого не подтверждает."
+      ]
+    }
+  ]
+}

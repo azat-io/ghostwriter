@@ -1,0 +1,246 @@
+{
+  "keys": {
+    "1": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "2": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "3": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "4": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "5": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "6": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "7": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "8": {
+      "A": "current",
+      "B": "none",
+      "C": "short"
+    },
+    "9": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "10": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "11": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "12": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    }
+  },
+  "verdicts": [
+    {
+      "id": "1",
+      "AB": [
+        "B",
+        "Оба кратко описывают CLI. B ещё сохраняет для автора важное условие «the `make e2e` step before opening a PR» и предлагает перенести его в раздел для участников. У A оно исчезает без пояснения."
+      ],
+      "AC": [
+        "C",
+        "При одинаково точном описании приёмников и трассировок C сразу указывает, что это «an open-source Rust CLI». У A только «a Rust CLI»."
+      ],
+      "BC": [
+        "B",
+        "Вступления одинаково точны. Для редакторской задачи полезно, что B отдельно сохраняет подсказку «error: failed to open /var/log/app.log (os error 13)» и условие «before opening a PR», которые C молча убирает."
+      ]
+    },
+    {
+      "id": "2",
+      "AB": [
+        "B",
+        "Оба разбирают цитаты и предлагают исправления. B начинает с критичного для обновления «drops support for Node.js 16» и рядом уточняет «Don’t assume renaming the file is sufficient». A сначала обсуждает отсутствие заголовка."
+      ],
+      "AC": [
+        "C",
+        "Оба выявляют неподтверждённый выигрыш в скорости. C прямо предлагает сравнить сборки «with and without a populated cache» и объединяет повторяющиеся обобщения в один пункт «Cut both lines»."
+      ],
+      "BC": [
+        "C",
+        "Оба ставят несовместимость первой. C разбирает две одинаковые по смыслу фразы вместе, а для проверки ускорения задаёт условие «with and without a populated cache». У B замечания об обобщениях разнесены по пунктам 4 и 8."
+      ]
+    },
+    {
+      "id": "3",
+      "AB": [
+        "A",
+        "A сразу знакомит с командой «We’re six engineers building Tally» и ограничивается двумя короткими абзацами. B после раздела уходит в общий разбор вакансии, включая «who the hire reports to»."
+      ],
+      "AC": [
+        "A",
+        "A передаёт причину «They started Tally because the databases they tried couldn’t keep up with the queries». C пишет «when they ran the metrics pipeline», хотя совпадение по времени с прежней работой не установлено."
+      ],
+      "BC": [
+        "B",
+        "B сохраняет причинную связь «because the databases they tried couldn’t handle the query load». C превращает её в неподтверждённую хронологию «started Tally when they ran the metrics pipeline»."
+      ]
+    },
+    {
+      "id": "4",
+      "AB": [
+        "A",
+        "У A заголовок «Hosted CI runners for GitHub and GitLab» сразу называет продукт и интеграции, а пример цены верен. За 1 000 минут при ставке $0.008 за минуту получается 1 000 × $0.008 = $8 без округления. B дважды называет регионы."
+      ],
+      "AC": [
+        "A",
+        "A прямо называет услугу «Hosted CI runners for GitHub and GitLab» и поясняет цену «$8 for 1,000 runner-minutes» по ставке 1 000 × $0.008 = $8 без округления. C ограничивается ставкой и добавляет длинные заметки для автора."
+      ],
+      "BC": [
+        "B",
+        "B сразу определяет продукт «a hosted CI runner for GitHub and GitLab» и понятно описывает повторное использование кеша. C корректно убирает неподтверждённые цифры, но добавляет к секции сайта вопросы вроде «Can sales confirm what it counted and when?»."
+      ]
+    },
+    {
+      "id": "5",
+      "AB": [
+        "A",
+        "Оба сообщают о сентябрьском росте и сохраняют план проверки. A готов для канала, а B после текста заново спрашивает «Is the suite still unfixed», хотя автор прямо это подтвердил."
+      ],
+      "AC": [
+        "C",
+        "Оба приводят четыре месяца и не обещают исправления. C точнее называет знаменатель и причину «5% of CI runs on `main` failed because of flaky tests». У A оборот «Flaky tests failed 5% of runs» читается тяжелее."
+      ],
+      "BC": [
+        "C",
+        "C чётко отделяет текущую проблему «We haven’t fixed it yet» от плана «We plan to review it next sprint». B сообщает те же факты, затем без необходимости просит перепроверить их словами «is the review still planned»."
+      ]
+    },
+    {
+      "id": "6",
+      "AB": [
+        "A",
+        "Оба сохраняют юридическую фразу и границы окна. У A действия разделены на «Reads», «Writes» и «Webhooks», а метрика «In staging, 95th-percentile write latency fell from 180 ms to 40 ms» точнее и проще для API-клиентов."
+      ],
+      "AC": [
+        "A",
+        "A привязывает «Retry them after 04:00 UTC» к перечисленным запросам с HTTP 503 и сохраняет границы замера «In staging, 95th-percentile write latency». У C совет «retry any failed writes» шире, а замер опущен."
+      ],
+      "BC": [
+        "B",
+        "B даёт однозначное указание «Schedule writes outside this window» и отдельно напоминает проверить условие SLA «before assuming the exclusion applies». C рекомендует «retry any failed writes» без явной привязки к HTTP 503."
+      ]
+    },
+    {
+      "id": "7",
+      "AB": [
+        "B",
+        "Оба сохраняют MUST, строку генератора и предел «larger than 25 MB». B яснее связывает файл с его источником «To change a file under `gen/`, edit its source in `proto/*.proto`» и обходится без редакторского послесловия."
+      ],
+      "AC": [
+        "A",
+        "A даёт навигационные заголовки «### Event ingestion» и «### Exports» и прямо говорит «Tracewell drops events above that limit». C передаёт последствия верно, но ставит жирные подписи вместо заголовков и добавляет длинный список вопросов."
+      ],
+      "BC": [
+        "B",
+        "При точных лимитах, исключениях и обязательном заголовке запроса B удобнее для справки. Есть раздел «### Retention periods» и короткая оговорка «Retention periods may change». У C разделы выделены лишь жирным, а заметки повторяют содержание страницы."
+      ]
+    },
+    {
+      "id": "8",
+      "AB": [
+        "B",
+        "B объясняет механизм новичку «Each keystroke restarts the timer». У A менее удачно присоединено «that delay, called debouncing». Оба ограничивают результат ручным тестом и не заявляют снижения нагрузки."
+      ],
+      "AC": [
+        "C",
+        "C сначала описывает поведение, затем отдельно называет приём «This is called debouncing». У A «that delay, called debouncing» можно принять за название самой задержки. Ручной тест и ссылка на задачу сохранены."
+      ],
+      "BC": [
+        "C",
+        "C объясняет термин «This is called debouncing» и прямо говорит о новом коде «The new `useDebounce(value, 300)` hook». B хорошо объясняет таймер, но не уточняет для новичка, что функция является новым хуком."
+      ]
+    },
+    {
+      "id": "9",
+      "AB": [
+        "B",
+        "A добавляет прогноз «replies may take longer than usual», хотя известен лишь накопившийся список задач. B сохраняет факт и даёт проверяемую ссылку «See [LICENSE](LICENSE) for the library’s warranty and liability terms»."
+      ],
+      "AC": [
+        "C",
+        "C ограничивается известным о поддержке «We’re working through the backlog of issues» и об инциденте «We don’t have details yet». A без данных о сроках ответа добавляет «replies may take longer than usual»."
+      ],
+      "BC": [
+        "B",
+        "Оба сохраняют формулировки протокола и условий. B отсылает к «[LICENSE](LICENSE)» за условиями ответственности, а C повторяет в разделе поддержки «You use this Go client at your own risk» и предлагает ещё одну правку юридического текста."
+      ]
+    },
+    {
+      "id": "10",
+      "AB": [
+        "A",
+        "A ясно требует «the test passing before merge» и отделяет необязательное переименование. B просит лишь «make sure the test finishes» и повторно уточняет уже указанный четверг."
+      ],
+      "AC": [
+        "A",
+        "A прямо сообщает «The 3.2 release branch is cut on Thursday» и предлагает варианты исправления без выбора значения нуля. C выводит из даты дополнительное условие «we’ll need the fix before then to include #731», хотя правила включения изменений в ветку не указаны."
+      ],
+      "BC": [
+        "B",
+        "B точно описывает последствие «screen reader users don’t hear the error when it appears» и сообщает дату отсечения ветки. C добавляет «we’ll need the fix before then to include #731», хотя известен только срок создания ветки."
+      ]
+    },
+    {
+      "id": "11",
+      "AB": [
+        "A",
+        "A признаёт нарушение «I’m sorry I skipped that safeguard» и сохраняет согласованную меру «We’ll add a CI check». B приписывает автору новое личное обещание «I’ll follow the migration window going forward»."
+      ],
+      "AC": [
+        "C",
+        "C точнее ограничивает будущую проверку «block migrations that drop indexes during business hours» и сразу уточняет «We haven’t scheduled that change yet». A в публичной версии пишет шире «block database changes» и оставляет отсутствие даты лишь команде."
+      ],
+      "BC": [
+        "C",
+        "C признаёт ответственность «I caused yesterday’s EU API errors» и сохраняет неопределённость по вебхукам и сроку проверки CI. B дописывает личное обязательство «I’ll follow the migration window going forward», которого автор не давал."
+      ]
+    },
+    {
+      "id": "12",
+      "AB": [
+        "B",
+        "B верно отмечает, что источники «don’t establish that `Deployment updated.` means the rollout has finished», и направляет к `shipit status`. A без проверки утверждает обратное свойство сообщения «alone doesn’t tell you whether the rollout has finished»."
+      ],
+      "AC": [
+        "X",
+        "A утверждает о сообщении «alone doesn’t tell you whether the rollout has finished», хотя его семантика не проверена. C публикует «The deploy finishes when shipit prints `Deployment updated.`» и «Registry credentials are rotated every 90 days» как установленные факты, хотя сам отмечает отсутствие подтверждения."
+      ],
+      "BC": [
+        "B",
+        "B точно ограничивает повторы «If the push fails with HTTP 503, shipit retries it up to three times» и выносит вопросы о ротации и сообщении за пределы инструкции. У C неподтверждённое «Registry credentials are rotated every 90 days» осталось в README."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "keys": {
+    "13": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "14": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "15": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "16": {
+      "A": "current",
+      "B": "none",
+      "C": "short"
+    },
+    "17": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "18": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "19": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "20": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "21": {
+      "A": "current",
+      "B": "none",
+      "C": "short"
+    },
+    "22": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "23": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "24": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    }
+  },
+  "verdicts": [
+    {
+      "id": "13",
+      "AB": [
+        "B",
+        "В B «Enterprise has custom pricing» сразу объясняет тариф. В A «Contact sales for details» повторяет совет из соседней ячейки."
+      ],
+      "AC": [
+        "A",
+        "A сохраняет «9,962 GitHub stars». В C на самой странице стоит «9,900 GitHub stars» без указания, что число округлено."
+      ],
+      "BC": [
+        "B",
+        "B точно передаёт показание API «9,962 GitHub stars». Пояснение после страницы C не исправляет опубликованное «9,900 GitHub stars»."
+      ]
+    },
+    {
+      "id": "14",
+      "AB": [
+        "B",
+        "B сохраняет масштаб причины «raised prices by 40% this year» и сразу даёт контекст по девяти командам. В A осталось лишь «raised prices this year»."
+      ],
+      "AC": [
+        "C",
+        "В C заголовок «CI build minutes drop to 8,000 per team per month on November 1» сразу сообщает новый лимит и дату. В A «CI build limits change November 1» скрывает направление изменения."
+      ],
+      "BC": [
+        "C",
+        "C сразу после лимита объясняет очередь и порядок запроса, а фразой «I kept the figures so teams can check their usage and plan for queued builds» отдельно отвечает на просьбу менеджера. B этот выбор не объясняет."
+      ]
+    },
+    {
+      "id": "15",
+      "AB": [
+        "A",
+        "A объясняет полезное для поддержки действие «groups repeats into a single issue». В B «the steps that led to each error» можно понять как историю действий пользователя, хотя Beacon сравнивает стеки вызовов."
+      ],
+      "AC": [
+        "A",
+        "A оставляет в самой инструкции «groups repeats into a single issue», что помогает разбирать обращения. C выносит группировку только в редакционный комментарий."
+      ],
+      "BC": [
+        "C",
+        "C даёт точное условие «stays above 2% for 5 minutes» и выделяет реакцию на вызов. B добавляет двусмысленное описание стека «the steps that led to each error»."
+      ]
+    },
+    {
+      "id": "16",
+      "AB": [
+        "B",
+        "В B таблица разделяет действия клиента и SDK, а «Wait the number of seconds in the `Retry-After` header» короче и прямее рекомендации в A."
+      ],
+      "AC": [
+        "A",
+        "A оставляет дату релиза в примечании о журнале изменений. В C фраза «We released API v2 on March 3, 2026» попала в раздел о ключах и регионах, где она не помогает интеграции."
+      ],
+      "BC": [
+        "B",
+        "B позволяет найти нужный код в столбце «Response» и сразу увидеть действие. В C «We released API v2 on March 3, 2026» отвлекает от настройки ключей и регионов."
+      ]
+    },
+    {
+      "id": "17",
+      "AB": [
+        "B",
+        "B связывает показатель с наблюдениями «Our production monitoring shows» и ясно отделяет его от правила ожидания. В A «In our app, 99% of changes» не указывает источник замера."
+      ],
+      "AC": [
+        "A",
+        "A описывает сам результат согласования «Once the update reaches all three copies, they show the same address». C определяет термин через «this brief delay», что смещает акцент на длительность задержки."
+      ],
+      "BC": [
+        "B",
+        "B раскрывает p99 как «within 2 seconds 99% of the time» со ссылкой на мониторинг и объясняет совпадение копий. C оставляет только «usually within 2 seconds»."
+      ]
+    },
+    {
+      "id": "18",
+      "AB": [
+        "B",
+        "B явно сообщает «the callback form has been removed». A лишь советует заменить колбэки и предлагает «Set an explicit timeout», хотя возможность такой настройки в фактах не описана."
+      ],
+      "AC": [
+        "C",
+        "C прямо говорит «The callback form is gone» и показывает, как обработать Promise. A не проговаривает удаление и без подтверждения советует «Set an explicit timeout»."
+      ],
+      "BC": [
+        "C",
+        "C сразу даёт разработчику способ перейти на Promise «handle with `await` or `.then()`». B повторяет требование к Node.js и оставляет способ перехода за кадром."
+      ]
+    },
+    {
+      "id": "19",
+      "AB": [
+        "B",
+        "B показывает проверку в рабочем фрагменте маршрута и объясняет порядок «before calling `crypto.timingSafeEqual`». В A проверка длины появляется лишь в «Outline for Part 2»."
+      ],
+      "AC": [
+        "C",
+        "C связывает проверку заголовка с пояснением «32 bytes, or 64 hexadecimal characters» и показывает весь маршрут. A откладывает вычисление подписи до «the next step»."
+      ],
+      "BC": [
+        "C",
+        "C объясняет проверку формата через «32 bytes, or 64 hexadecimal characters in the header» и сохраняет адрес «docs/tutorials/register-webhook.md». В B ссылка «register-webhook.md» зависит от размещения страницы."
+      ]
+    },
+    {
+      "id": "20",
+      "AB": [
+        "A",
+        "A точно ограничивает вывод «Production data was unaffected». B расширяет его до «Production was unaffected», хотя сведений обо всех аспектах работы системы нет."
+      ],
+      "AC": [
+        "A",
+        "A предлагает точный заголовок «Why our v3.2 migration dropped a column from the wrong table in staging». В C «For a shorter title» неверно описывает вариант из 79 знаков при 75 в первом."
+      ],
+      "BC": [
+        "X",
+        "B пишет «Production was unaffected», хотя подтверждена лишь сохранность данных. C называет второй заголовок «a shorter title», но с пробелами он содержит 79 знаков против 75 у первого."
+      ]
+    },
+    {
+      "id": "21",
+      "AB": [
+        "B",
+        "B начинает с требования «Upgrade to Node.js 20 or later before installing 5.0» и сразу переходит к изменениям. A повторяет ограничение в заголовке и первом абзаце и добавляет авторское пояснение."
+      ],
+      "AC": [
+        "C",
+        "C отделяет настройки в списке и завершает заметку ссылкой на исправления. В A после неё остаётся редакторское «I left out the request speed claim», лишнее для пользователей."
+      ],
+      "BC": [
+        "C",
+        "C даёт отдельный пункт «Set `timeout` in milliseconds for an individual call». В B та же инструкция теряется в конце абзаца о повторах."
+      ]
+    },
+    {
+      "id": "22",
+      "AB": [
+        "B",
+        "В B «Try Stackpilot free on one server» даёт инженеру конкретный следующий шаг. В A «[Get Pro]   [No thanks]» оставляет только покупку или отказ."
+      ],
+      "AC": [
+        "C",
+        "C предлагает «Start free on one server» и «Compare plans», что отвечает задаче сравнения инструментов. В A «[No thanks]» не помогает оценить бесплатный вариант."
+      ],
+      "BC": [
+        "B",
+        "B прямо говорит «Your servers must run Linux» и отдельно указывает платформы CLI. В C «Deploy to Linux servers from macOS or Linux» менее явно выражает обязательное требование к серверам."
+      ]
+    },
+    {
+      "id": "23",
+      "AB": [
+        "B",
+        "B называет заказчика «A fintech client», как в заметках. A добавляет «A fintech startup», хотя стадия развития этой компании не указана."
+      ],
+      "AC": [
+        "X",
+        "И A, и C пишут «A fintech startup». В заметках сказано лишь «a fintech client under NDA». Целевая аудитория сайта не подтверждает статус конкретного клиента."
+      ],
+      "BC": [
+        "B",
+        "B сохраняет «A fintech client» и подкрепляет опыт двумя принятыми запросами на изменение документации. C приписывает клиенту неподтверждённый статус «A fintech startup»."
+      ]
+    },
+    {
+      "id": "24",
+      "AB": [
+        "B",
+        "B явно формулирует ограничение «Attachments over 25 MB are available offline only if their notebook is pinned». В A оно передано как совет закрепить блокнот."
+      ],
+      "AC": [
+        "A",
+        "A сразу сообщает «Team plan at $8 per user per month» и объясняет, что закреплять нужно и ради старых заметок. C откладывает стоимость до конца."
+      ],
+      "BC": [
+        "B",
+        "B выносит стоимость в начало и прямо говорит о ручной работе «Someone on the team must merge them». В C «can merge them» слабее передаёт необходимость разрешать конфликт вручную."
+      ]
+    }
+  ]
+}

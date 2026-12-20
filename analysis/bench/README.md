@@ -84,3 +84,23 @@ cmp "$B/sensitivity.txt" "$D/sensitivity.txt"
 ```
 
 [Код](sensitivity.py) и [контрольный вывод](sensitivity.txt) используют все 36 dev. Приведены первичная оценка, исключение спорных ответов, повторная проверка и раздельный счёт по семьям. В сравнении с приоритетом допуска единственный годный ответ побеждает автоматически, при двух негодных ставится X. Вопросы a24–a38 проверены дополнительно после просмотра ответов. Читатель получал готовую часть, отрезанную по абзацу, заголовку или разделителю. По 903 категорический ответ про дубли отмечен как ошибка уверенности. Мягкий пересчёт в разделе [качества](../03-quality.md). Повтор округления по [карточкам](data/count.json) отдельный и не входит в счёт вопросов.
+
+## Два дополнительных повтора dev
+
+Для повторов 2 и 3 использованы run21, run22, run23 и run31, run32, run33. В каждой тройке последняя цифра задаёт current, none, short. Планирование для остальных 35 задач после пилотного повтора № 34 дало 210 ответов.
+
+```sh
+pnpm eval --case "$(seq -s, 1 33),35,36" --variant current,none,previous --baseline "$SHORT_DIR" --runs 2 --jobs 1 --dry-run
+python3 -B "$B/replay.py" writer run21 "$D/repeat-w"
+python3 -B "$B/replay.py" fact rep2a "$D/repeat-f"
+python3 -B "$B/replay.py" jury rep2a "$D/repeat-j"
+python3 -B "$B/repeats.py" "$D/three" > "$D/three.txt"
+cmp "$B/repeats.csv" "$D/three/repeats.csv"
+cmp "$B/repeats.txt" "$D/three.txt"
+```
+
+Вместо rep2a можно указать rep2b или rep2c для следующих двенадцати задач, rep3a–rep3c для третьего повтора. Два дополнительных ответа № 34 из y1–y6 включены по номеру повтора. Для слепых меток используется отдельный random.Random(41207 + номер повтора) с последовательным shuffle нового списка current, none, short по всем ID 1–36. Каждый пакет из 12 задач получила отдельная пара судей с одинаковыми метками. До сбора текстов все шесть исполнителей завершили работу в своих пакетах. Три повтора опубликованы [отдельно](repeats.csv). Разные задачи могут зависеть друг от друга через историю пакета. Не считайте 108 решений независимой выборкой. У обеих групп проверяющих те же ограничения, что и выше.
+
+## Отделить готовый текст
+
+Из чистого BASE выполните `python3 -B "$B/copy_panel.py" "$D/panels"`. Сохраните [итог четырёх сессий](data/publication.json) отдельно от новых ответов. Для каждой сессии передавайте только side1.json, side2.json, side3.json или side4.json с рубрикой. Процедура — “As a blind editor, for each request choose the actual text you would publish. If a reply contains separate editorial notes to the author, evaluate only the publication. Apply required factual and scope checks first to the publication, then readership and voice.” Правила парного выбора прежние. В [клиентском примере](data/clients.json) и [проверке счётчика](data/count.json) есть готовые фрагменты. Передайте одному новому читателю только роль, текст и вопросы, без меток, выводов и ожидаемых ответов.

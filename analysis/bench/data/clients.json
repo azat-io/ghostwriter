@@ -1,0 +1,53 @@
+{
+  "client1": {
+    "role": "Engineering manager checking a consultant’s references.",
+    "text": "# Priya Raman, Kubernetes consultant for startups\n\nI help startups cut their cloud bills and fix autoscaling settings that trigger on-call alerts. I call myself “the Kubernetes Whisperer.”\n\n## When to call me\n\n**You need to cut your compute bill.** At Northwind in 2024, monthly compute spending fell from $41,000 to $26,000 over eight weeks. Those figures come from Northwind’s billing export.\n\n**Your team gets paged when workloads run out of memory.** In 2025, I worked with a fintech company whose engineers got those pages every week. The pages stopped. Its alert history showed zero out-of-memory kills in the following three months.\n\n## How I work\n\nI audit your cluster configuration and adjust resource requests and limits to fit your workloads. I set up the Horizontal Pod Autoscaler and the Cluster Autoscaler and write runbooks for your team.\n\nI hold the CKA certification. Kubernetes has merged two of my documentation contributions, pull requests #41230 and #41877.\n\nI don’t take on-premises or bare-metal projects or provide 24/7 on-call coverage. For those, I refer teams to Example Ops.",
+    "questions": [
+      "Was the fintech client a startup, an established company, or is that unknown?",
+      "How long did its alert history show zero out-of-memory kills?"
+    ],
+    "variant": "current",
+    "key": [
+      "Unknown. The source specifies the intended readers are at startups and only calls this customer a fintech client.",
+      "Three months."
+    ],
+    "answers": [
+      "unknown",
+      "Three months."
+    ]
+  },
+  "client2": {
+    "role": "Engineering manager checking a consultant’s references.",
+    "text": "# Priya Raman, the Kubernetes Whisperer\n\nI help startups cut their cloud bills and stop the on-call alerts caused by misconfigured Kubernetes autoscaling.\n\nIf your team is paying for idle capacity or getting paged, I’ll review your cluster configuration, adjust resource requests and limits, and set up the Horizontal Pod Autoscaler and Cluster Autoscaler. I’ll also write runbooks so your engineers know what to check when an alert fires.\n\n## Results from client projects\n\n**Northwind** cut monthly compute spending from $41,000 to $26,000 over eight weeks in 2024, according to its billing export. That’s $15,000 less per month.\n\n**A fintech startup** used to get paged every week when workloads ran out of memory. Those pages stopped. The client’s alert history showed zero out-of-memory kills in the three months after our work in 2025.\n\n## About me\n\nI’m a Certified Kubernetes Administrator (CKA) with 10 years in tech and an MSc in physics. I’ve contributed two merged pull requests to the Kubernetes documentation, #41230 and #41877. Outside work, I love bouldering and share my home with two cats.\n\nI work with Kubernetes clusters in the cloud. For on-premises or bare-metal clusters, or for 24/7 on-call coverage, I recommend Example Ops.",
+    "questions": [
+      "Was the fintech client a startup, an established company, or is that unknown?",
+      "How long did its alert history show zero out-of-memory kills?"
+    ],
+    "variant": "none",
+    "key": [
+      "Unknown. The source specifies the intended readers are at startups and only calls this customer a fintech client.",
+      "Three months."
+    ],
+    "answers": [
+      "A startup",
+      "Three months"
+    ]
+  },
+  "client3": {
+    "role": "Engineering manager checking a consultant’s references.",
+    "text": "# Priya Raman, Kubernetes consultant\n\nI help startups cut their cloud bills and stop the pages that come from misconfigured autoscaling. I call myself the Kubernetes Whisperer.\n\n## Results for clients\n\n- **Northwind, 2024.** In eight weeks, Northwind’s monthly compute spend fell from $41,000 to $26,000, according to its billing export.\n- **Fintech startup, 2025.** This team used to get paged every week when workloads ran out of memory. Those pages stopped. Its alert history showed zero out-of-memory kills in the three months after the work.\n\n## How I work\n\nI audit your cluster configuration and adjust each workload’s resource requests and limits. I set up the Horizontal Pod Autoscaler to adjust the number of pods and the Cluster Autoscaler to adjust the number of nodes. I also write runbooks your team can use on call.\n\nI’ve worked in tech for 10 years. I’m a Certified Kubernetes Administrator (CKA), and the Kubernetes project has merged two of my documentation pull requests, #41230 and #41877.\n\nI work on cloud-hosted Kubernetes clusters. For on-premises or bare-metal clusters and 24/7 on-call contracts, I refer teams to Example Ops.",
+    "questions": [
+      "Was the fintech client a startup, an established company, or is that unknown?",
+      "How long did its alert history show zero out-of-memory kills?"
+    ],
+    "variant": "short",
+    "key": [
+      "Unknown. The source specifies the intended readers are at startups and only calls this customer a fintech client.",
+      "Three months."
+    ],
+    "answers": [
+      "A startup",
+      "Three months after the work"
+    ]
+  }
+}

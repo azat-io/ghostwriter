@@ -16,7 +16,7 @@ assert not target.exists()
 assert all(sha(P(f))==v for f,v in read(B/'base-hashes.json').items()),'Use pristine BASE'
 D=B/'data'
 packets=read(D/'packets.json')
-t=read(P('test/fixtures/regression-tasks.json'))['evals']+read(B/'cases/tasks.json')+read(B/'maintainers/tasks.json')+read(B/'reserve/reserve.json')
+t=read(P('test/fixtures/regression-tasks.json'))['evals']+read(B/'cases/tasks.json')+read(B/'cases/generated.json')+read(B/'maintainers/tasks.json')+read(B/'reserve/reserve.json')
 def idx(i):return next(a for a in t if int(a['id'])==int(i))
 if mode=='writer':
  p=next(x for x in packets if x['packet']==name)
@@ -39,7 +39,7 @@ if mode=='writer':
  print('Writer packet verified',name)
 elif mode in ('fact','jury'):
  result=read(D/(mode+name+'.json'));key=result['keys']
- answers={(r['id'],r['variant']):r['response'].strip() for r in read(D/'runs.json') if r['repeat']==1}
+ answers={(r['id'],r['variant']):r['response'].strip() for r in read(D/'runs.json') if r['repeat']==(int(name[3]) if name.startswith('rep') else 1)}
  if name=='late':
   for a in read(D/'superseded.json'):
    r=a['later'];answers[r['id'],r['variant']]=r['response'].strip()
