@@ -1,0 +1,115 @@
+{
+  "probes": {
+    "afterRemove": {
+      "ghostwriter": false,
+      "report-helper": true
+    },
+    "both": {
+      "ghostwriter": true,
+      "report-helper": true
+    },
+    "check": {
+      "current": true,
+      "exit": 0
+    },
+    "drift": {
+      "current": true,
+      "exit": 1,
+      "local": true
+    },
+    "explicitlyDisabled": {
+      "ghostwriter": false,
+      "report-helper": false
+    },
+    "ghostwriter-eval-sample": {
+      "ghostwriter": false,
+      "report-helper": true
+    },
+    "ghostwriter-grade-sample": {
+      "ghostwriter": false,
+      "report-helper": true
+    },
+    "listSource": true,
+    "main": {
+      "claudeLink": false,
+      "claudeSame": false,
+      "rules": 25,
+      "sameAsCheckout": true,
+      "source": {
+        "commit": "bacf48d03172cccbb02e3705b5eea85137d987a6",
+        "computedHash": "91c5a951c7f44dc3046e88b0471ab3fb564ac043ad64a8703eaed02a64991be0",
+        "skillPath": "skills/ghostwriter/SKILL.md",
+        "source": "azat-io/ghostwriter",
+        "sourceType": "github"
+      },
+      "version": 2
+    },
+    "remove": {
+      "lockEmpty": true,
+      "missing": true,
+      "otherKept": true
+    },
+    "restored": {
+      "claudeLink": true,
+      "claudeSame": true,
+      "rules": 25,
+      "sameAsCheckout": true,
+      "source": {
+        "commit": "bacf48d03172cccbb02e3705b5eea85137d987a6",
+        "computedHash": "91c5a951c7f44dc3046e88b0471ab3fb564ac043ad64a8703eaed02a64991be0",
+        "skillPath": "skills/ghostwriter/SKILL.md",
+        "source": "azat-io/ghostwriter",
+        "sourceType": "github"
+      },
+      "version": 2
+    },
+    "root": {
+      "ghostwriter": true,
+      "report-helper": false
+    },
+    "rootList": true,
+    "sibling": {
+      "ghostwriter": false,
+      "report-helper": false
+    },
+    "sub": {
+      "ghostwriter": true,
+      "report-helper": false
+    },
+    "subCheckGlobal": true,
+    "subDrift": {
+      "exit": 0,
+      "global": true,
+      "local": false
+    },
+    "subList": false,
+    "tag": {
+      "claudeLink": true,
+      "claudeSame": true,
+      "rules": 25,
+      "sameAsCheckout": true,
+      "source": {
+        "commit": "f0881dd4d65692348c3622e6d06ef41c9c1ab534",
+        "computedHash": "91c5a951c7f44dc3046e88b0471ab3fb564ac043ad64a8703eaed02a64991be0",
+        "ref": "v0.1.0",
+        "skillPath": "skills/ghostwriter/SKILL.md",
+        "source": "azat-io/ghostwriter",
+        "sourceType": "github"
+      },
+      "version": 2
+    },
+    "update": {
+      "current": true,
+      "exit": 0,
+      "unchanged": true
+    }
+  },
+  "profile": "isolated",
+  "tools": {
+    "codex": "codex-cli 0.172.0-alpha.2",
+    "git": "git version 2.56.1",
+    "node": "v24.22.3",
+    "npm": "11.19.1",
+    "skills": "1.11.0"
+  }
+}

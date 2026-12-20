@@ -1,0 +1,1 @@
+Acme deploys to AWS, GCP, and Azure. On CI, one run of `acme deploy` shipped our sample app in 40 seconds.

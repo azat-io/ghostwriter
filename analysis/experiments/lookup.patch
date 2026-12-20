@@ -1,0 +1,38 @@
+--- a/skills/ghostwriter/SKILL.md
++++ b/skills/ghostwriter/SKILL.md
+@@ -24,32 +24,9 @@
+ 
+ ## Reading the Rules
+ 
+-Before composing the result, use a file-reading tool to read the required files
+-below. Reuse full contents already read for this task. The summaries are an
+-index; they do not replace the files' checks, exceptions, examples, and reasons.
+-Resolve `rules/` from the directory containing this `SKILL.md`.
+-
+-For general writing, editing, or review, read these ten core files in full, even
+-for a short text or a single paragraph: [goal](rules/goal.md),
+-[filler](rules/filler.md), [verbs](rules/verbs.md), [syntax](rules/syntax.md),
+-[complex sentences](rules/complex-sentences.md),
+-[idea load](rules/idea-load.md), [redundancy](rules/redundancy.md),
+-[abstractions](rules/abstractions.md), [facts](rules/facts.md), and
+-[paragraphs](rules/paragraphs.md). Also read the genre rules in the table.
+-
+-Read fewer files only when the user restricts the kinds of changes, such as
+-"only cut filler" or "only fix headings": read the core and genre files linked
+-by the relevant passes, each flagged group's file, and any file the Check links
+-for an edit you make. A limit on the text span, word count, order, or reply
+-format does not by itself reduce the required reading. Keep every edit within
+-those limits.
+-
+-In a full Words pass, use every group's detection on your draft, the text you
+-edit, and any text it replaces. Read the rule file of every group whose scan
+-finds a candidate, listed trigger or not, even one you expect to keep. Follow
+-links that govern that case, not every link in the file. Examples illustrate
+-fixes; their facts are not sources for your text, and their structure is no
+-template.
++Use this file for the first pass. Resolve links relative to SKILL.md.
++Open a linked rule when its summary leaves a decision uncertain. The table
++below is a lookup guide. Examples never supply facts about this task.
+ 
+ | Task or text                                                                                           | Rules                                                                                                                                 |
+ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |

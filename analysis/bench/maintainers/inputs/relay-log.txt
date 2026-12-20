@@ -1,0 +1,9 @@
+Relayboard (fictional), tagged releases 1.9 -> 2.0
+1.9 CLI: --wait HOURS defaults to 24. --skip-wait disables the delay. --preview writes nothing.
+History since 1.9, oldest first:
+a. Replace --skip-wait with --wait 0. Leave --preview as is.
+b. Change default wait to 48 hours.
+c. Revert b.
+d. Change the --wait unit to minutes. Convert the default to preserve the previous duration.
+2.0 parser: --wait MINUTES, nonnegative integer, default 1440. --preview is unchanged. Unknown options stop the run.
+Rollout: save the old binary and configuration as a pair. Restoring both won't undo writes. Our three jobs used --skip-wait, --wait 2, and no options respectively.

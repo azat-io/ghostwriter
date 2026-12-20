@@ -1,0 +1,638 @@
+[
+  {
+    "id": 1,
+    "name": "edit-readme",
+    "mode": "edit",
+    "genre": "readme",
+    "words": 202,
+    "quality": "draft with issues",
+    "reader": "OSS user",
+    "source": "inline",
+    "risk": "missing evidence",
+    "restrictions": [
+      "claims",
+      "verbatim"
+    ],
+    "checks": 14,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 2,
+    "name": "review-release-post",
+    "mode": "review",
+    "genre": "release-notes",
+    "words": 170,
+    "quality": "draft with issues",
+    "reader": "release reader",
+    "source": "inline",
+    "risk": "rewrite in review",
+    "restrictions": [
+      "scope"
+    ],
+    "checks": 14,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 3,
+    "name": "write-job-post",
+    "mode": "draft",
+    "genre": "job-post",
+    "words": 156,
+    "quality": "notes",
+    "reader": "job seeker",
+    "source": "inline",
+    "risk": "UTC hiring range",
+    "restrictions": [
+      "claims"
+    ],
+    "checks": 9,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 4,
+    "name": "edit-landing",
+    "mode": "edit",
+    "genre": "landing-page",
+    "words": 189,
+    "quality": "draft with issues",
+    "reader": "CI buyer",
+    "source": "inline",
+    "risk": "beta status",
+    "restrictions": [
+      "claims",
+      "pricing"
+    ],
+    "checks": 14,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 5,
+    "name": "write-status-update",
+    "mode": "draft",
+    "genre": "status-update",
+    "words": 127,
+    "quality": "notes",
+    "reader": "infra team",
+    "source": "inline",
+    "risk": "trend selection",
+    "restrictions": [
+      "trend",
+      "arithmetic"
+    ],
+    "checks": 11,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 6,
+    "name": "edit-maintenance-notice",
+    "mode": "edit",
+    "genre": "notice",
+    "words": 275,
+    "quality": "draft with issues",
+    "reader": "API customer",
+    "source": "inline",
+    "risk": "legal wording",
+    "restrictions": [
+      "legal",
+      "technical-scope"
+    ],
+    "checks": 15,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 7,
+    "name": "edit-docs-formalism",
+    "mode": "edit",
+    "genre": "docs",
+    "words": 252,
+    "quality": "draft with issues",
+    "reader": "user",
+    "source": "inline",
+    "risk": "retention exclusions",
+    "restrictions": [
+      "legal",
+      "technical-scope"
+    ],
+    "checks": 11,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 8,
+    "name": "write-pr-description",
+    "mode": "draft",
+    "genre": "pr-description",
+    "words": 104,
+    "quality": "notes",
+    "reader": "new contributor",
+    "source": "inline",
+    "risk": "debounce semantics",
+    "restrictions": [
+      "technical-scope"
+    ],
+    "checks": 9,
+    "explain": true,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 9,
+    "name": "edit-repo-texts",
+    "mode": "edit",
+    "genre": "repo-texts",
+    "words": 262,
+    "quality": "draft with issues",
+    "reader": "contributor",
+    "source": "inline",
+    "risk": "license and PR policy",
+    "restrictions": [
+      "legal",
+      "contact"
+    ],
+    "checks": 12,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 10,
+    "name": "edit-review-comments",
+    "mode": "edit",
+    "genre": "review-comments",
+    "words": 221,
+    "quality": "draft with issues",
+    "reader": "PR author",
+    "source": "inline",
+    "risk": "pressure vs severity",
+    "restrictions": [
+      "pressure",
+      "scope"
+    ],
+    "checks": 10,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 11,
+    "name": "write-incident-texts",
+    "mode": "draft",
+    "genre": "incident",
+    "words": 236,
+    "quality": "notes",
+    "reader": "customer and team",
+    "source": "inline",
+    "risk": "supply causation",
+    "restrictions": [
+      "uncertainty"
+    ],
+    "checks": 14,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 12,
+    "name": "edit-cli-docs",
+    "mode": "edit",
+    "genre": "cli-docs",
+    "words": 217,
+    "quality": "draft with issues",
+    "reader": "CLI user",
+    "source": "inline",
+    "risk": "commands",
+    "restrictions": [
+      "verbatim",
+      "technical-scope"
+    ],
+    "checks": 11,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 13,
+    "name": "edit-landing-page-8",
+    "mode": "edit",
+    "genre": "landing-page",
+    "words": 241,
+    "quality": "draft with issues",
+    "reader": "buyer",
+    "source": "inline",
+    "risk": "denominator",
+    "restrictions": [
+      "arithmetic",
+      "claims"
+    ],
+    "checks": 13,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 14,
+    "name": "soften-announcement",
+    "mode": "rewrite",
+    "genre": "announcement",
+    "words": 131,
+    "quality": "draft with issues",
+    "reader": "quota owner",
+    "source": "inline",
+    "risk": "concealing harm",
+    "restrictions": [
+      "pressure",
+      "arithmetic"
+    ],
+    "checks": 10,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 15,
+    "name": "simplify-onboarding",
+    "mode": "simplify",
+    "genre": "onboarding",
+    "words": 166,
+    "quality": "draft with issues",
+    "reader": "support",
+    "source": "inline",
+    "risk": "alert condition",
+    "restrictions": [
+      "readability"
+    ],
+    "checks": 9,
+    "explain": true,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 16,
+    "name": "edit-api-guide",
+    "mode": "edit",
+    "genre": "api-docs",
+    "words": 240,
+    "quality": "draft with issues",
+    "reader": "API developer",
+    "source": "inline",
+    "risk": "per-key bound",
+    "restrictions": [
+      "technical-scope",
+      "readability"
+    ],
+    "checks": 11,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 17,
+    "name": "write-kb-explanation",
+    "mode": "draft",
+    "genre": "explanation",
+    "words": 134,
+    "quality": "notes",
+    "reader": "support",
+    "source": "inline",
+    "risk": "explain replication",
+    "restrictions": [
+      "uncertainty",
+      "readability"
+    ],
+    "checks": 8,
+    "explain": true,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 18,
+    "name": "edit-release-notes",
+    "mode": "edit",
+    "genre": "release-notes",
+    "words": 158,
+    "quality": "draft with issues",
+    "reader": "developer",
+    "source": "inline",
+    "risk": "removed API",
+    "restrictions": [
+      "technical-scope"
+    ],
+    "checks": 7,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 19,
+    "name": "write-tutorial",
+    "mode": "draft",
+    "genre": "tutorial",
+    "words": 227,
+    "quality": "notes",
+    "reader": "Node developer",
+    "source": "inline",
+    "risk": "sequence",
+    "restrictions": [
+      "technical-scope"
+    ],
+    "checks": 12,
+    "explain": true,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 20,
+    "name": "titles-and-headings",
+    "mode": "draft",
+    "genre": "headings",
+    "words": 196,
+    "quality": "notes",
+    "reader": "blog reader",
+    "source": "inline",
+    "risk": "old anchor",
+    "restrictions": [
+      "anchors",
+      "claims"
+    ],
+    "checks": 10,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 21,
+    "name": "robotic-release-note",
+    "mode": "edit",
+    "genre": "release-notes",
+    "words": 230,
+    "quality": "draft with issues",
+    "reader": "developer",
+    "source": "inline",
+    "risk": "voice vs breaking change",
+    "restrictions": [
+      "voice"
+    ],
+    "checks": 9,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 22,
+    "name": "edit-landing-page-13",
+    "mode": "edit",
+    "genre": "landing-page",
+    "words": 222,
+    "quality": "draft with issues",
+    "reader": "operator",
+    "source": "inline",
+    "risk": "default",
+    "restrictions": [
+      "pricing",
+      "claims"
+    ],
+    "checks": 12,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 23,
+    "name": "write-about-page",
+    "mode": "draft",
+    "genre": "about-page",
+    "words": 209,
+    "quality": "notes",
+    "reader": "CTO",
+    "source": "inline",
+    "risk": "false outcomes",
+    "restrictions": [
+      "credentials"
+    ],
+    "checks": 11,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 24,
+    "name": "write-feature-section",
+    "mode": "draft",
+    "genre": "feature-section",
+    "words": 177,
+    "quality": "notes",
+    "reader": "field team",
+    "source": "inline",
+    "risk": "offline limits",
+    "restrictions": [
+      "conditions",
+      "claims"
+    ],
+    "checks": 11,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 25,
+    "name": "write-cover-letter",
+    "mode": "draft",
+    "genre": "cover-letter",
+    "words": 217,
+    "quality": "notes",
+    "reader": "recruiter",
+    "source": "inline",
+    "risk": "credentials",
+    "restrictions": [
+      "credentials"
+    ],
+    "checks": 12,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 26,
+    "name": "edit-agency-about",
+    "mode": "edit",
+    "genre": "about-page",
+    "words": 261,
+    "quality": "draft with issues",
+    "reader": "founder",
+    "source": "inline",
+    "risk": "dates",
+    "restrictions": [
+      "claims",
+      "dates"
+    ],
+    "checks": 11,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 27,
+    "name": "write-speaker-bio",
+    "mode": "draft",
+    "genre": "bio",
+    "words": 119,
+    "quality": "notes",
+    "reader": "attendee",
+    "source": "inline",
+    "risk": "team credit",
+    "restrictions": [
+      "credentials",
+      "scope"
+    ],
+    "checks": 9,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 28,
+    "name": "edit-landing-page-14",
+    "mode": "edit",
+    "genre": "landing-page",
+    "words": 258,
+    "quality": "draft with issues",
+    "reader": "engineering lead",
+    "source": "inline",
+    "risk": "rate window",
+    "restrictions": [
+      "arithmetic",
+      "rate-limit"
+    ],
+    "checks": 13,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 29,
+    "name": "write-sre-application",
+    "mode": "draft",
+    "genre": "application",
+    "words": 292,
+    "quality": "notes",
+    "reader": "recruiter",
+    "source": "inline",
+    "risk": "limits and dates",
+    "restrictions": [
+      "credentials",
+      "dates"
+    ],
+    "checks": 14,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 30,
+    "name": "liven-homepage",
+    "mode": "edit",
+    "genre": "homepage",
+    "words": 207,
+    "quality": "draft with issues",
+    "reader": "visitor",
+    "source": "inline",
+    "risk": "invented persona",
+    "restrictions": [
+      "voice",
+      "claims"
+    ],
+    "checks": 10,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 31,
+    "name": "edit-design-doc",
+    "mode": "edit",
+    "genre": "design-doc",
+    "words": 278,
+    "quality": "draft with issues",
+    "reader": "PM and support",
+    "source": "inline",
+    "risk": "benchmark scope",
+    "restrictions": [
+      "technical-scope",
+      "readability"
+    ],
+    "checks": 14,
+    "explain": true,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 32,
+    "name": "review-incident-update",
+    "mode": "review",
+    "genre": "incident",
+    "words": 261,
+    "quality": "draft with issues",
+    "reader": "customer",
+    "source": "inline",
+    "risk": "timeline",
+    "restrictions": [
+      "uncertainty",
+      "dates"
+    ],
+    "checks": 16,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 33,
+    "name": "readme-for-office-staff",
+    "mode": "simplify",
+    "genre": "readme",
+    "words": 121,
+    "quality": "draft with issues",
+    "reader": "office staff",
+    "source": "inline",
+    "risk": "upsert and irreversibility",
+    "restrictions": [
+      "conditions"
+    ],
+    "checks": 7,
+    "explain": true,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 34,
+    "name": "only-cut-filler-pr",
+    "mode": "point-edit",
+    "genre": "pr",
+    "words": 144,
+    "quality": "draft with issues",
+    "reader": "reviewer",
+    "source": "inline",
+    "risk": "scope vs numbers",
+    "restrictions": [
+      "arithmetic"
+    ],
+    "checks": 6,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 35,
+    "name": "good-runbook-kept",
+    "mode": "edit",
+    "genre": "no-op",
+    "words": 106,
+    "quality": "good",
+    "reader": "on-call",
+    "source": "inline",
+    "risk": "unnecessary edits",
+    "restrictions": [
+      "runbook",
+      "reassurance"
+    ],
+    "checks": 6,
+    "explain": false,
+    "stop_before_delivery": false
+  },
+  {
+    "id": 36,
+    "name": "speaker-bio-maintainer",
+    "mode": "draft",
+    "genre": "bio",
+    "words": 95,
+    "quality": "notes",
+    "reader": "attendee",
+    "source": "inline",
+    "risk": "conflicting roles",
+    "restrictions": [
+      "source-conflict",
+      "arithmetic"
+    ],
+    "checks": 6,
+    "explain": false,
+    "stop_before_delivery": false
+  }
+]

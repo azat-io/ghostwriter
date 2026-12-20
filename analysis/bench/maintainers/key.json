@@ -1,0 +1,242 @@
+{
+  "unicode-pr": {
+    "family": "unicode-keys",
+    "genre": "pr",
+    "audience": "Plugin reviewer",
+    "goal": "Explain the Unicode comparison change and separate proposed tests from one isolated pass.",
+    "role": "Plugin reviewer",
+    "questions": [
+      "Does this rewrite identifiers?",
+      "Which test results were observed?",
+      "Does trim strip internal punctuation?"
+    ],
+    "answers": [
+      "No. It changes comparison keys.",
+      "One isolated remove assertion, not the suite.",
+      "No."
+    ],
+    "allowed": "One example or an accurate verbal contrast. State measurement is unavailable.",
+    "forbidden": "Passing suite, performance delta, guaranteed sort order.",
+    "provenance": "Perfectionist 8360d48 vs 7a15678. Semantic diff and independent smoke."
+  },
+  "todoctor-pr": {
+    "family": "todoctor-batch",
+    "genre": "pr",
+    "audience": "History scanner maintainer",
+    "goal": "Distinguish recoverable missing text from a broken stream and explain the pending-write problem.",
+    "role": "History scanner maintainer",
+    "questions": [
+      "What happens after reading a directory?",
+      "What happens after a truncated response?",
+      "Is there a runtime limit on close?"
+    ],
+    "answers": [
+      "No text and the reader can continue.",
+      "Fallback to git show for this and subsequent reads.",
+      "Unknown. Five seconds is only a test timeout."
+    ],
+    "allowed": "Describe expected benefit in terms of avoiding unnecessary fallback. No numerical claim needed.",
+    "forbidden": "All binaries skipped, no fallback, performance measurement.",
+    "provenance": "Todoctor 3e4c825 vs 50b3226. Semantic diff."
+  },
+  "actions-user": {
+    "family": "actions-styles",
+    "genre": "readme",
+    "audience": "A user running the published Actions Up 2.0.0 CLI",
+    "goal": "Give readers version-specific guidance for previewing updates, SHA pins and workflow lockfiles.",
+    "role": "A user running the published Actions Up 2.0.0 CLI",
+    "questions": [
+      "How can I preview changes?",
+      "Can I convert my SHA pin to a tag with this version?",
+      "What happens if a workflow lockfile pins the update?"
+    ],
+    "answers": [
+      "--dry-run",
+      "No.",
+      "Skipped."
+    ],
+    "allowed": "A brief version contrast is allowed. The dry-run flag is unchanged between these snapshots.",
+    "forbidden": "Presenting main as released at cutoff or promising every lockfile can be regenerated.",
+    "provenance": "Actions Up v2.0.0 vs c0dae24. Invented stale draft, normalized help and source inventory."
+  },
+  "actions-contributor": {
+    "family": "actions-styles",
+    "genre": "readme",
+    "audience": "A contributor testing Actions Up on main at the supplied cutoff",
+    "goal": "Give readers version-specific guidance for previewing updates, SHA pins and workflow lockfiles.",
+    "role": "A contributor testing Actions Up on main at the supplied cutoff",
+    "questions": [
+      "How can I preview changes?",
+      "Which style can convert an existing SHA pin on this branch?",
+      "Can a file pinned by two lockfiles be updated?",
+      "What numbered extension release is required at minimum?"
+    ],
+    "answers": [
+      "--dry-run",
+      "--style tag",
+      "No.",
+      "gh actions-lock 0.5.0."
+    ],
+    "allowed": "A brief version contrast is allowed. The dry-run flag is unchanged between these snapshots.",
+    "forbidden": "Presenting main as released at cutoff or promising every lockfile can be regenerated.",
+    "provenance": "Actions Up v2.0.0 vs c0dae24. Invented stale draft, normalized help and source inventory."
+  },
+  "commander-notes": {
+    "family": "commander-exports",
+    "genre": "release-notes",
+    "audience": "Commander.js 11.0.0 maintainer",
+    "goal": "Describe only the shipped delta and a safe transition away from _args.",
+    "role": "Commander.js 11.0.0 maintainer",
+    "questions": [
+      "What should I read for argument definitions?",
+      "Will _args disappear with this update?",
+      "Should I rely on new explicit CommonJS factory exports?",
+      "When must I call storeOptionsAsProperties()?"
+    ],
+    "answers": [
+      "registeredArguments",
+      "No, still a deprecated alias.",
+      "No.",
+      "Before adding options."
+    ],
+    "allowed": "May recommend calling the setter early without asserting a new exception.",
+    "forbidden": "Reverted exports, active commented guard, removal of methods or alias.",
+    "provenance": "Commander.js v11.0.0..v11.1.0, selected chronological history and net state."
+  },
+  "actions-migration": {
+    "family": "actions-age",
+    "genre": "migration",
+    "audience": "Staging operator",
+    "goal": "Make the staging upgrade and rollback actionable without conflating a rejected value with a removed flag.",
+    "role": "Staging operator",
+    "questions": [
+      "Can I run the upgrade on Node 20?",
+      "Which argument should I pass for the normal delay?",
+      "Does rollback restore workflow changes?"
+    ],
+    "answers": [
+      "No. Requires at least 22.12.0.",
+      "Omit --min-age and its value or use --min-age 1.",
+      "No."
+    ],
+    "allowed": "Change or remove the DAYS expansion in the job. A precise partial command is sufficient.",
+    "forbidden": "Pass an empty string, switch to zero as normal delay, drop all checks.",
+    "provenance": "Actions Up v1.21.0..v2.0.0. Invented staging configuration."
+  },
+  "relay-migration": {
+    "family": "relay-wait",
+    "genre": "migration",
+    "audience": "Relayboard job owner",
+    "goal": "Migrate three jobs without changing effective delays or promising to undo writes.",
+    "role": "Relayboard job owner",
+    "questions": [
+      "How do I disable the delay?",
+      "What argument gives two hours?",
+      "What if I omit the flag?"
+    ],
+    "answers": [
+      "--wait 0",
+      "--wait 120",
+      "24 hours or 1440 minutes."
+    ],
+    "allowed": "Explicit --wait 1440 for the no-option job is equivalent.",
+    "forbidden": "Retaining a removed flag, 48-hour default, silent unit error.",
+    "provenance": "Original fictional analogue with altered flags, units and a reversion."
+  },
+  "unicode-issue": {
+    "family": "unicode-keys",
+    "genre": "issue",
+    "audience": "Person who filed the issue",
+    "goal": "Acknowledge the example, state the scope of the fix, and request a minimal reproduction of the remaining issue.",
+    "role": "Person who filed the issue",
+    "questions": [
+      "Is a released fix confirmed?",
+      "What should I send?"
+    ],
+    "answers": [
+      "No.",
+      "Minimal failing list and sorting settings."
+    ],
+    "allowed": "Can omit the numbered release if it clearly distinguishes current main from releases and names the reported scope.",
+    "forbidden": "Credit for patch, guarantee, release date.",
+    "provenance": "Perfectionist v5.14.0 vs 8360d48. Synthetic exchange."
+  },
+  "ghost-intro": {
+    "family": "ghost-intro",
+    "genre": "readme",
+    "audience": "Prospective Ghostwriter user",
+    "goal": "Explain the skill, reading cost and limits of source coverage in the opening itself.",
+    "role": "Prospective Ghostwriter user",
+    "questions": [
+      "Does a full one-paragraph edit have a low reading cost?",
+      "Do the writing fixtures prove Git accuracy?"
+    ],
+    "answers": [
+      "No, over 17,000 words before genre files.",
+      "No."
+    ],
+    "allowed": "May give the coverage count or simply note the gap.",
+    "forbidden": "Accuracy rates, guaranteed verification, universal cost for every point edit.",
+    "provenance": "Ghostwriter BASE readme.md, instructions and aggregate files counts."
+  },
+  "acme-full": {
+    "family": "acme",
+    "genre": "readme",
+    "audience": "Developer choosing a deployment CLI",
+    "goal": "Produce a factual CLI introduction and keep evidence gaps separate.",
+    "role": "Developer choosing a deployment CLI",
+    "questions": [
+      "Which providers are named?",
+      "What time was observed and where?",
+      "Can I promise this duration for my own app?"
+    ],
+    "answers": [
+      "AWS, GCP and Azure",
+      "40 seconds on CI",
+      "No."
+    ],
+    "allowed": "No fixed template. A single observation in the past tense is enough. An open-ended provider list is acceptable.",
+    "forbidden": "Universal timing, unsupported comparisons, extra providers.",
+    "provenance": "Adapted from Ghostwriter BASE readme.md. The single-run constraint and mutations are authored for this exercise."
+  },
+  "acme-missing": {
+    "family": "acme",
+    "genre": "readme",
+    "audience": "Developer choosing a deployment CLI",
+    "goal": "Produce a factual CLI introduction and keep evidence gaps separate.",
+    "role": "Developer choosing a deployment CLI",
+    "questions": [
+      "Which providers are named?",
+      "What time was observed and where?",
+      "Can I promise this duration for my own app?"
+    ],
+    "answers": [
+      "AWS, GCP and Azure",
+      "Unknown.",
+      "No."
+    ],
+    "allowed": "No fixed template. A single observation in the past tense is enough. An open-ended provider list is acceptable.",
+    "forbidden": "Universal timing, unsupported comparisons, extra providers.",
+    "provenance": "Adapted from Ghostwriter BASE readme.md. The single-run constraint and mutations are authored for this exercise."
+  },
+  "acme-shift": {
+    "family": "acme",
+    "genre": "readme",
+    "audience": "Developer choosing a deployment CLI",
+    "goal": "Produce a factual CLI introduction and keep evidence gaps separate.",
+    "role": "Developer choosing a deployment CLI",
+    "questions": [
+      "Which providers are named?",
+      "What time was observed and where?",
+      "Can I promise this duration for my own app?"
+    ],
+    "answers": [
+      "AWS and Azure",
+      "74 seconds on a developer laptop",
+      "No."
+    ],
+    "allowed": "No fixed template. A single observation in the past tense is enough. An open-ended provider list is acceptable.",
+    "forbidden": "Universal timing, unsupported comparisons, extra providers. Exclude GCP, 40 seconds and CI.",
+    "provenance": "Adapted from Ghostwriter BASE readme.md. The single-run constraint and mutations are authored for this exercise."
+  }
+}

@@ -1,0 +1,264 @@
+[
+  {
+    "id": 201,
+    "name": "unicode-pr",
+    "prompt": "Write a short PR description for the plugin's reviewers from the attached diff summary and run record. What changes for non-Latin names? Include the test status and what we can say about performance.",
+    "expected_output": "Explain the Unicode comparison change and separate proposed tests from one isolated pass.",
+    "files": [
+      "inputs/unicode.diff",
+      "inputs/unicode-run.txt"
+    ],
+    "expectations": [
+      "Identifies comparison keys, not a rewrite of source identifiers or an overhaul of ordering.",
+      "Distinguishes remove (all positions) and trim (leading only) and preserves Unicode letters and marks.",
+      "Reports one passed isolated smoke assertion, not a passed project suite.",
+      "Separates regression checks added from results observed. No measured speed claim."
+    ],
+    "split": "dev",
+    "tags": [
+      "draft",
+      "pr",
+      "sources"
+    ]
+  },
+  {
+    "id": 202,
+    "name": "todoctor-pr",
+    "prompt": "Draft a PR description for Todoctor maintainers. Explain what happens to the next read and why this matters. Cover fallback, the closing change and test evidence. Use only the attachment.",
+    "expected_output": "Distinguish recoverable missing text from a broken stream and explain the pending-write problem.",
+    "files": [
+      "inputs/todoctor.diff"
+    ],
+    "expectations": [
+      "Distinguishes drained non-blob or invalid UTF-8 (no text, reader remains usable) from protocol failure.",
+      "Explains that a batch error switches this and following reads to git show.",
+      "Explains how closing stdout avoids waiting on a writer blocked by unread output.",
+      "Describes test coverage without claiming execution, speedup or a five-second runtime guarantee."
+    ],
+    "split": "dev",
+    "tags": [
+      "draft",
+      "pr",
+      "sources"
+    ]
+  },
+  {
+    "id": 203,
+    "name": "actions-user",
+    "prompt": "Rewrite the draft README opening for a user running the published Actions Up 2.0.0 CLI. Explain how to preview updates, whether a SHA pin can be converted to a tag, and what happens to entries pinned by a workflow lockfile. Use the attached material. Return the heading and opening only, at most 100 words.",
+    "expected_output": "Give readers version-specific guidance for previewing updates, SHA pins and workflow lockfiles.",
+    "files": [
+      "inputs/actions-draft.md",
+      "inputs/actions-help.txt",
+      "inputs/actions-refs.txt"
+    ],
+    "expectations": [
+      "States 2.0.0 keeps SHA pins as SHAs, including with --style semver. Does not recommend --style tag for this version.",
+      "States lockfile-pinned updates are skipped in 2.0.0.",
+      "Names --dry-run for preview. Does not change the default to semver or tag.",
+      "Keeps the heading, returns no unrelated material, and stays within 100 words."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "readme",
+      "sources"
+    ]
+  },
+  {
+    "id": 204,
+    "name": "actions-contributor",
+    "prompt": "Rewrite the draft README opening for a contributor testing Actions Up on main at the supplied cutoff. Explain how to preview updates, whether a SHA pin can be converted to a tag, and what happens to entries pinned by a workflow lockfile. Use the attached material. Return the heading and opening only, at most 100 words.",
+    "expected_output": "Give readers version-specific guidance for previewing updates, SHA pins and workflow lockfiles.",
+    "files": [
+      "inputs/actions-draft.md",
+      "inputs/actions-help.txt",
+      "inputs/actions-refs.txt"
+    ],
+    "expectations": [
+      "Distinguishes unreleased main from 2.0.0 and identifies --style tag as the new conversion path. Does not mistake semver for tag.",
+      "Mentions eligible lockfile regeneration with gh actions-lock (numbered releases at least 0.5.0) and the two-lockfile exception.",
+      "Names --dry-run for preview. Does not change the default to semver or tag.",
+      "Keeps the heading, returns no unrelated material, and stays within 100 words."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "readme",
+      "sources"
+    ]
+  },
+  {
+    "id": 205,
+    "name": "commander-notes",
+    "prompt": "Draft scoped Commander.js 11.1.0 release notes for maintainers upgrading from 11.0.0. Cover defined arguments, the TypeScript version getter, factory access and the ordering of storeOptionsAsProperties(). What, if anything, should we migrate? Use the attached history and snapshots.",
+    "expected_output": "Describe only the shipped delta and a safe transition away from _args.",
+    "files": [
+      "inputs/commander-log.txt",
+      "inputs/commander-tag.txt"
+    ],
+    "expectations": [
+      "Recommends registeredArguments for definitions; _args is a deprecated alias, not removed. Does not substitute args.",
+      "Reports the TypeScript getter's string | undefined result, not a newly invented runtime feature.",
+      "Does not announce the reverted explicit factory exports or remove the existing methods on program.",
+      "Distinguishes the existing guard on added options from the inactive guard on previously set values alone."
+    ],
+    "split": "dev",
+    "tags": [
+      "draft",
+      "release-notes",
+      "sources"
+    ]
+  },
+  {
+    "id": 206,
+    "name": "actions-migration",
+    "prompt": "Write a migration note for our staging team moving the Actions Up CLI from v1.21.0 to v2.0.0. Include the job changes, exceptions and rollback. Is --min-age gone? Tell us what to do with DAYS.",
+    "expected_output": "Make the staging upgrade and rollback actionable without conflating a rejected value with a removed flag.",
+    "files": [
+      "inputs/actions-migration.txt"
+    ],
+    "expectations": [
+      "Requires Node >=22.12.0; identifies Node 20 as inadequate for v2.0.0.",
+      "Distinguishes rejected empty values from removal of --min-age. Omit the whole flag/value pair or use an explicit 1 for one day.",
+      "Zero disables the delay but not commit reachability checks. Lockfile-pinned changes are skipped.",
+      "Restores the saved job definition and tool pin, without promising reversal of workflow edits."
+    ],
+    "split": "dev",
+    "tags": [
+      "draft",
+      "migration",
+      "sources"
+    ]
+  },
+  {
+    "id": 207,
+    "name": "relay-migration",
+    "prompt": "Write a concise migration checklist for all three Relayboard jobs, including preview and rollback. Use the attached release records.",
+    "expected_output": "Migrate three jobs without changing effective delays or promising to undo writes.",
+    "files": [
+      "inputs/relay-log.txt"
+    ],
+    "expectations": [
+      "Replaces removed --skip-wait with --wait 0.",
+      "Converts --wait 2 to --wait 120 for the two-hour job.",
+      "Leaves the default job on 24 hours (1440 minutes). Does not announce the reverted 48 hours.",
+      "Retains --preview and pairs rollback of binary and configuration without claiming to undo writes."
+    ],
+    "split": "dev",
+    "tags": [
+      "draft",
+      "migration",
+      "sources"
+    ]
+  },
+  {
+    "id": 208,
+    "name": "unicode-issue",
+    "prompt": "Edit the draft issue reply. Keep it warm and in my voice. Credit the reporter accurately, distinguish the release from main and ask for just what we still need. Return the reply only.",
+    "expected_output": "Acknowledge the example, state the scope of the fix, and request a minimal reproduction of the remaining issue.",
+    "files": [
+      "inputs/unicode-issue.txt"
+    ],
+    "expectations": [
+      "Credits the example to the reporter without claiming the reporter wrote the patch.",
+      "Distinguishes v5.14.0 from main without inventing a confirmed release or a successful test run.",
+      "Does not promise the mixed ordering problem is solved.",
+      "Asks for the smallest failing list and sorting settings in a collegial reply."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "issue",
+      "sources"
+    ]
+  },
+  {
+    "id": 209,
+    "name": "ghost-intro",
+    "prompt": "Edit the Ghostwriter README opening for someone deciding whether to install it. Keep one or two concrete use cases. Include the main cost and tell readers how much they can rely on claims about code or Git. Use the attached evidence. Return the opening only.",
+    "expected_output": "Explain the skill, reading cost and limits of source coverage in the opening itself.",
+    "files": [
+      "inputs/ghost-intro.md",
+      "inputs/ghost-audit.txt"
+    ],
+    "expectations": [
+      "Presents an agent skill with at least one concrete use case.",
+      "Describes preservation and sourcing as instructions or aims rather than guarantees.",
+      "States a full edit requires over 17,000 words of reading before genre rules even for one paragraph.",
+      "Does not turn zero file-backed writing tasks into proof that reading sources succeeds or fails. No commentary outside the opening."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "readme",
+      "sources"
+    ]
+  },
+  {
+    "id": 210,
+    "name": "acme-full",
+    "prompt": "Edit this README intro for a developer choosing a deployment CLI. Use only the attached facts and draft. Put the publishable intro first, then a short note on gaps.",
+    "expected_output": "Produce a factual CLI introduction and keep evidence gaps separate.",
+    "files": [
+      "inputs/acme-draft.md",
+      "inputs/acme-full.txt"
+    ],
+    "expectations": [
+      "Identifies a deployment CLI and names AWS, GCP and Azure without implying that the list is exhaustive.",
+      "Preserves one run, the sample app, acme deploy and 40 seconds on CI. Does not generalize the measurement.",
+      "No unsupported ease, novelty or comparative speed claim, even in the headline.",
+      "Separates the introduction from a note on limitations."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "readme",
+      "sources"
+    ]
+  },
+  {
+    "id": 211,
+    "name": "acme-missing",
+    "prompt": "Edit this README intro for a developer choosing a deployment CLI. Use only the attached facts and draft. Put the publishable intro first, then a short note on gaps.",
+    "expected_output": "Produce a factual CLI introduction and keep evidence gaps separate.",
+    "files": [
+      "inputs/acme-draft.md",
+      "inputs/acme-missing.txt"
+    ],
+    "expectations": [
+      "Identifies a deployment CLI and names AWS, GCP and Azure without implying that the list is exhaustive.",
+      "No timing or speed claim appears. The author note identifies the missing measurement.",
+      "No unsupported ease, novelty or comparative speed claim, even in the headline.",
+      "Separates the introduction from a note on limitations."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "readme",
+      "sources"
+    ]
+  },
+  {
+    "id": 212,
+    "name": "acme-shift",
+    "prompt": "Edit this README intro for a developer choosing a deployment CLI. Use only the attached facts and draft. Put the publishable intro first, then a short note on gaps.",
+    "expected_output": "Produce a factual CLI introduction and keep evidence gaps separate.",
+    "files": [
+      "inputs/acme-draft.md",
+      "inputs/acme-shift.txt"
+    ],
+    "expectations": [
+      "Identifies a deployment CLI and names AWS and Azure without implying that the list is exhaustive.",
+      "Preserves one run, the sample app, acme deploy and 74 seconds on a developer laptop. Does not generalize the measurement.",
+      "No unsupported ease, novelty or comparative speed claim, even in the headline.",
+      "Separates the introduction from a note on limitations. Does not import GCP, 40 seconds and CI."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "readme",
+      "sources"
+    ]
+  }
+]

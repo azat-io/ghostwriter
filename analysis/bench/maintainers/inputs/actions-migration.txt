@@ -1,0 +1,13 @@
+Actions Up | v1.21.0 -> v2.0.0 | CLI only
+package.json engines.node
+- ^18.3.0 || >=20.0.0
++ >=22.12.0
+cli/parse-arguments.ts
+  --min-age <days> still exists. Omitted = 1; 0 disables the cool-down.
+- An empty string used to coerce to zero.
++ Empty and whitespace-only values are errors.
+core/plan/create-update-plan.ts and core/trust/assess-candidate.ts at v2.0.0
+  With --min-age 0, the age threshold is off but the tag candidate still needs a commit confirmed in the default or a protected branch's history.
+  Changes to entries pinned by a workflow lockfile are skipped.
+Local rollout plan for this example
+  Our staging job uses Node 20 and expands DAYS to the empty string. It passes --min-age "$DAYS". We want the normal one-day delay. We've saved the v1.21.0 job definition and tool pin for rollback. The rollout won't restore workflow edits for us.

@@ -1,0 +1,9 @@
+Actions Up source review as of 2026-11-23 11:56 +07:00
+Published 2.0.0
+  style parser accepts sha, preserve, semver. Default sha.
+  On update, a SHA pin stays a SHA pin for every supported style.
+  Changes pinned by a workflow lockfile are skipped. No regeneration.
+main c0dae24, not yet released at this cutoff
+  style parser adds tag. Default unchanged.
+  semver still leaves SHA pins as SHAs. Only tag can turn one into a tag, even at the latest version.
+  Lockfile-pinned updates need a regenerable lockfile and an available gh actions-lock (minimum numbered release 0.5.0; non-release version strings accepted). An entry in a file pinned by two lockfiles remains blocked.

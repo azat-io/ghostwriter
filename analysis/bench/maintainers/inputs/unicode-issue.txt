@@ -1,0 +1,5 @@
+Draft for a reporter
+I think your short example put us on the right track. The whole thing is fixed now. Will you check?
+
+Case notes
+The reporter supplied an example, not a patch. In v5.14.0 the trim comparison key can lose leading Chinese letters. On main a contributor changed trim to preserve Unicode letters and marks after removing leading special characters. A regression check for a leading underscore followed by Chinese letters is in the patch. No release containing it is confirmed here. The reporter also mentioned an unexpected order in a mixed list. We don't have the sorting settings or the smallest failing list.

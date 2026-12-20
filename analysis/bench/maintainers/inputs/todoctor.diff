@@ -1,0 +1,16 @@
+Todoctor · semantic diff for a history scan
+
+src/git/batch_reader.rs
+- Non-blob header => error. A non-UTF-8 blob also produces an error.
++ For a non-blob, drain the declared bytes, check the NUL terminator, return no text.
++ For a fully consumed non-UTF-8 blob, return no text.
+  A malformed or truncated response still means error.
++ On close, drop stdout as well as stdin before waiting for Git.
+
+src/project/collect_todo_history.rs
+  A batch error discards the batch process and falls back to git show for this and subsequent reads.
+
+New and changed checks in the patch
++ A tree and a non-UTF-8 blob followed by a valid file yield no text, no text, then that file.
++ Closing with a pending 1 MiB response must return an error within a 5-second test timeout.
++ A failed batch process triggers fallback for two consecutive reads.

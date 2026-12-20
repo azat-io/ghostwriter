@@ -1,0 +1,29 @@
+[
+  {
+    "descriptionVariant": "current",
+    "writerCalls": 48,
+    "sha256": {
+      "skills/ghostwriter/SKILL.md": "bdf72fe3f590c3cb6caa42c4003f99ddaa0c3e3d882409488246a1a58c65a918",
+      "test/fixtures/triggers.json": "711f721d02f29107b3938141222d2cacd863899704ba97fc873ffb1b48313218",
+      "test/rubric.md": "e43e9fd4cabfa93f41b9ed2192eb407cb651566091c8e651fca8926eb21294f5"
+    }
+  },
+  {
+    "descriptionVariant": "intent",
+    "writerCalls": 48,
+    "sha256": {
+      "skills/ghostwriter/SKILL.md": "779e2522a9866480c07829ca895a48950ee54d9864c36303b835e070bb2f147a",
+      "test/fixtures/triggers.json": "711f721d02f29107b3938141222d2cacd863899704ba97fc873ffb1b48313218",
+      "test/rubric.md": "e43e9fd4cabfa93f41b9ed2192eb407cb651566091c8e651fca8926eb21294f5"
+    }
+  },
+  {
+    "descriptionVariant": "boundary",
+    "writerCalls": 48,
+    "sha256": {
+      "skills/ghostwriter/SKILL.md": "96bc1543788c95bd17a35637f34e3cc1b46b051d39e6565dd2e068db389cb4af",
+      "test/fixtures/triggers.json": "711f721d02f29107b3938141222d2cacd863899704ba97fc873ffb1b48313218",
+      "test/rubric.md": "e43e9fd4cabfa93f41b9ed2192eb407cb651566091c8e651fca8926eb21294f5"
+    }
+  }
+]

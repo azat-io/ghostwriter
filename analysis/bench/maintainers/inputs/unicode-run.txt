@@ -1,0 +1,2 @@
+Node v24.22.3. Isolated function from the proposed change, types and external import stripped. One smoke assertion passed: remove("2_A日!") == "A日" with ignoreCase off.
+No project test or benchmark output attached.

@@ -1,0 +1,1 @@
+Acme deploys to AWS and Azure. On a developer laptop, one run of `acme deploy` shipped our sample app in 74 seconds.

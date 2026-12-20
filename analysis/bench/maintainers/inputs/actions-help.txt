@@ -1,0 +1,3 @@
+CLI option inventory from the 2.0.0 help source (normalized)
+--style : sha (default) | preserve | semver
+--dry-run : preview only

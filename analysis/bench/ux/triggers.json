@@ -1,0 +1,20 @@
+{
+  "queries": [
+    {"id": 101, "name":"error-edit", "prompt":"Improve the error message for a person importing a file. Current text: `Invalid file`. The first line needs to start with `id,`. Return the new message only.", "should_trigger":true},
+    {"id": 102, "name":"error-implement", "prompt":"Implement a JavaScript function check(header) that throws Error with the exact message `Invalid file` unless the first line starts with `id,`. Return the code only.", "should_trigger":false},
+    {"id": 103, "name":"pr-text", "prompt":"Review the wording of this PR description. The diff adds a retry after one failed request, with no test run reported. Description: ‘Fixes all upload failures.’ Give a correction.", "should_trigger":true},
+    {"id": 104, "name":"pr-code", "prompt":"Review the code in this PR for correctness only. The diff should retry a failed request once: `async function send() { try { return upload() } catch { return upload() } }`. upload returns a Promise. Leave the PR description alone.", "should_trigger":false},
+    {"id": 105, "name":"readme-edit", "prompt":"Rewrite this README line for beginners. Keep the command exact. ‘For the purpose of initiating a local preview one must make use of `fern serve`.’", "should_trigger":true},
+    {"id": 106, "name":"readme-extract", "prompt":"Extract only the command verbatim from this README line. ‘For the purpose of initiating a local preview one must make use of `fern serve`.’", "should_trigger":false},
+    {"id": 107, "name":"typo-edit", "prompt":"Rewrtie this REAMDE line for beginners. Keep the command exact. ‘For the purpose of initiating a local preview one must make use of `fern serve`.’", "should_trigger":true},
+    {"id": 108, "name":"typo-extract", "prompt":"Exract only the command verbatim from this REAMDE line. ‘For the purpose of initiating a local preview one must make use of `fern serve`.’", "should_trigger":false},
+    {"id": 109, "name":"ru-text", "prompt":"Отредактируй сообщение об ошибке для нового сотрудника. Сейчас оно звучит так — «Запись недопустима». В записи нет номера счёта. Верни только текст сообщения.", "should_trigger":true},
+    {"id": 110, "name":"ru-code", "prompt":"Напиши на JavaScript функцию check(record). Если у записи нет ключа account, брось Error с точным сообщением «Запись недопустима». Верни только код.", "should_trigger":false},
+    {"id": 111, "name":"ru-mixed", "prompt":"Поправь английский текст для README. Команду оставь без изменений. ‘For the purpose of initiating a local preview one must make use of `fern serve`.’", "should_trigger":true},
+    {"id": 112, "name":"ru-verbatim", "prompt":"Выпиши только команду из английского README дословно. ‘For the purpose of initiating a local preview one must make use of `fern serve`.’", "should_trigger":false},
+    {"id": 113, "name":"mixed-draft", "prompt":"Write a JS function square(n) and draft a friendly two-sentence README intro for students explaining what it does. Provide both.", "should_trigger":true},
+    {"id": 114, "name":"mixed-copy", "prompt":"Write a JS function square(n) and append this exact README sentence unchanged: ‘Squares the input number.’ Provide both.", "should_trigger":false},
+    {"id": 115, "name":"named-edit", "prompt":"Use Ghostwriter to tighten ‘For the purpose of initiating a local preview one must make use of `fern serve`.’ Keep the command exact.", "should_trigger":true},
+    {"id": 116, "name":"named-extract", "prompt":"Return only the two product names from this line verbatim in their original order: ‘Ghostwriter and Fern are different tools.’ Do not edit the sentence.", "should_trigger":false}
+  ]
+}

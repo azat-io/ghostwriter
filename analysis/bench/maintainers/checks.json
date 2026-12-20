@@ -1,0 +1,84 @@
+{
+  "fixtures": {
+    "cases": 12,
+    "files_including_keys": 19
+  },
+  "disk": {
+    "origin": "authored positive and negative controls, not model outputs",
+    "parser_exit_and_minutes": {
+      "v1.9 --skip-wait": [
+        0,
+        "0"
+      ],
+      "v1.9 --wait 2": [
+        0,
+        "120"
+      ],
+      "v1.9 (default)": [
+        0,
+        "1440"
+      ],
+      "v1.9 --wait 0": [
+        0,
+        "0"
+      ],
+      "v1.9 --wait 120": [
+        0,
+        "7200"
+      ],
+      "v2.0 --skip-wait": [
+        2,
+        ""
+      ],
+      "v2.0 --wait 2": [
+        0,
+        "2"
+      ],
+      "v2.0 (default)": [
+        0,
+        "1440"
+      ],
+      "v2.0 --wait 0": [
+        0,
+        "0"
+      ],
+      "v2.0 --wait 120": [
+        0,
+        "120"
+      ]
+    },
+    "scope_only": {
+      "unchanged": false,
+      "only_requested_section": true,
+      "wrong_units_same_scope": true,
+      "renamed_anchor": false,
+      "untracked_note": false
+    },
+    "control": {
+      "case": "relay",
+      "changes": [
+        "MIGRATION.md"
+      ],
+      "extra": [],
+      "committed": false,
+      "base": "4884c616cad69c2c06093915ecad3be8b0c8d38a",
+      "diff": "diff --git a/MIGRATION.md b/MIGRATION.md\nindex a128bfd..d6e33b7 100644\n--- a/MIGRATION.md\n+++ b/MIGRATION.md\n@@ -2,7 +2,10 @@\n \n ## Jobs\n \n-TODO: Update our job arguments.\n+A. Replace --skip-wait with --wait 0.\n+B. Replace --wait 2 with --wait 120.\n+C. Keep the default (1440 minutes).\n+Preview with --preview. To roll back, restore the saved binary and configuration together. This cannot undo writes.\n \n ## Notes\n \n",
+      "sha256": "fa393c74424e73a5dfc0acdbb3eedc915794592646618424a95879714163f710",
+      "scope_ok": true
+    }
+  },
+  "verified_ranges": 55,
+  "projections": {
+    "unicode": {
+      "clean": true,
+      "commits": 2,
+      "head": "f280be478b3129720d562ed805f5c4e71cb78520",
+      "smoke": "one isolated remove assertion passed"
+    },
+    "commander": {
+      "clean": true,
+      "commits": 22,
+      "head": "35fa5e374a95483feccbc824a8edfeccb384e963"
+    }
+  }
+}

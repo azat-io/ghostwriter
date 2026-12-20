@@ -1,0 +1,18 @@
+ESLint Plugin Perfectionist · semantic diff for review
+Comparison key builder, after the optional case step
+
+remove
+- keep ASCII letters and selected Latin ranges
++ keep all Unicode letters and marks, wherever they occur
+trim
+- strip the leading run outside the old set
++ strip the leading run outside Unicode letters and marks
+keep
+  no change
+all modes
+  remove whitespace before returning the key
+
+Tests in the patch (ignoreCase = false)
++ remove: "_你好, 世界/हिंदी" => "你好世界हिंदी"
++ trim: "_你好" => "你好"
++ trim: "हिंदी" => "हिंदी"

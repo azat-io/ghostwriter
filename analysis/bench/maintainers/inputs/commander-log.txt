@@ -1,0 +1,7 @@
+Commander.js | 11.0.0 -> 11.1.0 | selected history in chronological order
+ff0fd9e adds an error on storeOptionsAsProperties() after setting option values.
+f5413db updates TypeScript declarations for the version getter.
+7d23437 exposes defined arguments on Command.
+384f17b explicitly re-exports createCommand, createArgument and createOption from index.js.
+14edbca reverts that explicit re-export.
+67c9180 comments out the new error and its test.

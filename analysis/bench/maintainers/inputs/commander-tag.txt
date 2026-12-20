@@ -1,0 +1,8 @@
+11.1.0 snapshot relative to 11.0.0
+lib/command.js
+  registeredArguments holds the defined Argument objects. The former private _args now aliases it and is deprecated. args holds the CLI arguments after options have been removed.
+  storeOptionsAsProperties() throws if options have already been added. The separate guard for previously set values alone is commented out.
+index.js (CommonJS)
+  The exported program still has the three factory methods through its prototype. There are no explicit assignments for them.
+typings/index.d.ts
+  The getter form version() is now typed as returning string | undefined.

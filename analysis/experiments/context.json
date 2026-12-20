@@ -1,0 +1,184 @@
+[
+  {
+    "file": "SKILL.md",
+    "mandatory": true,
+    "bytes": 30446,
+    "words": 4622,
+    "tokens": 6827
+  },
+  {
+    "file": "rules/about-pages.md",
+    "mandatory": false,
+    "bytes": 15887,
+    "words": 2583,
+    "tokens": 3834
+  },
+  {
+    "file": "rules/abstractions.md",
+    "mandatory": true,
+    "bytes": 5240,
+    "words": 742,
+    "tokens": 1201
+  },
+  {
+    "file": "rules/abstruse-wording.md",
+    "mandatory": false,
+    "bytes": 14511,
+    "words": 1918,
+    "tokens": 3089
+  },
+  {
+    "file": "rules/cliches.md",
+    "mandatory": false,
+    "bytes": 16473,
+    "words": 2369,
+    "tokens": 3689
+  },
+  {
+    "file": "rules/complex-sentences.md",
+    "mandatory": true,
+    "bytes": 11780,
+    "words": 1418,
+    "tokens": 2248
+  },
+  {
+    "file": "rules/euphemisms.md",
+    "mandatory": false,
+    "bytes": 12391,
+    "words": 1916,
+    "tokens": 2950
+  },
+  {
+    "file": "rules/evaluations.md",
+    "mandatory": false,
+    "bytes": 13415,
+    "words": 2067,
+    "tokens": 3417
+  },
+  {
+    "file": "rules/explaining.md",
+    "mandatory": false,
+    "bytes": 11356,
+    "words": 1722,
+    "tokens": 2621
+  },
+  {
+    "file": "rules/facts.md",
+    "mandatory": true,
+    "bytes": 10440,
+    "words": 1450,
+    "tokens": 2162
+  },
+  {
+    "file": "rules/filler.md",
+    "mandatory": true,
+    "bytes": 5469,
+    "words": 853,
+    "tokens": 1336
+  },
+  {
+    "file": "rules/goal.md",
+    "mandatory": true,
+    "bytes": 6494,
+    "words": 829,
+    "tokens": 1158
+  },
+  {
+    "file": "rules/headings.md",
+    "mandatory": false,
+    "bytes": 12707,
+    "words": 1728,
+    "tokens": 2529
+  },
+  {
+    "file": "rules/idea-load.md",
+    "mandatory": true,
+    "bytes": 10626,
+    "words": 1685,
+    "tokens": 2588
+  },
+  {
+    "file": "rules/introductory-words.md",
+    "mandatory": false,
+    "bytes": 13921,
+    "words": 2267,
+    "tokens": 3583
+  },
+  {
+    "file": "rules/job-applications.md",
+    "mandatory": false,
+    "bytes": 15504,
+    "words": 2410,
+    "tokens": 3394
+  },
+  {
+    "file": "rules/officialese.md",
+    "mandatory": false,
+    "bytes": 14851,
+    "words": 2037,
+    "tokens": 3111
+  },
+  {
+    "file": "rules/paragraphs.md",
+    "mandatory": true,
+    "bytes": 8893,
+    "words": 1259,
+    "tokens": 1944
+  },
+  {
+    "file": "rules/promotion.md",
+    "mandatory": false,
+    "bytes": 16762,
+    "words": 2418,
+    "tokens": 3583
+  },
+  {
+    "file": "rules/redundancy.md",
+    "mandatory": true,
+    "bytes": 7924,
+    "words": 1062,
+    "tokens": 1672
+  },
+  {
+    "file": "rules/requests-to-soften.md",
+    "mandatory": false,
+    "bytes": 12910,
+    "words": 1102,
+    "tokens": 1785
+  },
+  {
+    "file": "rules/structure.md",
+    "mandatory": false,
+    "bytes": 13852,
+    "words": 1635,
+    "tokens": 2322
+  },
+  {
+    "file": "rules/syntax.md",
+    "mandatory": true,
+    "bytes": 15973,
+    "words": 2022,
+    "tokens": 3053
+  },
+  {
+    "file": "rules/unfounded-claims.md",
+    "mandatory": false,
+    "bytes": 13717,
+    "words": 1802,
+    "tokens": 2677
+  },
+  {
+    "file": "rules/vague-words.md",
+    "mandatory": false,
+    "bytes": 13581,
+    "words": 1663,
+    "tokens": 2641
+  },
+  {
+    "file": "rules/verbs.md",
+    "mandatory": true,
+    "bytes": 11523,
+    "words": 1677,
+    "tokens": 2559
+  }
+]
