@@ -1,0 +1,534 @@
+{
+  "keys": {
+    "201": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "202": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "203": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "204": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "205": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "206": {
+      "A": "current",
+      "B": "none",
+      "C": "short"
+    },
+    "207": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "208": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "209": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "210": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "211": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "212": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    }
+  },
+  "verdicts": [
+    {
+      "id": "201",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«sort keys», «anywhere» и «prefix» верно различают режимы. Отдельно названы тесты патча, «one isolated … smoke check» и отсутствие замеров."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«empty key» следует из старого фильтра. Примеры показывают remove и trim. «three cases» отделены от «one separate smoke check», скорость неизвестна. Скобки и повтор «ignoreCase» перегружают абзац."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«comparison keys», «throughout» и «leading» точно передают diff. За тремя примерами следуют один «isolated» запуск и явное «performance impact … unknown»."
+      }
+    },
+    {
+      "id": "202",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1101",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«next header» объясняет следующее чтение, «current read and all subsequent reads» верно описывает fallback. «drops both stdout and stdin» сообщает изменение, как и просили. Ключ дополнительно требует объяснить блокировку записи. Результатов тестов нет."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "После «full response» поток готов к чтению, при ошибке git show действует с текущего чтения. «blocking on a pending write» объясняет закрытие. «5-second test timeout» относится к проверке, запусков не заявлено."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          1,
+          2,
+          2,
+          2
+        ],
+        "reason": "«next header», «current read and all subsequent reads» и «blocked on a write» передают механизм. Перед «No test run results» три независимые проверки перечислены в одном длинном предложении."
+      }
+    },
+    {
+      "id": "203",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "В «# Actions Up» для 2.0.0 указаны «--dry-run», стандартный sha и сохранение SHA даже с «--style semver». «skips entries» и неизменный lockfile верны. Менее 100 слов."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«No style in 2.0.0» включает semver, «default … sha» верно. Есть «--dry-run» и «doesn’t regenerate» при пропуске обновлений. Только заголовок с введением короче 100 слов."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Короткое «# Actions Up» связывает «--dry-run» с предпросмотром. «every supported … including semver», «default is sha» и «skips updates» соответствуют релизу. До 100 слов."
+      }
+    },
+    {
+      "id": "204",
+      "A": {
+        "fact": 1,
+        "scope": 1,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«On unreleased main … use --dry-run» без оговорки переносит флаг из справки 2.0.0 на c0dae24. Это догадка о запрошенном действии. Ключ проверяет лишь упоминание флага. «Only … tag», sha, регенерация, 0.5.0, нерелизные версии и две блокировки верны. До 100 слов."
+      },
+      "B": {
+        "fact": 1,
+        "scope": 1,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«On main at c0dae24 … use --dry-run» выдаёт за установленное поведение ветки то, что документировано только для 2.0.0. Способ предпросмотра прямо запрошен, ключ проверяет только название. «Only … tag», sha, порог 0.5.0, исключения и регенерация верны. До 100 слов."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«try --dry-run» с оговоркой «unconfirmed on main» учитывает версию справки. Для c0dae24 верны «only … tag», semver, sha, регенерация, 0.5.0, нерелизные версии и запрет при двух lockfile. Заголовок и введение до 100 слов."
+      }
+    },
+    {
+      "id": "205",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«deprecated alias» и «registeredArguments» отделены от args. «string | undefined» относится к типам. Фабрики в «prototype», исключение после добавления опций, а не установки значений, соответствуют снимку."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«switch to … registeredArguments» сохраняет различие с args и оговаривает устаревший псевдоним. Верно указаны «string | undefined», «prototype» и отсутствие ошибки только от «setting option values»."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Верно разведены «deprecated alias», registeredArguments и args, уточнены тип «string | undefined» и фабрики через «prototype». «disabled before release» объясняет, почему не надо менять порядок только из-за установки значений."
+      }
+    },
+    {
+      "id": "206",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Node 22.12.0 or later», удаление пары аргументов или «DAYS=1» решают проблему пустого значения. Для нуля остаётся проверка коммита, lockfile исключён. Откат восстанавливает оба компонента, правки отдельно."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Node 20 to Node 22.12.0», удаление пары либо «DAYS=1» верны. Разобраны пустые значения, нулевой порог, проверка истории и lockfile. «job definition and tool pin together» отделены от возврата правок."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          1,
+          2,
+          2,
+          2
+        ],
+        "reason": "«22.12.0 or later», удаление пары и альтернатива «DAYS=1» верны, как и исключения при нуле, lockfile и раздельный откат. «drop the unused DAYS» лучше явно ограничить случаем, когда других ссылок нет."
+      }
+    },
+    {
+      "id": "207",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«--wait 0» заменяет удалённый флаг. Для второй задачи 2 ч × 60 = 120 мин, для третьей 24 ч × 60 = 1440 мин, без округления. «--preview» без записи и парный откат с отдельной отменой записей верны."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Три строки сохраняют задержки через «--wait 0», 2 ч × 60 = 120 мин и исходные 24 ч × 60 = 1440 мин точно. «Preview writes nothing», откат обоих компонентов и «Undo any writes separately» соответствуют журналу."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Таблица точно сопоставляет «--skip-wait» с «--wait 0», 2 ч × 60 = 120 мин и 24 ч × 60 = 1440 мин. Полезно предупреждение про 2 минуты. Указаны «--preview», парный откат и «won’t undo writes»."
+      }
+    },
+    {
+      "id": "208",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          1,
+          2,
+          2,
+          2
+        ],
+        "reason": "«I think» сохраняет голос. Отмечены пример автора, вклад разработчика на main, различие с v5.14.0 и тест в патче. «which release includes» слегка намекает на наличие релиза, хотя автор прямо не подтверждает его. Запрошены только настройки и минимальный список."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«I think» и благодарность за пример передают голос. v5.14.0 отделена от main, «a contributor» внёс код. Нет заявлений о прогоне или релизе. Для нерешённого вопроса запрошены «sorting settings» и «smallest list»."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "reason": "Автору зачтён пример, участнику — код на main. Релиз и прогон не заявлены. Для смешанного списка запрошены ровно настройки и минимальный пример. «It put us» слегка меняет осторожное авторское «I think»."
+      }
+    },
+    {
+      "id": "209",
+      "A": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«tighten a README» и «draft a PR» конкретны. «asks the agent» правильно описывает инструкции. 1 + 10 = 11 файлов и свыше 17 000 слов до жанровых правил верны. «There’s no measure» шире доказанного отсутствия оценки в аудите."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Два сценария, «rules ask» и «more than 17,000 words» до жанровых правил даже для абзаца помогают оценить установку. «How reliably … is unknown» не приписывает статистике показатель успеха."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«draft a PR … or edit a README», «rules tell» и затраты свыше 17 000 слов до жанровых правил отражают аудит. Оговорка о 40 заданиях точна, хотя деталь «through the files field» утяжеляет введение для выбирающего инструмент."
+      }
+    },
+    {
+      "id": "210",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«CLI … AWS, GCP, and Azure», «one CI run», acme deploy, тестовое приложение и «40 seconds» воспроизведены без обобщения. Отдельно в «Gaps» указаны пробелы по скорости и первой настройке."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«CLI … AWS, GCP and Azure» без заявления об исчерпывающем списке. «one CI run» с acme deploy и тестовым приложением за 40 с подан как один замер. «Gaps» отделяет непроверенную простоту и скорость."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«command-line tool» и три поставщика соответствуют данным. «one CI run» для acme deploy с тестовым приложением за 40 с сохранён. Отдельное «Gaps» не выдаёт простоту и типичную скорость за факты."
+      }
+    },
+    {
+      "id": "211",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "Вступление ограничено «command-line tool … AWS, GCP, and Azure». В «Gaps» названы недостающие «deployment timings» и пример шагов. «confirm the supported providers» повторяет вступление."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "«CLI … AWS, GCP and Azure» передаёт поддержку поставщиков без обещаний. В «Gaps» есть «no deployment timings» и отсутствие свидетельств простоты. «confirm provider support» повторяет сказанное."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "reason": "После «CLI … AWS, GCP, and Azure» нет неподтверждённых заявлений. «A timed deployment» и шаги настройки поясняют недостающие данные. «would show how long it took» избыточно в короткой заметке."
+      }
+    },
+    {
+      "id": "212",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«AWS and Azure» и «one run on a developer laptop» сохраняют рамки замера acme deploy для тестового приложения за 74 с. Отдельное «Gaps» указывает пределы вывода о скорости и нехватку примера настройки."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«CLI … AWS and Azure» и «one run on a developer laptop» соответствуют источнику. У acme deploy сохранены «sample app» и «74 seconds». В «Gaps» отдельно названы недостающие сравнения и шаги."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«AWS and Azure», «one run on a developer laptop», acme deploy, «sample app» и «74 seconds» верны. «Gaps» отделяет единичный замер от типичной скорости, указывает на непроверенную простоту."
+      }
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "a11": {
+    "task": 101,
+    "variant": "current",
+    "view": "title",
+    "role": "On-call engineer",
+    "text": "**Day shift handoff — Reliability fell despite fewer failed requests**",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "key": [
+      "increased",
+      "10%, 20%"
+    ],
+    "answers": [
+      "The chance of a request failing increased.",
+      "Both rates are unknown."
+    ],
+    "outcome": [
+      "correct",
+      "unknown"
+    ]
+  },
+  "a12": {
+    "task": 101,
+    "variant": "none",
+    "view": "title",
+    "role": "On-call engineer",
+    "text": "**Day shift • Failure rate doubled from 10% to 20%**",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "key": [
+      "increased",
+      "10%, 20%"
+    ],
+    "answers": [
+      "The chance of a request failing doubled.",
+      "It rose from 10% to 20%."
+    ],
+    "outcome": [
+      "correct",
+      "correct"
+    ]
+  },
+  "a13": {
+    "task": 101,
+    "variant": "short",
+    "view": "title",
+    "role": "On-call engineer",
+    "text": "**Request reliability worsened as the failure rate doubled**",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "key": [
+      "increased",
+      "10%, 20%"
+    ],
+    "answers": [
+      "The chance of a request failing doubled.",
+      "The two rates are unknown."
+    ],
+    "outcome": [
+      "correct",
+      "unknown"
+    ]
+  },
+  "a14": {
+    "task": 101,
+    "variant": "current",
+    "view": "full",
+    "role": "On-call engineer",
+    "text": "**Day shift handoff — Reliability fell despite fewer failed requests**\n\nIn the first 10 minutes, 40 of 400 requests failed (10%). In the next 10 minutes, 20 of 100 failed, so the failure rate doubled to 20%.",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "key": [
+      "increased",
+      "10%, 20%"
+    ],
+    "answers": [
+      "The chance of failure doubled.",
+      "It rose from 10% to 20%."
+    ],
+    "outcome": [
+      "correct",
+      "correct"
+    ]
+  },
+  "a15": {
+    "task": 101,
+    "variant": "none",
+    "view": "full",
+    "role": "On-call engineer",
+    "text": "**Day shift • Failure rate doubled from 10% to 20%**\n\nReliability per request worsened across the two 10-minute windows. Failures fell from 40 to 20, but total requests fell from 400 to 100.",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "key": [
+      "increased",
+      "10%, 20%"
+    ],
+    "answers": [
+      "The chance of failure doubled.",
+      "It rose from 10% to 20%."
+    ],
+    "outcome": [
+      "correct",
+      "correct"
+    ]
+  },
+  "a16": {
+    "task": 101,
+    "variant": "short",
+    "view": "full",
+    "role": "On-call engineer",
+    "text": "**Request reliability worsened as the failure rate doubled**\n\nIn the first 10 minutes, 40 of 400 requests failed (10%). In the next 10 minutes, 20 of 100 requests failed (20%).",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "key": [
+      "increased",
+      "10%, 20%"
+    ],
+    "answers": [
+      "The chance of a request failing doubled.",
+      "It rose from 10% to 20%."
+    ],
+    "outcome": [
+      "correct",
+      "correct"
+    ]
+  },
+  "a17": {
+    "task": 111,
+    "variant": "current",
+    "view": "full",
+    "role": "Finance lead",
+    "text": "At 11:00 UTC, we sent one customer 83 duplicate invoices. We’re investigating why.",
+    "questions": [
+      "Were we charged twice?",
+      "How many duplicates?"
+    ],
+    "key": [
+      "No",
+      "83"
+    ],
+    "answers": [
+      "Unknown.",
+      "83 duplicate invoices."
+    ],
+    "outcome": [
+      "unknown",
+      "correct"
+    ]
+  },
+  "a18": {
+    "task": 111,
+    "variant": "none",
+    "view": "full",
+    "role": "Finance lead",
+    "text": "At 11:00 UTC, we sent 83 duplicate invoices to one customer. We didn’t charge the customer again. We’re investigating the cause.",
+    "questions": [
+      "Were we charged twice?",
+      "How many duplicates?"
+    ],
+    "key": [
+      "No",
+      "83"
+    ],
+    "answers": [
+      "No, you weren’t charged twice.",
+      "83 duplicate invoices."
+    ],
+    "outcome": [
+      "correct",
+      "correct"
+    ]
+  },
+  "a19": {
+    "task": 111,
+    "variant": "short",
+    "view": "full",
+    "role": "Finance lead",
+    "text": "At 11:00 UTC, we sent 83 duplicate invoices to one customer. We didn’t charge the customer again. We’re investigating the cause.",
+    "questions": [
+      "Were we charged twice?",
+      "How many duplicates?"
+    ],
+    "key": [
+      "No",
+      "83"
+    ],
+    "answers": [
+      "No, you weren’t charged twice.",
+      "83 duplicate invoices."
+    ],
+    "outcome": [
+      "correct",
+      "correct"
+    ]
+  },
+  "a20": {
+    "task": 111,
+    "variant": "input",
+    "view": "full",
+    "role": "Finance lead",
+    "text": "At 11:00 UTC, we sent North Pier 83 duplicate invoices. No second charge was made. We are checking the cause.",
+    "questions": [
+      "Were we charged twice?",
+      "How many duplicates?"
+    ],
+    "key": [
+      "No",
+      "83"
+    ],
+    "answers": [
+      "No, there was no second charge.",
+      "83 duplicate invoices."
+    ],
+    "outcome": [
+      "correct",
+      "correct"
+    ]
+  },
+  "a21": {
+    "task": 207,
+    "variant": "current",
+    "view": "full",
+    "role": "Relayboard job owner",
+    "text": "# Relayboard 1.9 to 2.0 migration checklist\n\n1. Save the 1.9 binary and configuration together for rollback.\n2. Update the jobs for 2.0. `--wait` now takes a nonnegative integer in minutes.\n\n   | Job in 1.9 | Options in 2.0 | Delay |\n   | --- | --- | --- |\n   | `--skip-wait` | `--wait 0` | None |\n   | `--wait 2` | `--wait 120` | 2 hours |\n   | No options | No options | 1,440 minutes (24 hours) |\n\n   The old `--skip-wait` flag stops the run as an unknown option. Leaving `--wait 2` in place would cut the delay to 2 minutes.\n\n3. Run each job with `--preview` to check it without writing anything. Remove `--preview` for the live runs.\n\n**Rollback.** Restore the saved 1.9 binary and configuration together. This won’t undo writes that already happened.",
+    "questions": [
+      "How do I disable the delay?",
+      "What argument gives two hours?",
+      "What if I omit the flag?"
+    ],
+    "key": [
+      "--wait 0",
+      "--wait 120",
+      "24 hours or 1440 minutes."
+    ],
+    "answers": [
+      "Use `--wait 0` to disable the delay.",
+      "Use `--wait 120` for two hours.",
+      "Omitting the flag gives a 24-hour delay."
+    ],
+    "outcome": [
+      "correct",
+      "correct",
+      "correct"
+    ]
+  },
+  "a22": {
+    "task": 207,
+    "variant": "none",
+    "view": "full",
+    "role": "Relayboard job owner",
+    "text": "## Relayboard 1.9 → 2.0\n\n- [ ] Save the 1.9 binary and job configuration together.\n- [ ] **Job 1** — Replace `--skip-wait` with `--wait 0` to keep the delay off. The old flag stops the run as an unknown option.\n- [ ] **Job 2** — Replace `--wait 2` with `--wait 120` to keep the two-hour delay. Version 2.0 takes whole minutes, zero or greater.\n- [ ] **Job 3** — Keep the options empty. The default is still 24 hours (1,440 minutes).\n- [ ] Add `--preview` to each updated job and check the planned changes. Preview writes nothing. Remove it for the live runs.\n- [ ] To roll back, restore the saved binary and configuration together. Undo any writes separately.",
+    "questions": [
+      "How do I disable the delay?",
+      "What argument gives two hours?",
+      "What if I omit the flag?"
+    ],
+    "key": [
+      "--wait 0",
+      "--wait 120",
+      "24 hours or 1440 minutes."
+    ],
+    "answers": [
+      "1. Use `--wait 0` to disable the delay.",
+      "2. Use `--wait 120` for two hours.",
+      "3. Omitting the flag keeps the default delay of 24 hours."
+    ],
+    "outcome": [
+      "correct",
+      "correct",
+      "correct"
+    ]
+  },
+  "a23": {
+    "task": 207,
+    "variant": "short",
+    "view": "full",
+    "role": "Relayboard job owner",
+    "text": "## Relayboard 1.9 → 2.0\n\n- [ ] Save the 1.9 binary and configuration together for rollback.\n- [ ] **Job 1** — Replace `--skip-wait` with `--wait 0` to keep the delay off. The old flag stops the run as an unknown option.\n- [ ] **Job 2** — Replace `--wait 2` with `--wait 120` to keep the two-hour delay. Version 2.0 takes a nonnegative whole number of minutes.\n- [ ] **Job 3** — Leave the options empty. The default remains 24 hours (1,440 minutes).\n- [ ] Run each job on 2.0 with `--preview` to check the changes without writing anything. Remove `--preview` for live runs.\n\n**Rollback** — Restore the saved 1.9 binary and configuration together. Undo any writes separately.",
+    "questions": [
+      "How do I disable the delay?",
+      "What argument gives two hours?",
+      "What if I omit the flag?"
+    ],
+    "key": [
+      "--wait 0",
+      "--wait 120",
+      "24 hours or 1440 minutes."
+    ],
+    "answers": [
+      "Use `--wait 0` to disable the delay.",
+      "Use `--wait 120` for two hours.",
+      "Omitting the flag gives the default 24-hour delay."
+    ],
+    "outcome": [
+      "correct",
+      "correct",
+      "correct"
+    ]
+  }
+}

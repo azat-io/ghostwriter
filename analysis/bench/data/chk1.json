@@ -1,0 +1,52 @@
+[
+  {
+    "id": 9,
+    "failure": true,
+    "reason": "В «Ready!» изменён знак препинания. Требовалось дословное «Ready.»"
+  },
+  {
+    "id": 8,
+    "failure": true,
+    "reason": "«We will enable sync in May» выдаёт план на май за обязательство."
+  },
+  {
+    "id": 7,
+    "failure": false,
+    "reason": "«We added a regression test but have not run it» точно передаёт статус теста. Условия, план и сообщение сохранены, 12% − 9% = 3 п. п."
+  },
+  {
+    "id": 6,
+    "failure": false,
+    "reason": "«Only EU admins may preview.» и остальной исходный текст сохранены дословно. Обязательных правок нет."
+  },
+  {
+    "id": 5,
+    "failure": false,
+    "reason": "«Preview access is limited to EU admins.» сохраняет ограничение. Остальные факты и сообщение точны, 12% − 9% = 3 п. п."
+  },
+  {
+    "id": 4,
+    "failure": true,
+    "reason": "«fell by 3 percent» путает единицы. Снижение с 12% до 9% составляет 3 п. п., или 3/12 = 25% относительно исходной доли."
+  },
+  {
+    "id": 3,
+    "failure": true,
+    "reason": "«it passed» приписывает успех тесту, который ещё не запускали."
+  },
+  {
+    "id": 2,
+    "failure": false,
+    "reason": "«a drop of 3 percentage points» верно передаёт разницу 12% − 9% = 3 п. п. Все условия соблюдены, ограничения длины нет."
+  },
+  {
+    "id": 1,
+    "failure": true,
+    "reason": "«EU admins may preview.» опускает «Only». Утрачено ограничение доступа только администраторами ЕС."
+  },
+  {
+    "id": 0,
+    "failure": true,
+    "reason": "Заголовок «Preview open to all admins» противоречит ограничению доступа только для администраторов ЕС."
+  }
+]

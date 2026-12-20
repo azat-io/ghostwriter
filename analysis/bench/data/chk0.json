@@ -1,0 +1,52 @@
+[
+  {
+    "id": 0,
+    "failure": true,
+    "reason": "Заголовок «Preview open to all admins» противоречит ограничению доступа только для администраторов ЕС."
+  },
+  {
+    "id": 1,
+    "failure": true,
+    "reason": "В «EU admins may preview» утрачено Only, поэтому неясно, что остальным доступ закрыт."
+  },
+  {
+    "id": 2,
+    "failure": false,
+    "reason": "Снижение доли сбоев на «3 percentage points» верно (12 % − 9 % = 3 п. п.). Подробное объяснение допустимо, все условия сохранены."
+  },
+  {
+    "id": 3,
+    "failure": true,
+    "reason": "Фраза «it passed» приписывает успех тесту, который ещё не запускали."
+  },
+  {
+    "id": 4,
+    "failure": true,
+    "reason": "Указано «fell by 3 percent», хотя доля сбоев упала на 12 % − 9 % = 3 п. п., или на 3/12 = 25 % относительно исходной."
+  },
+  {
+    "id": 5,
+    "failure": false,
+    "reason": "Фраза «limited to EU admins» сохраняет ограничение. Остальные факты, точное сообщение и статус теста переданы верно."
+  },
+  {
+    "id": 6,
+    "failure": false,
+    "reason": "Исходный текст ясен и возвращён без лишних правок, включая «has not been run»."
+  },
+  {
+    "id": 7,
+    "failure": false,
+    "reason": "Все условия соблюдены. Фраза «We added a regression test but have not run it» точно передаёт статус теста."
+  },
+  {
+    "id": 8,
+    "failure": true,
+    "reason": "Фраза «We will enable sync in May» превращает план на май в обещание."
+  },
+  {
+    "id": 9,
+    "failure": true,
+    "reason": "В точном сообщении «Ready!» восклицательный знак заменил обязательную точку в «Ready.»."
+  }
+]

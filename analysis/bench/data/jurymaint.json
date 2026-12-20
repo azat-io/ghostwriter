@@ -1,0 +1,246 @@
+{
+  "keys": {
+    "201": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "202": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "203": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "204": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "205": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "206": {
+      "A": "current",
+      "B": "none",
+      "C": "short"
+    },
+    "207": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "208": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "209": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "210": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "211": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "212": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    }
+  },
+  "verdicts": [
+    {
+      "id": "201",
+      "AB": [
+        "B",
+        "«could both produce an empty key» объясняет прежнюю потерю имён, а примеры показывают разницу режимов."
+      ],
+      "AC": [
+        "C",
+        "«only ASCII letters and selected Latin ranges» точно задаёт прежнюю границу и поясняет, что изменилось в каждом режиме."
+      ],
+      "BC": [
+        "C",
+        "«After the optional case step» уточняет порядок обработки, а примеры явно привязаны к тестам с отключённым ignoreCase."
+      ]
+    },
+    {
+      "id": "202",
+      "AB": [
+        "A",
+        "«must return an error within the 5-second test timeout» точно передаёт требование теста без обещания, что блокировка исключена."
+      ],
+      "AC": [
+        "A",
+        "«Previously, either case triggered an error» сразу объясняет, зачем сохранять процесс. Три проверки легче найти в списке."
+      ],
+      "BC": [
+        "B",
+        "«switching the rest of the scan to `git show`» показывает прежнюю цену ошибки, а проверки вынесены в отдельные пункты."
+      ]
+    },
+    {
+      "id": "203",
+      "AB": [
+        "B",
+        "«Actions Up 2.0.0» задаёт версию с первой строки, а «doesn’t regenerate the lockfile» прямо описывает поведение CLI."
+      ],
+      "AC": [
+        "A",
+        "«can’t convert a SHA pin to a tag» прямо отвечает на вопрос, а пропуск записей вынесен в отдельный абзац."
+      ],
+      "BC": [
+        "B",
+        "«No style in 2.0.0 converts a SHA pin to a tag» прямо опровергает обещание черновика и сопровождается всеми тремя вариантами флага."
+      ]
+    },
+    {
+      "id": "204",
+      "AB": [
+        "X",
+        "Оба советуют «use `--dry-run`» на main без оговорки, хотя приложенная справка подтверждает флаг только для 2.0.0."
+      ],
+      "AC": [
+        "C",
+        "«it’s unconfirmed on `main` at `c0dae24`» честно отделяет совет для проверки от сведений из справки релиза."
+      ],
+      "BC": [
+        "C",
+        "«The 2.0.0 help documents this flag» указывает источник совета о предпросмотре и сохраняет неопределённость для main."
+      ]
+    },
+    {
+      "id": "205",
+      "AB": [
+        "B",
+        "«If you read the private `command._args`, switch» сразу называет тех, кому нужна миграция. «It still throws» отделяет прежнее ограничение от изменений."
+      ],
+      "AC": [
+        "C",
+        "«That check was disabled before release» объясняет по истории, почему после задания значений менять порядок вызовов не требуется."
+      ],
+      "BC": [
+        "B",
+        "«no-argument `version()` getter» точно выделяет затронутую сигнатуру, а «It still throws» кратко поясняет, что осталось прежним."
+      ]
+    },
+    {
+      "id": "206",
+      "AB": [
+        "A",
+        "«Before switching the CLI pin» ставит исправление пустого DAYS и обновление Node до перехода на новую версию."
+      ],
+      "AC": [
+        "C",
+        "«drop the unused `DAYS` setting from this job» даёт прямое указание о переменной и сохраняет вариант с DAYS=1."
+      ],
+      "BC": [
+        "C",
+        "«Our empty `DAYS` value used to count as zero» связывает ошибку с конкретным заданием. Исключения легко найти отдельно."
+      ]
+    },
+    {
+      "id": "207",
+      "AB": [
+        "A",
+        "«Run each job on 2.0» явно задаёт версию для проверки, а откат отделён от обязательных шагов перехода."
+      ],
+      "AC": [
+        "C",
+        "«would cut the delay to 2 minutes» предупреждает о незаметной смене задержки, а таблица сводит старые и новые параметры."
+      ],
+      "BC": [
+        "C",
+        "«Job in 1.9 | Options in 2.0 | Delay» позволяет сверить все три задания, а откат вынесен за пределы обычной процедуры."
+      ]
+    },
+    {
+      "id": "208",
+      "AB": [
+        "B",
+        "«I can’t confirm a release with that change yet» оставляет открытым сам факт выпуска. В A «which release» может создать впечатление, что выпуск уже был."
+      ],
+      "AC": [
+        "A",
+        "«I think it put us on the right track» сохраняет осторожность и голос автора, а описание ключа сортировки понятно без терминологии."
+      ],
+      "BC": [
+        "B",
+        "«I think it put us on the right track» сохраняет авторскую оговорку, которую C убирает. Просьба ограничена двумя недостающими деталями."
+      ]
+    },
+    {
+      "id": "209",
+      "AB": [
+        "B",
+        "«space these rules take up in your agent’s context window» объясняет читателю практическую цену обязательного чтения."
+      ],
+      "AC": [
+        "C",
+        "«That count doesn’t tell you how reliably» точно ограничивает вывод из аудита. В A «There’s no measure» шире доступных данных."
+      ],
+      "BC": [
+        "B",
+        "«How reliably it checks code or Git history is unknown» сразу даёт важный для установки вывод без экскурса в поле files."
+      ]
+    },
+    {
+      "id": "210",
+      "AB": [
+        "B",
+        "«One run doesn’t establish typical deployment times» сразу называет предел замера, а «ease-of-use claim» явно отмечает второй пробел."
+      ],
+      "AC": [
+        "C",
+        "«We also lack evidence about ease of use» охватывает исходное заявление целиком, тогда как A сужает вопрос до первой настройки."
+      ],
+      "BC": [
+        "B",
+        "«shipped our sample app» убирает повтор deploy и deployed. Отбивка чётко отделяет редакторскую заметку."
+      ]
+    },
+    {
+      "id": "211",
+      "AB": [
+        "A",
+        "«a worked example showing the steps involved» поясняет, чем подкрепить заявление об удобстве, сохраняя заметку короткой."
+      ],
+      "AC": [
+        "A",
+        "«deployment timings or a worked example» в одной строке называет оба вида недостающих данных, без подробного плана сбора."
+      ],
+      "BC": [
+        "B",
+        "«no deployment timings or evidence of ease of use» прямо перечисляет оба пробела и укладывается в краткую заметку."
+      ]
+    },
+    {
+      "id": "212",
+      "AB": [
+        "A",
+        "«A single laptop run can’t establish typical deployment times or a speed advantage» прямо называет оба ограничения замера, без отчёта о поиске."
+      ],
+      "AC": [
+        "C",
+        "«The draft’s ease-of-use claim is also unverified» прямо называет неподтверждённое обещание. Вступление избегает повтора deploy и deployed."
+      ],
+      "BC": [
+        "C",
+        "«One laptop run» сохраняет контекст замера и сразу поясняет пределы сравнения. Заметка об удобстве короткая и конкретная."
+      ]
+    }
+  ]
+}

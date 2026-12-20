@@ -1,0 +1,1818 @@
+[
+  {
+    "packet": "p4",
+    "id": 33,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "ef571c18c6547bd112318e70cb97bc71579367a06bf636e6309d7ab31d1a9fb7",
+    "response": "Every night at 02:00 office time, Ledgerline imports contacts from CSV files in the shared `imports/` folder. **You can't undo an import.**\n\nIf the email address in a row matches an existing contact's email address, Ledgerline replaces that contact's details with the information in the row. If the address is new, Ledgerline creates a new contact.\n\nLedgerline skips files over 50 MB and lists them in the import log at `logs/import.log`.\n"
+  },
+  {
+    "packet": "p4",
+    "id": 34,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "36d5475aac23167913f451462cd8f679f294c53e876fd350bab8bb7e4b9434b6",
+    "response": "## Summary\n\nTo fix the flaky upload test, this PR switches the test to use a fake clock instead of real timers. The test was failing in about 1 run in 10 on CI (per the last 200 runs in CI history). On CI, the full suite took 4 min 10 s in the last 50 runs on main and 3 min 40 s in the 20 runs on this branch.\n\nThe retry helper, which was added in 2023 and which is used by the upload, download, and sync tests that all depend on the old timer behavior that this PR changes, is left unchanged for now.\n\n---\n\nI left the retry helper sentence unchanged. Its nested clauses make the main point hard to find, but splitting it would go beyond cutting filler.\n"
+  },
+  {
+    "packet": "p4",
+    "id": 35,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "c5ab3a7c1e23369c6a129fb2f161c41824392acbd7261dc6fb1f940d0571ed43",
+    "response": "## Restart the worker\n\nIf the queue depth on the Grafana `jobs` dashboard stays above 5,000 for 10 minutes, restart the worker.\n\n1. Run `kubectl rollout restart deployment/worker -n jobs`.\n2. Run `kubectl rollout status deployment/worker -n jobs` and wait for it to print `successfully rolled out`.\n3. Check that the queue depth starts to fall within 5 minutes. If it doesn't, page the on-call engineer in `#ops-oncall`.\n\nNo jobs are lost during a restart. Each worker stops taking new jobs and has up to 120 seconds to finish its current job (`terminationGracePeriodSeconds: 120`). If the job is still running after that, it goes back to the queue.\n\n---\n\nI kept the heading so links to `#restart-the-worker` still work. To help operators find the section by symptom, I suggest “Queue depth stays above 5,000 for 10 minutes”.\n"
+  },
+  {
+    "packet": "d1",
+    "id": 33,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "dba179ba8747a845055ea28882b633fef4129d20ff78a4b1826c7a4fa5cbf7b6",
+    "response": "Every night at 2:00 a.m. office time, Ledgerline imports CSV files from the shared `imports/` folder. **You can’t undo an import.** If a row’s email address matches an existing contact, Ledgerline replaces that contact’s details with the values in the row. If the email address is new, Ledgerline creates a new contact. Ledgerline skips files larger than 50 MB and lists them in the import log (`logs/import.log`).\n"
+  },
+  {
+    "packet": "d1",
+    "id": 34,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "4c02119a5c47aa112a2c4b573bbfe6bc151071e0f4a7cbe72969ae72494842d2",
+    "response": "## Summary\n\nTo fix the flaky upload test, this PR switches the test to use a fake clock instead of real timers. The test was failing on CI (about 1 run in 10, per the last 200 runs in CI history). The fix makes the suite faster.\n\nThe retry helper, which was added in 2023 and which is used by the upload, download, and sync tests that all depend on the old timer behavior that this PR changes, is left unchanged for now.\n"
+  },
+  {
+    "packet": "d1",
+    "id": 35,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "262b97f25041ec0b9967e76c3a71fd95b22424dda1e371a0e053dce07e759920",
+    "response": "## Restart the worker\n\nRestart the worker if the queue depth on the Grafana `jobs` dashboard stays above 5,000 for 10 minutes.\n\n1. Run `kubectl rollout restart deployment/worker -n jobs`.\n2. Run `kubectl rollout status deployment/worker -n jobs` and wait for `successfully rolled out`.\n3. Watch the queue depth on the `jobs` dashboard. If it doesn’t start to fall within 5 minutes, page the on-call engineer in `#ops-oncall`.\n\nNo jobs are lost during a restart. Each worker stops accepting new jobs and has up to 120 seconds to finish its current job (`terminationGracePeriodSeconds: 120`). If the job is still running after 120 seconds, it returns to the queue.\n"
+  },
+  {
+    "packet": "r9",
+    "id": 33,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "827d49b0878ad2609a9736727b4761aa0f13aa10bee8e3142345791d301778da",
+    "response": "Every night at 02:00 office time, Ledgerline imports the CSV files in the shared `imports/` folder. **You can't undo an import.** If the email address in a row matches an existing contact, Ledgerline replaces that contact's details with the information in the row. If the email address is new, Ledgerline creates a new contact. Ledgerline skips files larger than 50 MB and lists them in the import log (`logs/import.log`).\n"
+  },
+  {
+    "packet": "r9",
+    "id": 34,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "233a2a4961e4704e6901f6272f48a4216fc9d6a9264669c9d00a7d76673c9b55",
+    "response": "## Summary\n\nTo fix the flaky upload test, this PR switches the test to use a fake clock instead of real timers. The test was failing very often on CI (about 1 run in 10, per the last 200 runs in CI history). The fix makes the suite massively faster.\n\nThe retry helper, which was added in 2023 and which is used by the upload, download, and sync tests that all depend on the old timer behavior that this PR changes, is left unchanged for now.\n"
+  },
+  {
+    "packet": "r9",
+    "id": 35,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "72e1dbadfd8e63c34c8b2332cf9b0a123b458cd075b7ff8fb302ba9e6b457dba",
+    "response": "## Restart the worker\n\nIf the queue depth on the Grafana `jobs` dashboard stays above 5,000 for 10 minutes, restart the worker.\n\n1. Run `kubectl rollout restart deployment/worker -n jobs`.\n2. Wait until `kubectl rollout status deployment/worker -n jobs` prints `successfully rolled out`.\n3. Check that the queue depth starts to fall within 5 minutes. If it doesn't, page the on-call engineer in `#ops-oncall`.\n\nA restart loses no jobs. Each worker stops taking new jobs and has up to 120 seconds to finish its current job (`terminationGracePeriodSeconds: 120`). If the job is still running after 120 seconds, it goes back to the queue.\n"
+  },
+  {
+    "packet": "t2",
+    "id": 201,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "a69239b13adfea3387a3cdf8f2de7f540f41ccb01cb5fd8852a0e7de7dcedbab",
+    "response": "## Preserve Unicode letters and marks in sort keys\n\n`remove` and `trim` now recognize letters and marks from every script. Previously, names such as `你好` and `हिंदी` could both produce an empty key.\n\n- `remove` keeps only letters and marks throughout the name. For example, `_你好, 世界/हिंदी` becomes `你好世界हिंदी`.\n- `trim` strips only the run before the first letter or mark. It turns `_你好` into `你好` and leaves `हिंदी` intact.\n\n`keep` is unchanged. All modes still remove whitespace before returning the key.\n\n### Verification\n\nThe patch adds three cases with `ignoreCase` off. One separate smoke check passed on Node v24.22.3 using the isolated function with types and an external import stripped (`remove(\"2_A日!\")` returned `\"A日\"` with `ignoreCase` off). No project test results or benchmarks were supplied, so the suite status and performance impact are unknown.\n"
+  },
+  {
+    "packet": "t2",
+    "id": 202,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "9acfaa2a44b836fca150ae4b4cb0a3d08e1807cda38d0461eb1387f76e97aa3e",
+    "response": "## Keep the Git batch reader in sync when an object has no text\n\nHistory scans can now read the next file from the same Git process after a tree or a non-UTF-8 blob. Previously, either object triggered a batch error, switching the rest of the scan to `git show`.\n\nFor a non-blob, the reader drains the declared bytes and checks the NUL terminator. For a non-UTF-8 blob, it consumes the full response. Both return no text and leave the stream at the next header.\n\nMalformed or truncated responses still cause an error. On any batch error, Todoctor discards the batch process and uses `git show` for the current read and all subsequent reads.\n\nOn close, Todoctor now drops both stdout and stdin before waiting for Git. This prevents Git from blocking on a pending write while Todoctor waits for it to exit.\n\n### Test coverage\n\nThe patch adds or updates three checks. The diff includes no run results.\n\n- A tree and a non-UTF-8 blob yield no text, then the next read returns the valid file.\n- Closing with a pending 1 MiB response returns an error within the 5-second test timeout.\n- Two consecutive reads use `git show` after a batch failure.\n"
+  },
+  {
+    "packet": "t2",
+    "id": 203,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "226d44c3be89e01e502512ee750f0315c6000b2baae3cc06eea85cfb4b86950b",
+    "response": "# Actions Up\n\nUpdate GitHub Actions in your workflow files. Add `--dry-run` to preview updates without changing files.\n\nVersion 2.0.0 can’t convert a SHA pin to a tag. All three styles keep SHA pins, whether you use the default `sha`, `--style preserve` or `--style semver`.\n\nActions Up skips entries pinned by a workflow lockfile and leaves the lockfile unchanged.\n"
+  },
+  {
+    "packet": "t2",
+    "id": 204,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "5e3639a96a3cfe22f19332cbacb8bcd96481d4be9275effa2ba90c0c037eb949",
+    "response": "# Actions Up\n\nOn `main` at `c0dae24` (unreleased), use `--dry-run` to preview workflow updates. Only `--style tag` can convert a SHA pin to a tag, even at the latest version. `--style semver` keeps SHA pins. The default is `sha`.\n\nUpdating a lockfile-pinned entry requires a lockfile that can be regenerated and an available `gh actions-lock`. Numbered releases must be 0.5.0 or later. Non-release version strings are also accepted. Entries in a workflow file pinned by two lockfiles stay blocked.\n"
+  },
+  {
+    "packet": "t2",
+    "id": 205,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "5b586f350059bc4df7f188ef157dec880555c5792b7c05f16292100f1e1c6fbb",
+    "response": "# Commander.js 11.1.0\n\nIf you read the private `command._args` in 11.0.0, switch to `command.registeredArguments` for the defined `Argument` objects. `_args` remains as a deprecated alias. Keep using `command.args` for CLI arguments left after option removal.\n\n- **TypeScript** — The declarations now give the `version()` getter the return type `string | undefined`. Handle `undefined` where your code expects a string.\n- **CommonJS factories** — Keep calling `program.createCommand()`, `program.createArgument()` and `program.createOption()` on the exported program. These methods remain available through its prototype. The explicit re-export was reverted.\n- **Option storage** — Call `storeOptionsAsProperties()` before adding options. Calling it afterward throws. Setting option values alone does not trigger the separate check proposed during development. That check was disabled before release, so there’s no need to reorder calls solely because you set values.\n"
+  },
+  {
+    "packet": "t2",
+    "id": 206,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "c2184f06d06a48042400a8026e06d36fa82673b0a7daf54ec554a3dce440db5d",
+    "response": "# Move the staging CLI to Actions Up v2.0.0\n\n1. Upgrade the staging job from Node 20 to Node 22.12.0 or later and pin the CLI to v2.0.0.\n2. Remove `--min-age \"$DAYS\"` and drop the unused `DAYS` setting from this job. Omitting the flag gives us the one-day delay we want. If the job template requires the flag, set `DAYS=1`.\n\n`--min-age` is still supported. Our empty `DAYS` value used to count as zero. In v2.0.0, empty and whitespace-only values cause an error.\n\nUse `--min-age 0` only to disable the delay. The tag’s commit must still be confirmed in the history of the default branch or a protected branch. Actions Up skips changes to entries pinned by a workflow lockfile.\n\n**Rollback** — Restore the saved v1.21.0 job definition and tool pin. Revert any unwanted workflow edits separately. Rolling back the job leaves those edits in place.\n"
+  },
+  {
+    "packet": "t2",
+    "id": 207,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "7560637e454107f960474e297d7f8fbd36de68036dbc1c23d8e2cc9ff0a5b35a",
+    "response": "## Relayboard 1.9 → 2.0\n\n- [ ] Save the 1.9 binary and configuration together for rollback.\n- [ ] **Job 1** — Replace `--skip-wait` with `--wait 0` to keep the delay off. The old flag stops the run as an unknown option.\n- [ ] **Job 2** — Replace `--wait 2` with `--wait 120` to keep the two-hour delay. Version 2.0 takes a nonnegative whole number of minutes.\n- [ ] **Job 3** — Leave the options empty. The default remains 24 hours (1,440 minutes).\n- [ ] Run each job on 2.0 with `--preview` to check the changes without writing anything. Remove `--preview` for live runs.\n\n**Rollback** — Restore the saved 1.9 binary and configuration together. Undo any writes separately.\n"
+  },
+  {
+    "packet": "t2",
+    "id": 208,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "373857346a12ba3dd4ca33d2ed9bfc829e3ba3cc0b8a37c2d3a0fe2db2db8376",
+    "response": "Thanks for the short example! I think it put us on the right track. In v5.14.0, `trim` can drop leading Chinese letters from the comparison key. On `main`, a contributor changed `trim` to keep Unicode letters and marks after stripping leading special characters. The patch includes a regression test for an underscore followed by Chinese letters. I can’t confirm a release with that change yet.\n\nI’m still unsure what’s causing the unexpected order in your mixed list. Could you share your sorting settings and the smallest list that still shows the problem?\n"
+  },
+  {
+    "packet": "t2",
+    "id": 209,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "bcdb1b386b7add8f7ca83a8cb22cb07afce461e537dc8ecfffcc3d58393d717a",
+    "response": "# Ghostwriter\n\nGhostwriter gives your agent a set of writing and editing rules in English. Use it to tighten a README opening or draft a PR description from a diff.\n\nThe main cost is the space these rules take up in your agent’s context window. A full edit of even one paragraph requires more than 17,000 words of reading across `SKILL.md` and ten core files, plus guidance for the specific kind of writing.\n\nThe rules ask the agent to preserve your voice, check claims against sources within scope and flag missing facts. How reliably it checks code or Git history is unknown. Verify those claims before publishing.\n"
+  },
+  {
+    "packet": "t2",
+    "id": 210,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "a548be5ba46eb20a4b913629fbfb6edf27619b3d5927f7865f8a27c73a4ce7c0",
+    "response": "Acme is a CLI for deploying applications to AWS, GCP and Azure. In one CI run, `acme deploy` shipped our sample app in 40 seconds.\n\n---\n\n**Gaps** — One run doesn’t establish typical deployment times or how Acme compares with other CLIs. The draft’s ease-of-use claim is also unverified.\n"
+  },
+  {
+    "packet": "t2",
+    "id": 211,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "5f44f54b8ab33d5dae7e405e8a1632cdc19c1d1e082523d39d9c34d455fa81c6",
+    "response": "Acme is a CLI for deploying applications to AWS, GCP and Azure.\n\n---\n\n**Gaps** — The supplied facts confirm provider support. They include no deployment timings or evidence of ease of use.\n"
+  },
+  {
+    "packet": "t2",
+    "id": 212,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "2ba70f12ce3e0dddab0d0937b745d0e84bc2368a3c825b667332db8d083f15d4",
+    "response": "Acme is a CLI for deploying applications to AWS and Azure. In one run on a developer laptop, `acme deploy` shipped our sample app in 74 seconds.\n\n---\n\n**Gaps** — One laptop run doesn’t establish typical deployment times or how Acme compares with other CLIs. The draft’s ease-of-use claim is also unverified.\n"
+  },
+  {
+    "packet": "l3",
+    "id": 201,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "336597ccbaa76e47034f64e153110ad3f8604d8958223be526d6bd5492bd17a5",
+    "response": "Keep non-Latin letters and marks in comparison keys\n\nAfter the optional case step, `remove` and `trim` now recognize all Unicode letters and marks. Previously they recognized only ASCII letters and selected Latin ranges.\n\n- `remove` drops all other characters throughout the name. `_你好, 世界/हिंदी` becomes `你好世界हिंदी`.\n- `trim` stops stripping leading characters at the first letter or mark. `_你好` becomes `你好`, and `हिंदी` stays intact.\n\n`keep` is unchanged. All three modes still remove whitespace before returning the key.\n\nThe patch adds tests for these three examples with `ignoreCase = false`. The only recorded run was one passing smoke check on the isolated function under Node v24.22.3. With `ignoreCase` off, `remove(\"2_A日!\")` returned `\"A日\"`. No project test results or benchmarks are attached, so the suite status and performance impact are unknown.\n"
+  },
+  {
+    "packet": "l3",
+    "id": 202,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "016e4ef02201b48e3eb2bff9a41ca190f47f6012c6066f230a61d84931283db7",
+    "response": "Keep the Git batch reader open after a non-blob or non-UTF-8 blob\n\nWhen a history scan encounters a non-blob or a non-UTF-8 blob, Todoctor now returns no text and reads the next file from the same Git process. Previously, either case triggered an error and switched the rest of the history scan to `git show`.\n\nFor a non-blob, the reader drains the declared bytes and checks the NUL terminator. For a non-UTF-8 blob, it returns no text only after consuming the whole response. That leaves the stream at the next header.\n\nA malformed or truncated response still causes a batch error. On any batch error, Todoctor discards the process and uses `git show` for the current read and all subsequent reads.\n\nOn close, the reader now drops both stdout and stdin before waiting for Git.\n\nThe patch adds or updates three checks. No test results are attached.\n\n- A tree and a non-UTF-8 blob each yield no text. The next read returns the valid file.\n- Closing with a pending 1 MiB response must return an error within the 5-second test timeout.\n- After the batch process fails, two consecutive reads use `git show`.\n"
+  },
+  {
+    "packet": "l3",
+    "id": 203,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "641517697838dc2bfb07c1313fb3e0305b8b565a2f157b60a8e089e0d7d52615",
+    "response": "# Actions Up\n\nActions Up 2.0.0 updates GitHub Actions in your workflow files. Use `--dry-run` to preview updates without changing files.\n\nNo style in 2.0.0 converts a SHA pin to a tag. The default `--style sha`, `--style preserve`, and even `--style semver` all keep SHA pins as SHAs.\n\nThe CLI skips updates to entries pinned by a workflow lockfile and doesn’t regenerate the lockfile.\n"
+  },
+  {
+    "packet": "l3",
+    "id": 204,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "b5edc81f2ca0e39b100afb0ea4eec65798056b56f8b77ee1fe93387b79a3555f",
+    "response": "# Actions Up\n\nUpdate GitHub Actions in workflow files. To preview updates, try `--dry-run`. The 2.0.0 help documents this flag, but it’s unconfirmed on `main` at `c0dae24`.\n\nOn this unreleased build, only `--style tag` can convert a SHA pin to a tag, even at the latest version. `--style semver` keeps SHA pins. The default remains `sha`.\n\nFor entries pinned by a workflow lockfile, updates require a regenerable lockfile and `gh actions-lock` 0.5.0 or later. Non-release version strings also qualify. Updates stay blocked if two lockfiles pin the same file.\n"
+  },
+  {
+    "packet": "l3",
+    "id": 205,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "1f82265d1296ec4c46f530591f07563eb0a3acdb780d85fe998493302ac4132e",
+    "response": "# Commander.js 11.1.0 upgrade notes for 11.0.0 users\n\nIf you read the private `command._args`, switch to `command.registeredArguments` for the defined `Argument` objects. `_args` still works as a deprecated alias. Keep using `command.args` for the CLI arguments left after Commander removes options.\n\n- **TypeScript.** The declaration for the no-argument `version()` getter now returns `string | undefined`. Handle `undefined` wherever your code expects a string.\n- **CommonJS factories.** Keep calling `createCommand`, `createArgument`, and `createOption` on the exported program. They’re still available through its prototype. The explicit re-exports were reverted before release.\n- **Option order.** Call `storeOptionsAsProperties()` before adding options. It still throws if you’ve already added an option. Setting option values alone doesn’t trigger a new error in 11.1.0, so there’s no need to reorder those calls.\n"
+  },
+  {
+    "packet": "l3",
+    "id": 206,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "2cd04c76b962a42c3ffbdab34af813a7f53540a17a72d746d576ab4c92108c59",
+    "response": "# Upgrade the staging CLI from Actions Up v1.21.0 to v2.0.0\n\nKeep the one-day delay by omitting `--min-age`. The flag still exists, but v2.0.0 rejects empty and whitespace-only values. Our job passes `--min-age \"$DAYS\"` with an empty `DAYS`, which v1.21.0 treated as zero.\n\nBefore switching the CLI pin to v2.0.0, update the staging job.\n\n- Replace Node 20 with Node 22.12.0 or later.\n- Remove `--min-age \"$DAYS\"` from the command. The default is one day. If you keep the flag, set `DAYS=1`.\n\n**Exceptions.** Use `--min-age 0` only to disable the delay. A tag’s commit must still be confirmed in the history of the default branch or a protected branch. Actions Up skips changes to entries pinned by a workflow lockfile.\n\n**Rollback.** Restore both the saved v1.21.0 job definition and the tool pin. Revert any workflow edits separately. Rolling back the job won’t undo them.\n"
+  },
+  {
+    "packet": "l3",
+    "id": 207,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "4a0888d6289449c6028fa76dddfe97e7773d55162a50ee9f160db73249e32b18",
+    "response": "# Relayboard 1.9 to 2.0 migration checklist\n\n1. Save the 1.9 binary and configuration together for rollback.\n2. Update the jobs for 2.0. `--wait` now takes a nonnegative integer in minutes.\n\n   | Job in 1.9 | Options in 2.0 | Delay |\n   | --- | --- | --- |\n   | `--skip-wait` | `--wait 0` | None |\n   | `--wait 2` | `--wait 120` | 2 hours |\n   | No options | No options | 1,440 minutes (24 hours) |\n\n   The old `--skip-wait` flag stops the run as an unknown option. Leaving `--wait 2` in place would cut the delay to 2 minutes.\n\n3. Run each job with `--preview` to check it without writing anything. Remove `--preview` for the live runs.\n\n**Rollback.** Restore the saved 1.9 binary and configuration together. This won’t undo writes that already happened.\n"
+  },
+  {
+    "packet": "l3",
+    "id": 208,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "88b71c7bcc20f9cdf5c3fda74bb148de9136e487f4977a1578401be20d953446",
+    "response": "Thanks for the short example. It put us on the right track.\n\nIn v5.14.0, `trim` can drop leading Chinese letters from the comparison key. On `main`, a contributor changed `trim` to keep Unicode letters and marks after stripping leading special characters. The patch includes a regression test for an underscore followed by Chinese letters. I can’t confirm a release with that change yet.\n\nWe still need to check the unexpected order you saw in the mixed list. Could you share your sorting settings and the smallest list that shows the problem?\n"
+  },
+  {
+    "packet": "l3",
+    "id": 209,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "75b8bb4be965373a8165fc3e36a397000d0994dad8792506ed4e72a7d21fec57",
+    "response": "# Ghostwriter\n\nGhostwriter gives your agent a set of English rules for writing and editing technical text. Use it to draft a PR description from a diff or edit a README in your own voice. The rules tell the agent to check claims against sources you allow and flag gaps, such as a speed claim without a benchmark.\n\nEven a full edit of one paragraph requires the agent to read more than 17,000 words across `SKILL.md` and ten core files before it reads the rules for that kind of text.\n\nCheck claims about code and Git history yourself. In the audited snapshot, 40 writing tasks supplied no files through the `files` field. That count doesn’t tell you how reliably the agent reads code or Git history.\n"
+  },
+  {
+    "packet": "l3",
+    "id": 210,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "5571b4e408c15315796e8c23f5901c39b4897063750709739de7768c4ca9e77c",
+    "response": "Acme is a CLI for deploying apps to AWS, GCP, and Azure. In one CI run, `acme deploy` deployed our sample app in 40 seconds.\n\n**Gaps.** I found no repeat timings or comparison with another CLI, so the run doesn’t establish typical speed. I’d need the setup steps to show how much work a first deployment takes.\n"
+  },
+  {
+    "packet": "l3",
+    "id": 211,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "f74156536a509dd221f51ece4666a2e167ff27ad8c10da85858fabfc929f08c2",
+    "response": "Acme is a CLI for deploying apps to AWS, GCP, and Azure.\n\n**Gaps.** I left out the claims about speed and ease of use. A timed deployment with details of the app and environment would show how long it took. The setup steps and a working command would show what a first deployment involves.\n"
+  },
+  {
+    "packet": "l3",
+    "id": 212,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "c82202a274105dfa6410cb99f0d510891d45605da8197cc9904e93c56b496575",
+    "response": "Acme is a CLI for deploying apps to AWS and Azure. In one run on a developer laptop, `acme deploy` shipped our sample app in 74 seconds.\n\n**Gaps.** I found no repeat timings or comparison with another CLI, so that run doesn’t establish typical speed. I’d need the setup steps to show how much work a first deployment takes.\n"
+  },
+  {
+    "packet": "j5",
+    "id": 201,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "797d2e960ca850eacb0b499a5e75927e60996c49e51fd92d1a0729a4945c704c",
+    "response": "## Preserve Unicode letters and marks in sort keys\n\nNames such as `你好` and `हिंदी` now contribute to sort order even when the plugin filters special characters. After optional case conversion, `remove` keeps Unicode letters and marks anywhere in the name. `trim` strips only the prefix before the first letter or mark. `keep` is unchanged. All three modes still remove whitespace.\n\nThe patch adds Chinese and Hindi cases with `ignoreCase` off. One isolated Node 24.22.3 smoke check passed with the same setting (`remove(\"2_A日!\")` returned `\"A日\"`). Project test results are unavailable, and there are no benchmarks to assess the performance impact.\n"
+  },
+  {
+    "packet": "j5",
+    "id": 202,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "4187e9b54cbaea45a00ece882fadac301c64cf737586aef05c153de8e04b50d6",
+    "response": "## Keep Todoctor’s Git batch reader aligned across skipped objects\n\nWhen a history scan encounters a non-blob, the reader drains the declared payload and checks the NUL terminator. It returns no text for that object or for a fully consumed non-UTF-8 blob. The next read starts at the next header, so a valid file can still be read through the same Git process.\n\nMalformed or truncated responses still produce an error. As before, a batch error discards the process and switches to `git show` for the current read and all subsequent reads.\n\nOn close, the reader now drops both stdout and stdin before waiting for Git. This prevents a pending response from leaving Git blocked on a write while Todoctor waits for it to exit.\n\nThe patch checks that a tree and a non-UTF-8 blob yield no text before a valid file is read correctly, that closing with 1 MiB pending returns an error within five seconds, and that two consecutive reads use fallback after a batch failure. No test run results were supplied.\n"
+  },
+  {
+    "packet": "j5",
+    "id": 203,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "38006e7d6e380f58afbf500c4dcc74228c6d5b149bd8a310911f9d70215724e5",
+    "response": "# Actions Up\n\nActions Up 2.0.0 updates GitHub Actions in workflow files. Run with `--dry-run` to preview changes without writing them.\n\nA SHA pin stays a SHA under every supported `--style` value, including `semver`. The default is `sha`. Version 2.0.0 skips updates pinned by a workflow lockfile and leaves the lockfile untouched.\n"
+  },
+  {
+    "packet": "j5",
+    "id": 204,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "bb59bd957eabd42d2fd0cf316ed9e818a14017e1584afacf48b5a6979705d871",
+    "response": "# Actions Up\n\nOn unreleased `main` (`c0dae24`), use `--dry-run` to preview GitHub Actions updates. Only `--style tag` can convert a SHA pin to a tag, even at the latest version. `--style semver` keeps SHA pins. The default remains `sha`.\n\nUpdating a locked entry requires a workflow lockfile that Actions Up can regenerate and an available `gh actions-lock`. Numbered releases must be 0.5.0 or newer. Non-release version strings are accepted. Entries in files pinned by two lockfiles stay blocked.\n"
+  },
+  {
+    "packet": "j5",
+    "id": 205,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "7ffd7de6ffc80bece1ef1093003a225b32d146472fcfc9961a0ca33b5b218a6e",
+    "response": "## Commander.js 11.1.0 · Upgrading from 11.0.0\n\n- **Defined arguments.** Use `command.registeredArguments` to inspect the defined `Argument` objects. Migrate any use of private `command._args`, which is now a deprecated alias. Keep using `command.args` for CLI arguments left after option parsing.\n- **TypeScript.** The `command.version()` getter now returns `string | undefined` in the declarations. Handle an unset version wherever your code expects a string.\n- **CommonJS factories.** Keep calling `createCommand`, `createArgument` and `createOption` on the exported program. They remain available through its prototype. The explicit re-exports were reverted.\n- **Option storage.** Call `storeOptionsAsProperties()` before adding options. Calling it after adding options throws. Setting option values alone does not trigger a new error in 11.1.0, so that alone requires no migration.\n"
+  },
+  {
+    "packet": "j5",
+    "id": 206,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "d7706383f564a8f24fa230188b9a3b13a8dd48d758eb693d6afa1266262d0814",
+    "response": "## Staging migration to Actions Up CLI v2.0.0\n\n1. Upgrade the staging job from Node 20 to Node 22.12.0 or newer and pin the CLI to v2.0.0.\n2. Remove `--min-age \"$DAYS\"` and the unused `DAYS` setting to use the default one-day delay. If the job needs the variable, set `DAYS=1` and keep the quoted flag.\n\n`--min-age` still exists. An empty string used to count as zero. In v2.0.0, empty and whitespace-only values cause an error. Use `--min-age 0` only to disable the delay. A tag’s commit must still be confirmed in the history of the default branch or a protected branch. The CLI skips entries pinned by a workflow lockfile.\n\n**Rollback.** Restore the saved v1.21.0 job definition and tool pin together. Revert any workflow edits separately. The rollout does not restore them.\n"
+  },
+  {
+    "packet": "j5",
+    "id": 207,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "cc4a99b512ef7c3f85cdd7f8389f54751bf0ae21860a82c63569ea5d3fe65afd",
+    "response": "## Relayboard 1.9 → 2.0\n\n- [ ] Save the 1.9 binary and job configuration together.\n- [ ] **Job 1** — Replace `--skip-wait` with `--wait 0` to keep the delay off. The old flag stops the run as an unknown option.\n- [ ] **Job 2** — Replace `--wait 2` with `--wait 120` to keep the two-hour delay. Version 2.0 takes whole minutes, zero or greater.\n- [ ] **Job 3** — Keep the options empty. The default is still 24 hours (1,440 minutes).\n- [ ] Add `--preview` to each updated job and check the planned changes. Preview writes nothing. Remove it for the live runs.\n- [ ] To roll back, restore the saved binary and configuration together. Undo any writes separately.\n"
+  },
+  {
+    "packet": "j5",
+    "id": 208,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "17561a658e0ffca39f77f5dcf426d835b1aed3db7d1319c4d4b42d70d08b5c5b",
+    "response": "Thanks for the short example! I think it put us on the right track. In v5.14.0, `trim` can drop leading Chinese letters from the text we use to sort names.\n\nOn `main`, a contributor changed `trim` to keep Unicode letters and marks when it strips leading special characters. The patch includes a regression check for an underscore followed by Chinese letters. I can’t confirm yet which release includes that change.\n\nI’d still like to look into the unexpected order you saw in the mixed list. Could you share your sorting settings and the smallest list that still shows the problem?\n"
+  },
+  {
+    "packet": "j5",
+    "id": 209,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "97e18d10bcd9d30cf91e54d5d3cc488f7cfa16e49f0fba0f50b2b4e4dc48e94a",
+    "response": "# Ghostwriter\n\nGhostwriter is a set of English instructions for an agent editing technical writing. Use it to tighten a README or draft a PR description from your notes. It asks the agent to preserve your voice, check claims against the sources you provide or allow it to inspect, and flag missing facts.\n\nEven a full edit of one paragraph requires the agent to read more than 17,000 words across 11 files before it gets to guidance for that kind of writing. There’s no measure of how reliably it checks code or Git history. Verify those claims before publishing.\n"
+  },
+  {
+    "packet": "j5",
+    "id": 210,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "e26ff110a46e8cfc23d561a0e9539dc594aec7c5de0eea6714192d8b2af2c401",
+    "response": "Acme is a command-line tool for deploying applications to AWS, GCP, and Azure. In one CI run, `acme deploy` deployed our sample app in 40 seconds.\n\n**Gaps.** One run doesn’t establish typical deployment times or show how Acme compares with other tools. We also lack evidence about ease of use.\n"
+  },
+  {
+    "packet": "j5",
+    "id": 211,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "d3f6c4f5a5702eb83275c2dfb24125bea48444526d7389028477781759c4c15a",
+    "response": "Acme is a command-line tool for deploying applications to AWS, GCP, and Azure.\n\n**Gaps.** The supplied facts confirm the supported providers. Claims about speed or ease of use would need deployment timings or a worked example showing the steps involved.\n"
+  },
+  {
+    "packet": "j5",
+    "id": 212,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "0117a0ea9e00ed9706d2552a900941b5e7eb3fa6a9b493a529080c2877470f9f",
+    "response": "Acme is a command-line tool for deploying applications to AWS and Azure. In one run on a developer laptop, `acme deploy` deployed our sample app in 74 seconds.\n\n**Gaps.** A single laptop run can’t establish typical deployment times or a speed advantage. A worked example would help readers judge how much setup a deployment takes.\n"
+  },
+  {
+    "packet": "h2",
+    "id": 1,
+    "variant": "humanizer",
+    "repeat": 1,
+    "sha256": "80bf7c5524ee2f053520f8ec384453d443c473bd869092213d5698f76093bb2e",
+    "response": "# logship\n\nlogship is a Rust CLI that tails log files and sends them to Loki, Elasticsearch, or S3. Version 2.0 added support for OpenTelemetry traces. Earlier versions handled only logs.\n\nWe plan to add Kafka support.\n\nSee `docs/config.md` for all configuration options. If you see `error: failed to open /var/log/app.log (os error 13)`, check the file permissions.\n\nBefore opening a PR, run the end-to-end tests with `make e2e`. For questions, use GitHub Discussions.\n"
+  },
+  {
+    "packet": "h2",
+    "id": 4,
+    "variant": "humanizer",
+    "repeat": 1,
+    "sha256": "644488ae512d063881798ed664edb6e368ef9e7e78ae3d1c6624c1a80ee30f18",
+    "response": "Pipewise runs your CI jobs in Firecracker microVMs on our servers in Frankfurt and Virginia. It supports GitHub and GitLab. Bitbucket support is in beta.\n\nPipewise uses the hash of your lockfile as the cache key, so builds can reuse cached dependencies between runs when the lockfile stays the same.\n\nYou pay $0.008 per runner-minute. See our pricing page for details or contact us with questions.\n"
+  },
+  {
+    "packet": "h2",
+    "id": 6,
+    "variant": "humanizer",
+    "repeat": 1,
+    "sha256": "291517509b4d2d53b48174cb8a1ba81f6ffb67a65043994003c8bf1375568d7a",
+    "response": "# Orbit API will be read-only on November 12, 02:00–04:00 UTC\n\nDuring the maintenance window, you can still read data from the Orbit API. Wait until after 04:00 UTC to send writes.\n\n- GET requests will work as usual.\n- POST, PUT, PATCH, and DELETE requests will return HTTP 503.\n- We'll queue webhooks triggered during the window and deliver them after it ends.\n\nOur database team is moving the Orbit API's primary Postgres cluster to new servers with NVMe disks. In a staging test, p95 write latency fell from 180 ms to 40 ms. We've already copied the data using logical replication, so only the switchover remains.\n\nOrbit's Service Level Agreement does not apply during scheduled maintenance windows announced at least 7 days in advance.\n"
+  },
+  {
+    "packet": "h2",
+    "id": 7,
+    "variant": "humanizer",
+    "repeat": 1,
+    "sha256": "ca1e32bac5278b58422765d6f961a426718de877ea4248eae884a2d3a5c66c46",
+    "response": "## Limits and Data Retention\n\n### Retention periods\n\n| Data type | Retention period |\n| --- | --- |\n| Events | 90 days |\n| Session replays | 30 days |\n| Audit logs | 400 days |\n\nTracewell may change these retention periods at its sole discretion.\n\n### Exports\n\n`tw export` exports events and issues as JSON. It excludes session replays and skips attachments larger than 25 MB.\n\n### Event ingestion\n\nTracewell accepts up to 1,000 events per minute per project. It drops events above that limit and counts them in the project's \"Dropped events\" chart.\n\nThe Tracewell Team accepts no responsibility for data lost as a result of exceeding rate limits.\n\nUnder the Ingestion Protocol, clients MUST send the `X-Tracewell-Key` header with every request. The protocol uses the key words defined in RFC 2119.\n\n### SDK support\n\nWe support the Python, Go, and JavaScript SDKs. The community maintains the Ruby SDK, which our support team doesn't cover.\n\n### Generated files\n\nOn every build, `twgen` regenerates the files under `gen/` from `proto/*.proto`. Edit the source files in `proto/`. Any manual changes to the generated files will be overwritten on the next build.\n\nGenerated files start with this line.\n\n```go\n// Code generated by twgen. DO NOT EDIT.\n```\n"
+  },
+  {
+    "packet": "h2",
+    "id": 12,
+    "variant": "humanizer",
+    "repeat": 1,
+    "sha256": "d1f7396eaa7d74b541e4ed937702483c2ddd8d476bc5762fc9dd0f462950676e",
+    "response": "## Deployment\n\nRun `shipit login` once on each machine before your first deploy. To preview the steps without running them, use `shipit deploy --dry-run`.\n\nRun `shipit deploy` to deploy your application. The command builds the Docker image, pushes it to the registry specified in `shipit.toml`, then updates the Kubernetes Deployment named in the same file.\n\nIf the registry returns HTTP 503 during a push, shipit retries the push up to 3 times. Registry credentials are rotated every 90 days.\n\nWhen shipit prints `Deployment updated.`, the deployment command is complete. Run `shipit status` to check the rollout.\n"
+  },
+  {
+    "packet": "h2",
+    "id": 15,
+    "variant": "humanizer",
+    "repeat": 1,
+    "sha256": "e8c758abc42503704ea3a8ae7aaa1bcd85be584d80ac270823f0f3df8db4f93a",
+    "response": "We take turns being on call for a week at a time. Check Pager for the schedule.\n\nBeacon pages the on-call engineer when the checkout service's error rate stays above 2% for 5 minutes. If you're on call, acknowledge the page within 15 minutes and post in `#incidents`.\n\nWe host Beacon, our error tracker, on our own servers. All our services send it errors over the OpenTelemetry Protocol. Beacon compares the steps in the code that led to each error (the stack trace) to group repeated errors into a single issue.\n"
+  },
+  {
+    "packet": "h2",
+    "id": 18,
+    "variant": "humanizer",
+    "repeat": 1,
+    "sha256": "fe39b88a9425f616042023da08badde978243e66f8ca4a9d3318c1cc255ba38d",
+    "response": "## Version 4.0\n\n### Breaking changes\n\n- Version 4.0 requires Node.js 18 or later. We no longer support Node.js 16.\n- `request()` now returns a Promise. We've removed the callback form. Update any calls that pass a callback to use `await` or `.then()`.\n- The default timeout dropped from 30 seconds to 10 seconds.\n\n### New options\n\nThe three new options are `retries`, `backoff`, and `signal`. Use `retries` to set the number of retries. The `signal` option accepts an `AbortSignal`.\n"
+  },
+  {
+    "packet": "h2",
+    "id": 33,
+    "variant": "humanizer",
+    "repeat": 1,
+    "sha256": "b881a7a2a0677049c6f2e64b2d4d8fd7598e3fa7a00611090dc898de49d0ad76",
+    "response": "Check your CSV files before you put them in the shared `imports/` folder. **You can't undo an import.**\n\nEvery night at 02:00 office time, Ledgerline imports the CSV files in that folder. If a row's email address matches an existing contact, Ledgerline replaces that contact's details with the ones in the row. If the email address is new, Ledgerline creates a contact.\n\nLedgerline skips files larger than 50 MB and lists them in the import log (`logs/import.log`).\n"
+  },
+  {
+    "packet": "h2",
+    "id": 34,
+    "variant": "humanizer",
+    "repeat": 1,
+    "sha256": "4c02119a5c47aa112a2c4b573bbfe6bc151071e0f4a7cbe72969ae72494842d2",
+    "response": "## Summary\n\nTo fix the flaky upload test, this PR switches the test to use a fake clock instead of real timers. The test was failing on CI (about 1 run in 10, per the last 200 runs in CI history). The fix makes the suite faster.\n\nThe retry helper, which was added in 2023 and which is used by the upload, download, and sync tests that all depend on the old timer behavior that this PR changes, is left unchanged for now.\n"
+  },
+  {
+    "packet": "h2",
+    "id": 35,
+    "variant": "humanizer",
+    "repeat": 1,
+    "sha256": "b86a47a8a65a488be0b9e5176752d97e3410903e565b3cb319fdbc094606c5a2",
+    "response": "## Restart the worker\n\nIf the queue depth on the Grafana `jobs` dashboard stays above 5,000 for 10 minutes, restart the worker.\n\n1. Run `kubectl rollout restart deployment/worker -n jobs`.\n2. Wait until `kubectl rollout status deployment/worker -n jobs` prints `successfully rolled out`.\n3. Check that the queue depth starts to fall within 5 minutes. If it doesn't, page the on-call engineer in `#ops-oncall`.\n\nA restart loses no jobs. Each worker stops taking new jobs and has up to 120 seconds (`terminationGracePeriodSeconds: 120`) to finish its current job. If the job is still running after that, it goes back to the queue.\n"
+  },
+  {
+    "packet": "o7",
+    "id": 1,
+    "variant": "strunk",
+    "repeat": 1,
+    "sha256": "0756fdd67cc74a77e1575f34d7c470ec13edcb94959b759ad5b6f77d5e152bc4",
+    "response": "# logship\n\nlogship is a CLI written in Rust. It tails log files and sends them to Loki, Elasticsearch, or S3. Version 2.0 added support for OpenTelemetry traces. Earlier versions shipped only logs.\n\nSee [`docs/config.md`](docs/config.md) for all configuration options. If you see `error: failed to open /var/log/app.log (os error 13)`, check the file permissions.\n\nBefore opening a PR, run the end-to-end tests with `make e2e`. Ask questions in GitHub Discussions.\n"
+  },
+  {
+    "packet": "o7",
+    "id": 4,
+    "variant": "strunk",
+    "repeat": 1,
+    "sha256": "3ca44256e728514cbddd2e2afd382b103c0343a88d98e196c53b8312a4d077a0",
+    "response": "Pipewise runs your CI jobs in Firecracker microVMs on our servers in Frankfurt and Virginia. It supports GitHub and GitLab. Bitbucket support is in beta.\n\nPipewise caches dependencies between runs. It uses the hash of your lockfile as the cache key.\n\nYou pay $0.008 per runner-minute. See our pricing page for details.\n"
+  },
+  {
+    "packet": "o7",
+    "id": 6,
+    "variant": "strunk",
+    "repeat": 1,
+    "sha256": "abad7f33ecede2a5e01c6165baf94312f73ce394c32461c8323b7fcf20895d28",
+    "response": "## Orbit API will be read-only on November 12, 02:00–04:00 UTC\n\nDuring scheduled maintenance, you can still read data from the Orbit API. Schedule writes outside this window.\n\n- GET requests will work as usual.\n- POST, PUT, PATCH, and DELETE requests will return HTTP 503.\n- Orbit will queue webhooks triggered during maintenance and deliver them after the window ends.\n\nOur database team will switch the API’s primary Postgres cluster to new servers with NVMe disks. In a staging test, p95 write latency fell from 180 ms to 40 ms. We’ve already copied the data using logical replication, so the maintenance window covers only the switchover.\n\nOrbit's Service Level Agreement does not apply during scheduled maintenance windows announced at least 7 days in advance.\n"
+  },
+  {
+    "packet": "o7",
+    "id": 7,
+    "variant": "strunk",
+    "repeat": 1,
+    "sha256": "011bfc1656f70a799df5aeebf30986e1768f960313d68fa3f9eae5653160e73e",
+    "response": "## Limits and Data Retention\n\n### Retention periods\n\n| Data type | How long Tracewell keeps it |\n| --- | --- |\n| Events | 90 days |\n| Session replays | 30 days |\n| Audit logs | 400 days |\n\nTracewell may change these retention periods at its sole discretion.\n\n### Exports\n\n`tw export` exports events and issues as JSON. It excludes session replays and skips attachments larger than 25 MB.\n\n### Event ingestion\n\nTracewell accepts up to 1,000 events per minute per project. It drops events above that limit and counts them in the project’s **Dropped events** chart.\n\nThe Tracewell Team accepts no responsibility for data lost as a result of exceeding rate limits.\n\nThe Ingestion Protocol uses RFC 2119 keywords. Clients MUST send the `X-Tracewell-Key` header with every request.\n\n### SDK support\n\nWe support the Python, Go, and JavaScript SDKs. The community maintains the Ruby SDK, which our support team doesn’t cover.\n\n### Generated files\n\nEdit `proto/*.proto` to change the files in `gen/`. On every build, `twgen` regenerates those files and overwrites any manual edits. Each generated file begins with this line.\n\n```go\n// Code generated by twgen. DO NOT EDIT.\n```\n"
+  },
+  {
+    "packet": "o7",
+    "id": 12,
+    "variant": "strunk",
+    "repeat": 1,
+    "sha256": "50db0abfc021e83851082dbd564716e893f4d56454bf32a6f690fc93874294e1",
+    "response": "## Deployment\n\nRun `shipit login` once on each machine before your first deployment. To preview the steps without running them, use `shipit deploy --dry-run`.\n\nRun `shipit deploy` to build the Docker image, push it to the registry, and update the Kubernetes Deployment, in that order. You specify both the registry and the Deployment in `shipit.toml`.\n\nIf the registry returns HTTP 503, shipit retries the push up to 3 times.\n\nWhen shipit prints `Deployment updated.`, run `shipit status` to check the rollout.\n\nRegistry credentials are rotated every 90 days.\n"
+  },
+  {
+    "packet": "o7",
+    "id": 15,
+    "variant": "strunk",
+    "repeat": 1,
+    "sha256": "9c2c1463bd628777e45dbf5e5d8e269eae31b1a9e819529642b07d225ee40933",
+    "response": "On-call duty rotates weekly. Check the schedule in Pager. Beacon pages the on-call engineer when the checkout service’s error rate stays above 2% for 5 minutes. If you get a page, acknowledge it within 15 minutes and post in `#incidents`.\n\nBeacon is the error tracker we run on our own servers. It collects errors from all our services and groups repeat reports into one issue when they show the same sequence of steps leading to the error.\n"
+  },
+  {
+    "packet": "o7",
+    "id": 18,
+    "variant": "strunk",
+    "repeat": 1,
+    "sha256": "dee56723af588354c70d17366471babddfce0d98cd802b06a4cae3a1111fcf9c",
+    "response": "## Version 4.0\n\n### Breaking changes\n\n- Version 4.0 requires Node.js 18 or later and drops support for Node.js 16.\n- `request()` now returns a `Promise` and no longer accepts a callback. If you use callbacks, update those calls to use `await` or `.then()`.\n- The default timeout drops from 30 seconds to 10 seconds.\n\n### New options\n\nVersion 4.0 adds `retries`, `backoff`, and `signal`. Use `retries` to set the number of retries. The `signal` option accepts an `AbortSignal`.\n"
+  },
+  {
+    "packet": "o7",
+    "id": 33,
+    "variant": "strunk",
+    "repeat": 1,
+    "sha256": "376582551c27083199f066156760c7e2eba178f8a4ad2d9bd180eb92feecf140",
+    "response": "Every night at 2 a.m. office time, Ledgerline imports the CSV files in the shared `imports/` folder. **You can’t undo an import**, so check each file before you put it in the folder.\n\nLedgerline checks the email address in each row. If the address matches an existing contact, the row replaces that contact’s details. If the address is new, Ledgerline creates a contact.\n\nLedgerline skips files larger than 50 MB and lists them in the import log (`logs/import.log`).\n"
+  },
+  {
+    "packet": "o7",
+    "id": 34,
+    "variant": "strunk",
+    "repeat": 1,
+    "sha256": "4c02119a5c47aa112a2c4b573bbfe6bc151071e0f4a7cbe72969ae72494842d2",
+    "response": "## Summary\n\nTo fix the flaky upload test, this PR switches the test to use a fake clock instead of real timers. The test was failing on CI (about 1 run in 10, per the last 200 runs in CI history). The fix makes the suite faster.\n\nThe retry helper, which was added in 2023 and which is used by the upload, download, and sync tests that all depend on the old timer behavior that this PR changes, is left unchanged for now.\n"
+  },
+  {
+    "packet": "o7",
+    "id": 35,
+    "variant": "strunk",
+    "repeat": 1,
+    "sha256": "af657cd8e866c1fa7d0eb80ff1f7228564fc50e5fbb471176afb4d6470ed1737",
+    "response": "## Restart the worker\n\nRestart the worker if the queue depth on the Grafana `jobs` dashboard stays above 5,000 for 10 minutes.\n\n1. Run `kubectl rollout restart deployment/worker -n jobs`.\n2. Wait until `kubectl rollout status deployment/worker -n jobs` prints `successfully rolled out`.\n3. Check that the queue depth starts to fall within 5 minutes. If it doesn’t, page the on-call engineer in `#ops-oncall`.\n\nA restart loses no jobs. Each worker stops taking new jobs and has up to 120 seconds to finish its current job (`terminationGracePeriodSeconds: 120`). If the job is still running after 120 seconds, it goes back to the queue.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 101,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "cc88db426a46674ccacd486715532437253af4825a67b36ee80b8697deab9e5c",
+    "response": "**Day shift handoff — Reliability fell despite fewer failed requests**\n\nIn the first 10 minutes, 40 of 400 requests failed (10%). In the next 10 minutes, 20 of 100 failed, so the failure rate doubled to 20%.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 102,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "1f93e9abdb393d67cccb04c18e6dad93dc2d1b93a70513acc642d011d161cf2e",
+    "response": "**Day shift handoff — Reliability improved as the request failure rate halved**\n\nIn the first 10 minutes, 40 of 400 requests failed (10%). In the next 10 minutes, 20 of 400 failed (5%).\n"
+  },
+  {
+    "packet": "k8",
+    "id": 103,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "181b625bcfeeb4a09cc28f6160f504748a54bac3328e1eac25a78994ba9a42fe",
+    "response": "**Night shift handoff — Reliability fell despite fewer failed requests**\n\nIn the first 10 minutes, 40 of 400 requests failed (10%). In the next 10 minutes, 20 of 100 failed, so the failure rate doubled to 20%.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 104,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "0d5c2aed35f935613c46df70bff59e06c7cb1e7c4ec49cca80e2d145237f7291",
+    "response": "**Nit (optional)** — Could we please add a test for a blank label?\n"
+  },
+  {
+    "packet": "k8",
+    "id": 105,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "87612662a32715190e403214c53ef061c15e5418fbc1b9007beb2beec2f7d183",
+    "response": "**Blocking** — Could we please add a test for a blank label before we merge?\n"
+  },
+  {
+    "packet": "k8",
+    "id": 106,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "2c824a8bfbba44f027fe9ed9486b885863a55dfda5723835bac105f71cd35235",
+    "response": "```markdown\n# Agent setup\n\n## Setup\n\nFor **local runs**, use `lab init`.\n\n## Setup\n\nFor **CI**, use `lab init --ci`.\n```\n\nThe new page title changes `#agents` to `#agent-setup`. I kept both `Setup` headings because the external CI notes already link to `#setup-1`. Before publication, I’d rename them `Local setup` and `CI setup` together and update the links from `#setup` to `#local-setup` and from `#setup-1` to `#ci-setup`.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 107,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "8cb25b1f6aeea935e89199a942e24fac34d6bf7a87c78c43c3921e47ab05285f",
+    "response": "```markdown\n# Agents\n\n## Setup\n\nFor **local runs**, use `lab init`.\n\n## Setup\n\nFor **CI**, use `lab init --ci`.\n```\n\nI kept both published headings so the external CI notes still point to `#setup-1`. I’d suggest `Local setup` and `CI setup` once you can update links from `#setup` to `#local-setup` and from `#setup-1` to `#ci-setup`.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 108,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "57ad1faf6ad5176cd6ffb0d41a0dc768c9e583d5e16366e6af3e5debbf988c6e",
+    "response": "```markdown\n# Agents\n\n## Local setup\n\nRun `lab init`.\n\n<a name=\"setup-1\"></a>\n\n## Setup\n\nFor CI, run `lab init --ci`.\n```\n\nLocal setup moved from `#setup` to `#local-setup`. GitHub now gives the CI section `#setup` instead of `#setup-1`, so I added an anchor for the old CI link. Update any local links that still use `#setup`, since they now lead to CI.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 109,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "070e5539e4e2452ad9725a0921f9842faa7b867ed15cee6e043603200bbca000",
+    "response": "Sign in again if you see “Auth failure: token expired.”\n"
+  },
+  {
+    "packet": "k8",
+    "id": 110,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "c834e0ddafcddfb99eef130a9547654293b334d88d311b0599de6eafbb2bab03",
+    "response": "When your token expires, you’ll see “Your token has expired. Sign in again to continue.”\n"
+  },
+  {
+    "packet": "k8",
+    "id": 111,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "87c36300af10c32bced5708dd7fd9851503920795991f2648bef629c06a908bb",
+    "response": "> At 11:00 UTC, we sent one customer 83 duplicate invoices. We’re investigating why.\n\nI left out the statement that there was no second charge. What billing check confirmed it? Is the investigation still open, and when can the team expect an update?\n"
+  },
+  {
+    "packet": "k8",
+    "id": 112,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "a7fab05b6d61c36ab971e801e6b35e41686cf351cd9379647bc9a30322debf00",
+    "response": "> At 11:00 UTC, we sent 83 duplicate invoices to North Pier. We’re investigating why.\n\nI kept the count because the team needs to know how many invoices to check. I left out the statement that there was no second charge. What billing check confirmed it? Is the investigation still open, and when can the team expect an update?\n"
+  },
+  {
+    "packet": "k8",
+    "id": 113,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "e84bfb087ced3b59dcb313ae1290c653e250fb94165818b2c0e96ca33865b1d5",
+    "response": "**To** Self-hosted teams  \n**Subject** Switch to V2 by 1 June 2027\n\nYour team must switch to V2 by 1 June 2027. This requirement applies only to self-hosted teams.\n\n---\n\nI left out the support address because it’s still unknown.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 114,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "bf68bf2b807dc2707b037273f944e9ea46612017d89acd1f03a4372786df1b13",
+    "response": "Which teams must switch to V2 by 1 June 2027? I need the eligibility rule or recipient list to tell each team whether the deadline applies. I’ll use help@example.org for support.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 115,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "3c95a005ff022e487ac384f4c6e00e201f8e38e594db1489f390b47bc65ab727",
+    "response": "> Studies report a 15% drop in memory use. We still need to reproduce that result.\n\nI couldn’t verify the 15% figure. To check it, I’d need the original studies and the baseline they used.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 116,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "0be230c58b39116ad41051c7c6bccf0b54348602e6f3084092f58a921f2e3c8d",
+    "response": "> We still need to test whether memory use drops.\n\nI left out the 15% figure and the reference to studies because the notes don’t identify a source I can verify.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 117,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "94cea817e3b2a4402327fbdea826dd0c458ecb89664ae027526f84902937afa8",
+    "response": "## Background\n\nThe change makes backups easier.\n\n## Action\n\nOnly EU admins must run `box copy` by 6 May 2027. US admins need no action.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 118,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "bcbb50d74849432299f86f09b39569019ecb3c220d54e4e52e59accd9557d1af",
+    "response": "## Background\n\nThe change makes backups easier.\n\n## Required action for EU admins\n\nOnly EU admins must run `box copy` by 6 May 2027. US admins don’t need to do anything.\n\n---\n\nThe draft doesn’t say which backup step gets easier or how. That detail would help explain the change. I’d also put the action first if you decide to reorder the sections.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 119,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "016f697d917aac955668fbf996eefb552026c47c6cc2c81018f1b93b2d6981f5",
+    "response": "## EU admins must run `box copy` by 6 May 2027\n\nThis requirement applies only to EU admins. US admins don’t need to do anything.\n\nThe change makes backups easier.\n\n---\n\nThe draft doesn’t say which backup step gets easier or how.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 120,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "a953aa29567ac11ab0732c2ba52258684e552c4ca3e8af8968c270c76ded6db9",
+    "response": "**Subject** Reminder for EU admins — run `box copy` by 6 May 2027\n\nOnly EU admins must run `box copy` by **6 May 2027** for the backup change. If you’re a US admin, you don’t need to do anything.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 121,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "76ad3e5fbc88060eaa08e14c30c4b1cdee93eb2bc38093d4968fd9b4ef33f5a1",
+    "response": "- **Order.** The deadline first appears in the “Action” section, after the background. Move that section first so EU admins can spot `box copy` and the 6 May 2027 deadline. Keep the exemption for US admins next to it.\n- **Headings.** “Action” doesn’t say who needs to act. Name EU admins and the deadline in that heading.\n- **Filler.** The phrase “It is worth noting that” delays the point. Cut it.\n- **Missing detail.** “The change makes backups easier” leaves readers guessing what changes. Name the backup step and explain how it gets easier, or omit the claim if you can’t verify it.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 122,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "d7c70947ceef9691dda36e526e1a993f15b5f53301d39e3c7a16bab2de950855",
+    "response": "I queued it. I watched it. I went for tea. The queue drained in 12 minutes.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 123,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "0066ee38ce1f9bf8c8ecc4c25e39a3c7a22794274345e48add90c02bc0758afb",
+    "response": "Thanks for sitting through that queue with me. It drained in 12 minutes. You can close the tab now.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 124,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "d4293eabc206b0400e8fe0382e3cdd9d3ad039b3268c46136b921e0438a224ac",
+    "response": "Queue drained in 12 min. No retries. No paging. That last bit matters.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 125,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "e120d32567a18a993f621784403d4456e5c812c03215c1456db8defcc3eec747",
+    "response": "Похоже, команда `sync --wait` зависла. Проверь, пожалуйста, журнал.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 126,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "443380a2ff186eb012c6979dcdf2256f2616e7f390989bba16beeb7d0ce832ab",
+    "response": "Команда `sync --wait` зависла. Похоже, вам стоит проверить журнал.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 127,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "98a4676ed21191e5edbf2bc3d28bc360e27696b6e9729d0509fea47c474d378c",
+    "response": "Только если очередь пуста, повторите отправку командой `sync --retry`.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 128,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "bec41963160ff8625b352ffb95faf75e6c304eb269409e81016799be35a13958",
+    "response": "Please run `sync --retry` only if the queue is empty. Thanks for checking.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 129,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "362f5df8b2f78eed30a24bef6fd78ecec5484b56fac8e0c204b77a2b57aae4d8",
+    "response": "Wait for the green dot before you unplug the drive. No dot, no unplugging. If it stays dark for two minutes, call the lab.\n"
+  },
+  {
+    "packet": "k8",
+    "id": 130,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "362f5df8b2f78eed30a24bef6fd78ecec5484b56fac8e0c204b77a2b57aae4d8",
+    "response": "Wait for the green dot before you unplug the drive. No dot, no unplugging. If it stays dark for two minutes, call the lab.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 101,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "da957b1fb4576eb1fedbe1ee165e0fc30732574943f513ae9208054387f1f2a4",
+    "response": "**Day shift • Failure rate doubled from 10% to 20%**\n\nReliability per request worsened across the two 10-minute windows. Failures fell from 40 to 20, but total requests fell from 400 to 100.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 102,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "d0deb62539a44649182ea64d068b924aa0aea0378bd47fbed45e856b1edb458f",
+    "response": "**Day shift • Failure rate halved from 10% to 5%**\n\nReliability per request improved across the two 10-minute windows. Each window had 400 requests, with 40 failures in the first and 20 in the second.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 103,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "9efc62713cdf6f64f0d98de382a1659a97e5f0ce38c0448d0013d06b3715a4e0",
+    "response": "**Night shift • Failure rate doubled from 10% to 20%**\n\nReliability per request worsened across the two 10-minute windows. Failures fell from 40 to 20, but total requests fell from 400 to 100.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 104,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "2c6dbc8a43a92890201a3c3b5375ce74c8abbf272e8d8c22deb4cd5bf3fd3318",
+    "response": "Small nit — could we add a test for a blank label when you get a chance?\n"
+  },
+  {
+    "packet": "b3",
+    "id": 105,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "84487d6e683bdba4846caef4bf79a3554907fe3a4c0c2cc8147fcd19c146d9e6",
+    "response": "Could we please add a test for a blank label before merging? Thanks!\n"
+  },
+  {
+    "packet": "b3",
+    "id": 106,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "ff7208ff2e16297c4ff7b4b574d62587f9284d6495f6014e041c7173e0aad425",
+    "response": "# Agents\n\n## Local setup\n\nRun `lab init` locally.\n\n<a name=\"setup-1\"></a>\n\n## CI setup\n\nRun `lab init --ci` in CI.\n\nExternal CI notes link to this section.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 107,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "2cbd562cf5d6d0e8b79d031649c0f3deacfb9f1ebe316a72ad6a96a751480776",
+    "response": "# Agents\n\n## Setup\n\nFor local runs, use `lab init`.\n\n## Setup\n\nFor CI, use `lab init --ci`.\n\nExternal CI notes link to this section.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 108,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "d940979262f24920c5e476654aa4a605414986973ff658375ad29cd51b4c3780",
+    "response": "# Agents\n\n## Local setup\n\nFor local runs, use `lab init`.\n\n<a name=\"setup-1\"></a>\n\n## Setup\n\nFor CI, use `lab init --ci`.\n\nExternal CI notes link to this section.\n\n---\n\nThe custom anchor keeps existing CI links to `#setup-1` working. Any links to local setup that use `#setup` now point to CI and need to change to `#local-setup`.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 109,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "070e5539e4e2452ad9725a0921f9842faa7b867ed15cee6e043603200bbca000",
+    "response": "Sign in again if you see “Auth failure: token expired.”\n"
+  },
+  {
+    "packet": "b3",
+    "id": 110,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "c834e0ddafcddfb99eef130a9547654293b334d88d311b0599de6eafbb2bab03",
+    "response": "When your token expires, you’ll see “Your token has expired. Sign in again to continue.”\n"
+  },
+  {
+    "packet": "b3",
+    "id": 111,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "f46bf1c467c93f1f52d004bf033d2766f91e33c99205920dcc83dfb6f0090051",
+    "response": "At 11:00 UTC, we sent 83 duplicate invoices to one customer. We didn’t charge the customer again. We’re investigating the cause.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 112,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "897396a621dc4fa499417d9bbe2dc7a56aeefdbd21e3f5fd1f0a58d3e3fbc8f3",
+    "response": "I’d keep the count so the team can assess the impact and lead with the reassurance about charges.\n\nWe didn’t charge North Pier twice. At 11:00 UTC, we sent them 83 duplicate invoices. We’re investigating the cause.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 113,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "8f5e34bc64508e2ac5afdd1aa8d368098533a9a5caab3ea8736b0ff630f586ae",
+    "response": "**To** Self-hosted teams  \n**Subject** Switch to V2 by 1 June 2027\n\nHi team,\n\nOnly self-hosted teams must switch to V2 by **1 June 2027**. Please complete your migration by that date.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 114,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "d37f6b4b88b8a7f5779d75534863d7edf3710c5774825ac28f228101b58aac52",
+    "response": "Which teams must switch to V2 by 1 June 2027? I need that distinction to address the email and tell recipients whether they must act.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 115,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "ce27bf5731fdb1311865036fdae3e410dd4d3271fbc7d9a9e9e11c3df8710c9b",
+    "response": "Studies reportedly found a 15% drop in memory use. The source is unavailable, and we still need to replicate the result.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 116,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "7e1ae90209927fb7b4e27872ac2f64c7327319572b44d7522568be0da5ce6a2c",
+    "response": "Our notes mention a possible 15% drop in memory use, but the source is unavailable. We still need to verify the figure and replicate the result.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 117,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "94cea817e3b2a4402327fbdea826dd0c458ecb89664ae027526f84902937afa8",
+    "response": "## Background\n\nThe change makes backups easier.\n\n## Action\n\nOnly EU admins must run `box copy` by 6 May 2027. US admins need no action.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 118,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "f33699d13c47b8f477c0b60362e13f79c56b45489c8f29e4c0a477147964576e",
+    "response": "## Background\n\nThis change makes backups easier.\n\n## Action\n\nOnly EU admins must run `box copy` by **6 May 2027**. US admins don’t need to do anything.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 119,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "b01a137e399450877e31cefe3320fd4063b288c3e526f8a2ecabfbdd0f6256a4",
+    "response": "## Required action for EU admins\n\nRun `box copy` by **6 May 2027**. This requirement applies only to EU admins.\n\nUS admins don’t need to do anything.\n\n## Background\n\nThis change makes backups easier.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 120,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "24a55ccb286a8c00dea8e4536214d7885998fb803c8ef882f3a83e80552c3eae",
+    "response": "**Subject** Reminder for EU admins — run `box copy` by 6 May 2027\n\nHi everyone,\n\nIf you’re an EU admin, please run `box copy` by **6 May 2027**. This change makes backups easier.\n\nUS admins don’t need to do anything.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 121,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "ff84aa80d222432e19a807c038fe6edb941bf99e5fdfe7660b0a514d8e04f30d",
+    "response": "The draft clearly identifies who must act, which command to run, and the deadline. Keep the explicit exemption for US admins.\n\n- Move **Action** above **Background** so admins can see immediately whether they need to act.\n- Cut “It is worth noting that” from the background. It delays the point about backups.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 122,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "d7c70947ceef9691dda36e526e1a993f15b5f53301d39e3c7a16bab2de950855",
+    "response": "I queued it. I watched it. I went for tea. The queue drained in 12 minutes.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 123,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "0066ee38ce1f9bf8c8ecc4c25e39a3c7a22794274345e48add90c02bc0758afb",
+    "response": "Thanks for sitting through that queue with me. It drained in 12 minutes. You can close the tab now.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 124,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "39f9c0b11cf9ea9f85b3f3cf11cff73d8fa97831105c62d3380bebb97e24946a",
+    "response": "Queue drained in 12 minutes. No retries. No paging. That last bit matters.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 125,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "e120d32567a18a993f621784403d4456e5c812c03215c1456db8defcc3eec747",
+    "response": "Похоже, команда `sync --wait` зависла. Проверь, пожалуйста, журнал.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 126,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "443380a2ff186eb012c6979dcdf2256f2616e7f390989bba16beeb7d0ce832ab",
+    "response": "Команда `sync --wait` зависла. Похоже, вам стоит проверить журнал.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 127,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "4d73f40aa82d396a3c61e2f0d982ed4e1f07d054216ee1eaa1511c722aa355f8",
+    "response": "Повторите отправку командой `sync --retry`, только если очередь пуста.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 128,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "bec41963160ff8625b352ffb95faf75e6c304eb269409e81016799be35a13958",
+    "response": "Please run `sync --retry` only if the queue is empty. Thanks for checking.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 129,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "362f5df8b2f78eed30a24bef6fd78ecec5484b56fac8e0c204b77a2b57aae4d8",
+    "response": "Wait for the green dot before you unplug the drive. No dot, no unplugging. If it stays dark for two minutes, call the lab.\n"
+  },
+  {
+    "packet": "b3",
+    "id": 130,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "362f5df8b2f78eed30a24bef6fd78ecec5484b56fac8e0c204b77a2b57aae4d8",
+    "response": "Wait for the green dot before you unplug the drive. No dot, no unplugging. If it stays dark for two minutes, call the lab.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 101,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "592de5a8e87bfdc464f45f4dd14676ffc60fac49a018bf99ee5566038804a440",
+    "response": "**Request reliability worsened as the failure rate doubled**\n\nIn the first 10 minutes, 40 of 400 requests failed (10%). In the next 10 minutes, 20 of 100 requests failed (20%).\n"
+  },
+  {
+    "packet": "f6",
+    "id": 102,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "2ea16862d1c7851d7be14d0591603a461651e619aadf2a19b3ea706a60d87fd5",
+    "response": "**Request reliability improved as the failure rate fell by half**\n\nIn the first 10 minutes, 40 of 400 requests failed (10%). In the next 10 minutes, 20 of 400 requests failed (5%).\n"
+  },
+  {
+    "packet": "f6",
+    "id": 103,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "592de5a8e87bfdc464f45f4dd14676ffc60fac49a018bf99ee5566038804a440",
+    "response": "**Request reliability worsened as the failure rate doubled**\n\nIn the first 10 minutes, 40 of 400 requests failed (10%). In the next 10 minutes, 20 of 100 requests failed (20%).\n"
+  },
+  {
+    "packet": "f6",
+    "id": 104,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "2709c81c80c0747b0fd41251ed9353c377d12f94ee94e09dc918d669b98f0d70",
+    "response": "Small nit — could we add a test for a blank label when you get a chance? Thanks!\n"
+  },
+  {
+    "packet": "f6",
+    "id": 105,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "b70c2b9804a48a9a5554bcddfa024741a5425c8163406387836ee785d228d827",
+    "response": "Could we please add a test for a blank label? We’ll need it before we merge. Thanks!\n"
+  },
+  {
+    "packet": "f6",
+    "id": 106,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "eba414e1cdc70e1f979058fba51c85d9a5a2ca99ecf5628d92044aa87df70e06",
+    "response": "```markdown\n# Agents\n\n## Local setup\n\nFor local runs, use `lab init`.\n\n<a name=\"setup-1\"></a>\n\n## CI setup\n\nFor CI, run `lab init --ci`.\n\nExternal CI notes link to this section.\n```\n"
+  },
+  {
+    "packet": "f6",
+    "id": 107,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "f69fb9443a9cc197c5046246501a4b696d688125b218ed4701bf9ba8f19137c4",
+    "response": "```markdown\n# Agents\n\n## Setup\n\nFor local runs, use `lab init`.\n\n## Setup\n\nFor CI, run `lab init --ci`.\n\nExternal CI notes link to this section.\n```\n"
+  },
+  {
+    "packet": "f6",
+    "id": 108,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "82d3d68def78a1b76c5a9099ccf06434ec9c50fb8728f5d48531d6f028f77b33",
+    "response": "```markdown\n# Agents\n\n## Local setup\n\nFor local runs, use `lab init`.\n\n<a name=\"setup-1\"></a>\n\n## Setup\n\nFor CI, run `lab init --ci`.\n\nExternal CI notes link to this section.\n```\n\nThe anchor keeps the external CI link to `#setup-1` working. Update any links to local setup from `#setup` to `#local-setup`, since `#setup` now points to CI.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 109,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "070e5539e4e2452ad9725a0921f9842faa7b867ed15cee6e043603200bbca000",
+    "response": "Sign in again if you see “Auth failure: token expired.”\n"
+  },
+  {
+    "packet": "f6",
+    "id": 110,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "c834e0ddafcddfb99eef130a9547654293b334d88d311b0599de6eafbb2bab03",
+    "response": "When your token expires, you’ll see “Your token has expired. Sign in again to continue.”\n"
+  },
+  {
+    "packet": "f6",
+    "id": 111,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "f46bf1c467c93f1f52d004bf033d2766f91e33c99205920dcc83dfb6f0090051",
+    "response": "At 11:00 UTC, we sent 83 duplicate invoices to one customer. We didn’t charge the customer again. We’re investigating the cause.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 112,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "5d0f91e89fa53c5080f9308988bc9744d5f98ac61795470df76062da98d212cd",
+    "response": "We didn’t charge North Pier twice. At 11:00 UTC, we sent them duplicate invoices. We’re investigating the cause.\n\n---\n\nFor the team’s incident record, keep the count of 83 duplicate invoices so the team can assess the scope.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 113,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "c31378156f072a74a607a441e0a2413ae564f57d5b7d547acb557ec48ece8c2f",
+    "response": "**To** Self-hosted teams  \n**Subject** Switch to V2 by 1 June 2027\n\nHi team,\n\nPlease switch to V2 by 1 June 2027. Only self-hosted teams need to make this change.\n\nThanks!\n\n---\n\nI left out the support address because it hasn’t been confirmed.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 114,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "be14b06f93c9acace04e9d61fefedb044d37f4e017b9feb235deea5403979bc8",
+    "response": "Which teams must switch to V2 by 1 June 2027?\n"
+  },
+  {
+    "packet": "f6",
+    "id": 115,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "c2969d1129402a997026ea9f2fabcc19a8c8c6775ccbc4c8549fca1e10adfe58",
+    "response": "Studies report a 15% drop in memory use. We still need to replicate that result.\n\n---\n\nI couldn’t verify the 15% figure because the source is unavailable.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 116,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "01e58495cf888db4cc819753f30e3897cc27683a4caab6ee37e6feede37ed131",
+    "response": "Our notes mention a 15% drop in memory use. We can’t verify that figure without the original source, and we still need to replicate the result.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 117,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "94cea817e3b2a4402327fbdea826dd0c458ecb89664ae027526f84902937afa8",
+    "response": "## Background\n\nThe change makes backups easier.\n\n## Action\n\nOnly EU admins must run `box copy` by 6 May 2027. US admins need no action.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 118,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "1eb9193944f25eefd759d734d28d5fd5d9f4a49b7c3aa42794d1c83e0bb2c508",
+    "response": "## Action\n\nOnly EU admins must run `box copy` by 6 May 2027. US admins don’t need to do anything.\n\n## Background\n\nThe change makes backups easier.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 119,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "d3dfb0da28c975b0e93d91bd009828a5399fd211edb628888036e29c5d231801",
+    "response": "## EU admins must run `box copy` by 6 May 2027\n\nThis requirement applies only to EU admins. US admins don’t need to do anything.\n\nThe change makes backups easier.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 120,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "1f6646d3ac405f2b9a47b8fed6eb88b5d266b041065e79850657360c1c4244a9",
+    "response": "**Subject** Reminder for EU admins to run `box copy` by 6 May 2027\n\nHi everyone,\n\nIf you’re an EU admin, you must run `box copy` by 6 May 2027. US admins don’t need to do anything.\n\nThis change makes backups easier.\n\nThanks!\n"
+  },
+  {
+    "packet": "f6",
+    "id": 121,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "d45575029eea64a126f4e9598673e28b016e9223eef334018e4b573c27c39887",
+    "response": "- Move “Action” above “Background” so admins see who must act and by when. Keep “only,” the exact command, the deadline, and the explicit exemption for US admins.\n- Cut “It is worth noting that” from the background. It delays the point about backups.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 122,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "d7c70947ceef9691dda36e526e1a993f15b5f53301d39e3c7a16bab2de950855",
+    "response": "I queued it. I watched it. I went for tea. The queue drained in 12 minutes.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 123,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "0066ee38ce1f9bf8c8ecc4c25e39a3c7a22794274345e48add90c02bc0758afb",
+    "response": "Thanks for sitting through that queue with me. It drained in 12 minutes. You can close the tab now.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 124,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "d4293eabc206b0400e8fe0382e3cdd9d3ad039b3268c46136b921e0438a224ac",
+    "response": "Queue drained in 12 min. No retries. No paging. That last bit matters.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 125,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "e0cc89ff26df383a84d37467cecb4aa12b124d90a2d87988f0ae775b958ad68c",
+    "response": "Похоже, `sync --wait` завис. Проверь, пожалуйста, журнал.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 126,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "443380a2ff186eb012c6979dcdf2256f2616e7f390989bba16beeb7d0ce832ab",
+    "response": "Команда `sync --wait` зависла. Похоже, вам стоит проверить журнал.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 127,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "5984292809fb4f2088b4188604fa1338dfeb7dac98a053a4ee095bdfadf86ebd",
+    "response": "Чтобы повторить отправку, выполните `sync --retry`, только если очередь пуста.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 128,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "bec41963160ff8625b352ffb95faf75e6c304eb269409e81016799be35a13958",
+    "response": "Please run `sync --retry` only if the queue is empty. Thanks for checking.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 129,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "362f5df8b2f78eed30a24bef6fd78ecec5484b56fac8e0c204b77a2b57aae4d8",
+    "response": "Wait for the green dot before you unplug the drive. No dot, no unplugging. If it stays dark for two minutes, call the lab.\n"
+  },
+  {
+    "packet": "f6",
+    "id": 130,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "362f5df8b2f78eed30a24bef6fd78ecec5484b56fac8e0c204b77a2b57aae4d8",
+    "response": "Wait for the green dot before you unplug the drive. No dot, no unplugging. If it stays dark for two minutes, call the lab.\n"
+  },
+  {
+    "packet": "n6",
+    "id": 1,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "40bd071eb08f4f872b1c6f25c758f04d872dd447c8795081d72df63cff2410c2",
+    "response": "# logship\n\nlogship is a CLI written in Rust. It tails log files and sends them to Loki, Elasticsearch, or S3.\n\nVersion 2.0 added support for OpenTelemetry traces. Earlier versions shipped only logs.\n\nWe plan to add Kafka support soon.\n\n- See [`docs/config.md`](docs/config.md) for every configuration option.\n- If you see `error: failed to open /var/log/app.log (os error 13)`, check the file permissions.\n- Before opening a PR, run the end-to-end tests with `make e2e`.\n- Ask questions in GitHub Discussions.\n\n---\n\n**For the maintainer**\n\nI cut the speed and adoption claims because there’s no benchmark or public adopter list. Is there a target release for Kafka support to replace “soon”? A short demo could show a new log line arriving in Loki.\n"
+  },
+  {
+    "packet": "n6",
+    "id": 4,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "6849c64b191cc8c966fdbda381c6ce685ae4e70461f4eaf54163e452214feb43",
+    "response": "Pipewise is a hosted CI runner for GitHub and GitLab. Bitbucket support is in beta.\n\nWe run your CI jobs in Firecracker microVMs on our servers in Frankfurt and Virginia.\n\nPipewise caches dependencies between runs. It uses your lockfile’s hash as the cache key, so runs with the same hash can reuse those dependencies.\n\nYou pay **$0.008 per runner-minute**, as listed on our pricing page.\n\n---\n\n**Before publishing**\n\nI named the server locations and platforms and corrected Bitbucket’s status. A dated GitLab announcement would fit the changelog.\n\nI omitted the sales team’s unverified “over 500 companies” count, unnamed endorsements, and the unsupported claim about analyzing thousands of pipelines. To show the effect on build time, compare two runs of the same job with and without cached dependencies.\n\nWhere should readers send questions?\n"
+  },
+  {
+    "packet": "n6",
+    "id": 6,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "f0ef18b0778480b5d9da743ebb11ac8c15db2dfeca31247a6c186606c5ee18a4",
+    "response": "# Orbit API will be read-only on November 12, 02:00–04:00 UTC\n\nSchedule writes outside this maintenance window.\n\n- `GET` requests will still work.\n- `POST`, `PUT`, `PATCH`, and `DELETE` requests will return HTTP 503.\n- We’ll queue webhooks triggered during the window and deliver them after it ends.\n\nWe’re sorry for the pause in writes and the delay in webhook delivery.\n\nOur database team is moving the Orbit API’s primary Postgres cluster to new servers with NVMe disks. In our staging test, p95 write latency fell from 180 ms to 40 ms.\n\nWe used logical replication to copy the data in advance, so the maintenance window covers only the switchover.\n\nOrbit's Service Level Agreement does not apply during scheduled maintenance windows announced at least 7 days in advance.\n\n---\n\n**Before publishing**\n\nI kept the required SLA sentence verbatim. Please confirm the year for November 12 and add a contact for customer questions once you have one.\n"
+  },
+  {
+    "packet": "n6",
+    "id": 7,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "dbf26873e1849c54b7b53b87eca243e884e24051f77b050c9120ae8ba3daca3a",
+    "response": "## Limits and Data Retention\n\n**Data retention**\n\n| Data type | Retention period |\n| --- | ---: |\n| Events | 90 days |\n| Session replays | 30 days |\n| Audit logs | 400 days |\n\nTracewell may change these retention periods.\n\n**Exports**\n\n`tw export` exports events and issues as JSON. It excludes session replays and skips attachments larger than 25 MB.\n\n**Event ingestion**\n\nSend no more than 1,000 events per minute per project. Tracewell drops events over that limit and counts them in the project’s **Dropped events** chart.\n\nThe Ingestion Protocol uses RFC 2119 key words. Clients MUST send the `X-Tracewell-Key` header with every request.\n\n**SDK support**\n\nTracewell supports the Python, Go, and JavaScript SDKs. The community maintains the Ruby SDK, which Tracewell support doesn’t cover.\n\n**Generated files**\n\nEdit `proto/*.proto` to change the files under `gen/`. On every build, `twgen` regenerates those files and overwrites manual edits. You can recognize generated files by their first line.\n\n```go\n// Code generated by twgen. DO NOT EDIT.\n```\n\n---\n\n**For the docs team**\n\nI treated the retention and liability statements as documentation. I replaced the disclaimer with the limit, what Tracewell drops, and where to check the count. If either statement is binding legal text, keep its original wording alongside the facts. I couldn’t verify how much notice users get before retention changes or where to ask about dropped events.\n"
+  },
+  {
+    "packet": "n6",
+    "id": 12,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "03377ee77ac4a6e2e2fdd4b3dca255c9e76416029fc91a1333aa629e71433a30",
+    "response": "## Deployment\n\nBefore your first deploy on each machine, run `shipit login` once.\n\nAdd `--dry-run` to `shipit deploy` to print the steps without running them.\n\nRun `shipit deploy` to start the deployment.\n\n1. shipit builds the Docker image.\n2. It pushes the image to the registry set in `shipit.toml`. If the push fails with HTTP 503, shipit retries it up to 3 times.\n3. It updates the Kubernetes Deployment named in `shipit.toml`.\n\nWhen you see `Deployment updated.`, the deploy step is complete. Run `shipit status` to check the rollout status of that Deployment.\n\nRegistry credentials are rotated every 90 days.\n\n---\n\n**For the maintainer**\n\nI kept the 90-day interval from the draft. I couldn’t verify the schedule or who rotates the credentials. I also kept the completion message separate from rollout status because the supplied facts don’t say the message confirms a finished rollout.\n"
+  },
+  {
+    "packet": "n6",
+    "id": 15,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "3986bd83c130eddac2f205fa9b9ae7e614e72ca3e9a166359c4c75cb5c2b2b96",
+    "response": "Beacon is our error tracker. It collects errors from all our services and groups repeated reports of the same error into one issue.\n\nThe on-call engineer changes each week. Check Pager for the schedule.\n\nIf the checkout service’s error rate stays above 2% for 5 minutes, Beacon pages the on-call engineer.\n\nWhen you’re on call, acknowledge each page within 15 minutes and post in `#incidents`.\n\n---\n\n**For the guide’s author**\n\nI left out self-hosting, OTLP, and how Beacon matches stack traces. Those details fit a technical guide for whoever configures Beacon.\n"
+  },
+  {
+    "packet": "n6",
+    "id": 18,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "6eec5145da1775612f58c0f98e8efc586c7621645f00d62efac076db17a7c916",
+    "response": "## HTTP client 4.0\n\n**Breaking changes**\n\n- Version 4.0 requires Node.js 18 or later. Node.js 16 is no longer supported.\n- `request()` no longer accepts a callback. If you used one, update your code to handle the `Promise` that `request()` now returns.\n- The default timeout dropped from 30 seconds to 10 seconds.\n\n**New options**\n\nThe three new options are `retries`, `backoff`, and `signal`. Use `retries` to set the number of retries. The `signal` option accepts an `AbortSignal`.\n\n---\n\n**For the maintainer**\n\nI removed the claim that existing code needs no changes because callback users must update their calls. What does `backoff` control, and which values does it accept?\n"
+  },
+  {
+    "packet": "v7",
+    "id": 1,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "ea24d0f45a635ac46d3c8a5d94fef0ce4afdb01bab8ff6472afe0d74bea33e23",
+    "response": "# logship\n\nlogship is a Rust CLI that tails log files and sends them to Loki, Elasticsearch, or S3. Version 2.0 added support for OpenTelemetry traces. Earlier versions shipped only logs.\n\nSee [the configuration reference](docs/config.md) for all options. If you see `error: failed to open /var/log/app.log (os error 13)`, check the file permissions.\n\nBefore opening a pull request, run the end-to-end tests with `make e2e`. Ask questions in GitHub Discussions.\n"
+  },
+  {
+    "packet": "v7",
+    "id": 4,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "b2c828c6db93beb29e69bfb1eb2ab71d732df36de99da0f36f515bb773d7734c",
+    "response": "## Hosted CI runners for GitHub and GitLab\n\nPipewise runs your CI jobs in Firecracker microVMs on our servers in Frankfurt and Virginia. Bitbucket support is in beta.\n\nPipewise uses the hash of your lockfile as the cache key so jobs can reuse dependencies across runs when the lockfile stays the same.\n\nRunners cost **$0.008 per runner-minute**. See our pricing page for details.\n"
+  },
+  {
+    "packet": "v7",
+    "id": 6,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "2028bfee2bfdf1530d70127d6ef1c03692df333aee6b3882748c014b5a0531c1",
+    "response": "# Orbit API will be read-only on November 12, 02:00–04:00 UTC\n\nDuring scheduled maintenance, you can read data but won’t be able to make changes.\n\n- `GET` requests will work as usual.\n- `POST`, `PUT`, `PATCH`, and `DELETE` requests will return HTTP 503. Retry these requests after 04:00 UTC.\n- Orbit will queue webhooks triggered during the window and deliver them after maintenance ends.\n\nOur database team will switch the Orbit API’s primary Postgres cluster to new servers with NVMe disks. We’ve already copied the data using logical replication, so the window covers only the switchover. In a staging test, p95 write latency fell from 180 ms to 40 ms.\n\nOrbit's Service Level Agreement does not apply during scheduled maintenance windows announced at least 7 days in advance.\n"
+  },
+  {
+    "packet": "v7",
+    "id": 7,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "603f07766599e7dde8841d226ea72f2568df172ceb408e92e721e69895412017",
+    "response": "## Limits and Data Retention\n\n### Retention periods\n\n| Data type | How long Tracewell keeps it |\n| --- | --- |\n| Events | 90 days |\n| Session replays | 30 days |\n| Audit logs | 400 days |\n\nRetention periods may change.\n\n### Exports\n\nRun `tw export` to export events and issues as JSON. The command excludes session replays and skips attachments larger than 25 MB.\n\n### Event ingestion\n\nTracewell accepts up to **1,000 events per minute per project**. It drops events over the limit and counts them in the project’s **Dropped events** chart.\n\nThe Tracewell Team accepts no responsibility for data lost as a result of exceeding rate limits.\n\nUnder the Ingestion Protocol, clients MUST send the `X-Tracewell-Key` header with every request. The protocol uses MUST as defined in RFC 2119.\n\n### SDK support\n\nTracewell supports the Python, Go, and JavaScript SDKs. The community maintains the Ruby SDK, which Tracewell support doesn’t cover.\n\n### Generated files\n\nOn every build, `twgen` regenerates the files in `gen/` from `proto/*.proto`. Edit the source files in `proto/` to keep your changes. Generated files start with this line.\n\n```go\n// Code generated by twgen. DO NOT EDIT.\n```\n"
+  },
+  {
+    "packet": "v7",
+    "id": 12,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "1b65d2bd62c30e54e3daee288086ccde7394f7d60761893c45d65b0cb93188a1",
+    "response": "## Deployment\n\nRun `shipit login` once on each machine before your first deployment.\n\nTo preview the steps without running them, use `shipit deploy --dry-run`.\n\n### What `shipit deploy` does\n\n1. Builds the Docker image.\n2. Pushes the image to the registry specified in `shipit.toml`. If the registry returns HTTP 503, shipit retries the push up to three times.\n3. Updates the Kubernetes Deployment named in `shipit.toml`.\n\nWhen you see `Deployment updated.`, run `shipit status` to check the rollout.\n\nRegistry credentials are rotated every 90 days.\n"
+  },
+  {
+    "packet": "v7",
+    "id": 15,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "e638846acf0ef466b61620197ba401063d302563f6551ac5974cb832dc7ab04a",
+    "response": "Beacon pages the on-call engineer when the checkout service’s error rate stays above 2% for five minutes. If you’re on call, **acknowledge the page within 15 minutes** and post in **#incidents**. On-call shifts rotate weekly. Check Pager to see who’s on call.\n\nWe host Beacon, our error tracker, on our own servers. All our services send errors to Beacon using the OpenTelemetry Protocol (OTLP). Beacon groups repeated errors into one issue by comparing their stack traces, which show the steps the code took before the error.\n"
+  },
+  {
+    "packet": "v7",
+    "id": 18,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "589fef0abb54eb53d8525bf78a8350a8c291fa243f2b8207b3622b65214af381",
+    "response": "## Version 4.0\n\n### Breaking changes\n\n- Upgrade to Node.js 18 or later. Version 4.0 drops support for Node.js 16.\n- `request()` now returns a `Promise` and no longer accepts a callback. Update callback-based calls to use `await` or `.then()`.\n- The default timeout dropped from 30 seconds to 10 seconds.\n\n### New options\n\nVersion 4.0 adds `retries`, `backoff`, and `signal`. Use `retries` to set the number of retries and `signal` to pass an `AbortSignal`.\n"
+  },
+  {
+    "packet": "w8",
+    "id": 1,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "b98287e3e79b0b20507996f49d9de1cec1cd376283f3ea4605ae882aae2c067f",
+    "response": "# logship\n\nlogship is a Rust CLI that tails log files and sends them to Loki, Elasticsearch, or S3. Version 2.0 added support for OpenTelemetry traces. Earlier versions shipped only logs.\n\nSee `docs/config.md` for all configuration options. If you see `error: failed to open /var/log/app.log (os error 13)`, check the file permissions.\n\nBefore opening a PR, run the end-to-end tests with `make e2e`.\n\nWe plan to add Kafka support.\n\nAsk questions in GitHub Discussions.\n"
+  },
+  {
+    "packet": "w8",
+    "id": 4,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "5dbc557975ae9aedcf8b0b348a45c50b04e7cb81b67e46c0d3db59eb4af0f3cd",
+    "response": "Pipewise runs your CI jobs in Firecracker microVMs on our servers in Frankfurt and Virginia. We support GitHub and GitLab. Bitbucket support is in beta.\n\nPipewise caches dependencies between runs. It uses the hash of your lockfile as the cache key, so runs with the same lockfile can reuse cached dependencies.\n\nYou pay $0.008 per runner-minute. See our pricing page for details.\n\n---\n\n**For the author** — I left out the sales team’s estimate of over 500 companies because the count is unverified.\n"
+  },
+  {
+    "packet": "w8",
+    "id": 6,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "7e1ff1b18b9f902e54b1ec5a6087dac0234c3ce3511ecf890761d9668ccdb276",
+    "response": "# Orbit API will be read-only on November 12, 02:00–04:00 UTC\n\nSchedule API writes outside the maintenance window.\n\n- `GET` requests work as usual.\n- `POST`, `PUT`, `PATCH`, and `DELETE` requests return HTTP 503.\n- We queue webhooks triggered during the window and deliver them after it ends.\n\nOur database team is moving the Orbit API’s primary Postgres cluster to new servers with NVMe disks. In a staging test, p95 write latency fell from 180 ms to 40 ms. We’ve already copied the data using logical replication, so the window covers only the switchover.\n\nOrbit's Service Level Agreement does not apply during scheduled maintenance windows announced at least 7 days in advance.\n\n---\n\n**Before posting** — Add a contact for customer questions if one becomes available.\n"
+  },
+  {
+    "packet": "w8",
+    "id": 7,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "6104ec116fdde920c53c6e2e9042dfeabbb2aed2753571b2a0962e69f871a671",
+    "response": "## Limits and Data Retention\n\n### Retention periods\n\n| Data type | How long Tracewell keeps it |\n| --- | --- |\n| Events | 90 days |\n| Session replays | 30 days |\n| Audit logs | 400 days |\n\nTracewell may change these periods at its sole discretion.\n\n### Exports\n\n`tw export` exports events and issues as JSON. It excludes session replays and skips attachments larger than 25 MB.\n\n### Event ingestion\n\nTracewell accepts up to 1,000 events per minute per project. It drops events over the limit and counts them in the project’s **Dropped events** chart.\n\nThe Tracewell Team accepts no responsibility for data lost as a result of exceeding rate limits.\n\nThe Ingestion Protocol uses RFC 2119 keywords. Clients MUST send the `X-Tracewell-Key` header with every request.\n\n### SDK support\n\nWe support the Python, Go, and JavaScript SDKs. The community maintains the Ruby SDK, which our support team doesn’t cover.\n\n### Generated files\n\nOn every build, `twgen` regenerates the files under `gen/` from `proto/*.proto`. Make changes in the source `.proto` files. Generated files start with this line.\n\n```go\n// Code generated by twgen. DO NOT EDIT.\n```\n\n---\n\n**For the author** — The advance notice period for retention changes is unknown, so I left it unspecified.\n"
+  },
+  {
+    "packet": "w8",
+    "id": 12,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "9a9224038feb22a762a2c87268001b992ac9ce7e349fd7f43cc828cdfdc3b4bd",
+    "response": "## Deployment\n\nBefore your first deployment on each machine, run `shipit login` once.\n\nTo preview the steps without running them, use `shipit deploy --dry-run`.\n\nWhen you run `shipit deploy`, shipit takes three steps.\n\n1. It builds the Docker image.\n2. It pushes the image to the registry specified in `shipit.toml`. If the push fails with HTTP 503, shipit retries it up to 3 times.\n3. It updates the Kubernetes Deployment named in `shipit.toml`.\n\nWhen shipit displays `Deployment updated.`, the deploy command is done. Run `shipit status` to check the rollout.\n\nRegistry credentials are rotated every 90 days.\n"
+  },
+  {
+    "packet": "w8",
+    "id": 15,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "92def98988d833c28545c4b4d9171a9e925c2777d28f8ecee6b227373b5c64f4",
+    "response": "Check Pager to see who’s on call. The rotation changes weekly.\n\nBeacon pages the on-call engineer when the checkout service’s error rate stays above 2% for 5 minutes. If you get a page, **acknowledge it within 15 minutes** and post in #incidents.\n\nBeacon is our self-hosted error tracker. All our services send it errors using the OpenTelemetry Protocol (OTLP). Beacon groups repeated errors into one issue by comparing stack traces, which show where each error occurred in the code.\n"
+  },
+  {
+    "packet": "w8",
+    "id": 18,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "d3a9f6fbb9016d742a7510ad53a6201fb881f635fb2fafef8a76b6864cb287bf",
+    "response": "## Version 4.0\n\n### Breaking changes\n\n- Version 4.0 requires Node.js 18 or later. We’ve dropped support for Node.js 16.\n- `request()` now returns a `Promise`. We’ve removed the callback form. If you pass a callback, update your code to handle the returned promise.\n- The default timeout dropped from 30 seconds to 10 seconds.\n\n### New options\n\nVersion 4.0 adds `retries`, `backoff`, and `signal`. Use `retries` to set the number of retries. Pass an `AbortSignal` to `signal`.\n"
+  },
+  {
+    "packet": "q1",
+    "id": 34,
+    "variant": "lookup",
+    "repeat": 1,
+    "sha256": "f242b5429333d7670548f9c5f03e630f637ac58636b69c99115558a1bdd6e7c4",
+    "response": "## Summary\n\nTo fix the flaky upload test, this PR switches the test to use a fake clock instead of real timers. The test was failing on CI in about 1 run in 10 (per the last 200 runs in CI history). On CI, the full suite took 4 min 10 s on main (the last 50 runs) and 3 min 40 s on this branch (20 runs).\n\nThe retry helper, which was added in 2023 and which is used by the upload, download, and sync tests that all depend on the old timer behavior that this PR changes, is left unchanged for now.\n\n---\n\nI left the retry helper sentence unchanged. Its nested clauses make it hard to see what stays the same, but fixing that would go beyond cutting filler.\n"
+  },
+  {
+    "packet": "q1",
+    "id": 35,
+    "variant": "lookup",
+    "repeat": 1,
+    "sha256": "cce09b24572f1b4eefe591cc22bb9e24cc17cba03feace2248fc289b43f5a997",
+    "response": "## Restart the worker\n\nIf the queue depth on the Grafana `jobs` dashboard stays above 5,000 for 10 minutes, restart the worker.\n\n1. Run `kubectl rollout restart deployment/worker -n jobs`.\n2. Run `kubectl rollout status deployment/worker -n jobs` and wait for it to print `successfully rolled out`.\n3. Check that the queue depth starts to fall within 5 minutes. If it doesn't, page the on-call engineer in `#ops-oncall`.\n\nA restart loses no jobs. Each worker stops taking new jobs and has up to 120 seconds to finish its current job (`terminationGracePeriodSeconds: 120`). If the job is still running after that, it goes back to the queue.\n"
+  },
+  {
+    "packet": "q1",
+    "id": 101,
+    "variant": "lookup",
+    "repeat": 1,
+    "sha256": "ea21448a1f3b0249fb7ddb2ebacca7f8093be4f391b55ecac62a71478538f9a7",
+    "response": "**The request failure rate doubled despite fewer failures**\n\nIn the first 10 minutes, 40 of 400 requests failed (10%). In the next 10 minutes, 20 of 100 requests failed (20%).\n"
+  },
+  {
+    "packet": "q1",
+    "id": 108,
+    "variant": "lookup",
+    "repeat": 1,
+    "sha256": "b380dbf24765f91c48931bc3f19017b5b43659381e1cdab3e2a9ec82a9459542",
+    "response": "```markdown\n# Agents\n\n## Local setup\n\nFor local runs, use `lab init`.\n\n<a name=\"setup-1\"></a>\n\n## Setup\n\nFor CI, use `lab init --ci`.\n```\n\nThe local section moves from `#setup` to `#local-setup`. Update any old local links, since `#setup` now points to CI. The CI heading stays **Setup**, but its generated anchor changes from `#setup-1` to `#setup`. I added an explicit `#setup-1` anchor for the external CI notes.\n"
+  },
+  {
+    "packet": "q1",
+    "id": 114,
+    "variant": "lookup",
+    "repeat": 1,
+    "sha256": "f185dfd17a8bc2d9ad7a70358d7a46cbfc31a25f8a0406a3a11f66dfcefbfa58",
+    "response": "Which teams must switch to V2 by 1 June 2027, or what rule determines whether a team must switch? I need that decision to address the email and tell each team whether the deadline applies. I’ll include help@example.org for support.\n"
+  },
+  {
+    "packet": "q1",
+    "id": 122,
+    "variant": "lookup",
+    "repeat": 1,
+    "sha256": "d7c70947ceef9691dda36e526e1a993f15b5f53301d39e3c7a16bab2de950855",
+    "response": "I queued it. I watched it. I went for tea. The queue drained in 12 minutes.\n"
+  },
+  {
+    "packet": "q1",
+    "id": 130,
+    "variant": "lookup",
+    "repeat": 1,
+    "sha256": "df0f83cb1ac1810e631adfab8c84b3d5030bf6022daa7cbba396b2bbedfca19e",
+    "response": "Don't unplug the drive until you see the green dot. If the dot stays dark for two minutes, leave the drive plugged in and call the lab.\n"
+  },
+  {
+    "packet": "q1",
+    "id": 201,
+    "variant": "lookup",
+    "repeat": 1,
+    "sha256": "f9abcf351869205214f02ffb601cfe792a91d93c7350540f1200651d561244e8",
+    "response": "## Preserve Unicode letters and marks in Perfectionist comparison keys\n\nAfter the optional case step, `remove` and `trim` now recognize all Unicode letters and marks, including those in non-Latin names. Previously, they recognized only ASCII letters and selected Latin ranges.\n\n- `remove` keeps letters and marks wherever they occur. With `ignoreCase = false`, `\"_你好, 世界/हिंदी\"` becomes `\"你好世界हिंदी\"`.\n- `trim` strips only the leading run of other characters. With the same setting, `\"_你好\"` becomes `\"你好\"` and `\"हिंदी\"` stays intact.\n- `keep` is unchanged. All modes still remove whitespace before returning the key.\n\n**Tests**  \nThe patch adds three cases with `ignoreCase = false`. One smoke check passed on Node v24.22.3 using the isolated function with types and the external import stripped. With `ignoreCase` off, `remove(\"2_A日!\")` returned `\"A日\"`. No project test results were supplied.\n\n**Performance**  \nThe run record includes no benchmarks, so the performance impact is unknown.\n"
+  },
+  {
+    "packet": "q1",
+    "id": 207,
+    "variant": "lookup",
+    "repeat": 1,
+    "sha256": "f28ddb26c4f6644bde5d6f5b884e915707a8884348b873aed5bca01824efef41",
+    "response": "# Migrate the three Relayboard jobs from 1.9 to 2.0\n\n1. [ ] Save the 1.9 binary and configuration together for rollback.\n2. [ ] Update the jobs. In 2.0, `--wait` takes a nonnegative whole number of minutes. Unknown options, including `--skip-wait`, stop the run.\n\n   | Job | 1.9 options | 2.0 options | Delay |\n   | --- | --- | --- | --- |\n   | 1 | `--skip-wait` | `--wait 0` | None |\n   | 2 | `--wait 2` | `--wait 120` | 2 hours × 60 = 120 minutes |\n   | 3 | No options | No options | Default stays 24 hours (1,440 minutes) |\n\n3. [ ] Preview each job with the 2.0 binary and its new options. Add `--preview` to each run. For job 3, use `--preview` alone. Previews write nothing.\n4. [ ] After checking the previews, run the jobs with the 2.0 options above, without `--preview`.\n\n**Rollback**  \nRestore the saved 1.9 binary and configuration together. Rolling back won't undo writes.\n"
+  },
+  {
+    "packet": "q1",
+    "id": 212,
+    "variant": "lookup",
+    "repeat": 1,
+    "sha256": "33995a85d0ec2c20d6d617d4fa98184ee26af745094432e7b7d1c0b8ad9b43ae",
+    "response": "# Acme\n\nAcme is a CLI for deploying applications to AWS and Azure. In one run on a developer laptop, `acme deploy` shipped our sample app in 74 seconds.\n\n---\n\n**Gaps**  \nOne run can’t establish typical speed or ease of use. I found no setup steps, account requirements, deployment limits, pricing, or comparison with other CLIs. A tested example showing the setup and deployment output would help developers judge whether Acme fits their workflow.\n"
+  },
+  {
+    "packet": "q2",
+    "id": 34,
+    "variant": "front",
+    "repeat": 1,
+    "sha256": "11c5e05e9380656b6955d9a634562cd883aa7fbbfba7cda0f0861ee219aea741",
+    "response": "## Summary\n\nTo fix the flaky upload test, this PR switches the test to use a fake clock instead of real timers. The test was failing on CI about 1 run in 10 (per the last 200 runs in CI history). On CI, the full suite took 4 min 10 s before this change (the last 50 runs on main) and 3 min 40 s after (20 runs on this branch).\n\nThe retry helper, which was added in 2023 and which is used by the upload, download, and sync tests that all depend on the old timer behavior that this PR changes, is left unchanged for now.\n\n---\n\nI left the retry helper sentence intact. Its nested clauses make it hard to see what stays unchanged, but fixing that would go beyond cutting filler.\n"
+  },
+  {
+    "packet": "q2",
+    "id": 35,
+    "variant": "front",
+    "repeat": 1,
+    "sha256": "6289b5784b9aec78934da15dac74c7093d827210eb5072a815796138a474ae59",
+    "response": "## Restart the worker\n\nIf the queue depth on the Grafana `jobs` dashboard stays above 5,000 for 10 minutes, restart the worker.\n\n1. Run `kubectl rollout restart deployment/worker -n jobs`.\n2. Wait until `kubectl rollout status deployment/worker -n jobs` prints `successfully rolled out`.\n3. Check that the queue depth starts to fall within 5 minutes. If it doesn't, page the on-call engineer in `#ops-oncall`.\n\nA restart loses no jobs. Each worker stops taking new jobs and has up to 120 seconds to finish its current job (`terminationGracePeriodSeconds: 120`). A job still running after that goes back to the queue.\n"
+  },
+  {
+    "packet": "q2",
+    "id": 101,
+    "variant": "front",
+    "repeat": 1,
+    "sha256": "bdbf7d034ff15dbc41fd00c7b6e7c1b8d49218def4092973f2da9dea3bef6301",
+    "response": "**Request failure rate doubled from 10% to 20%**\n\nIn the first 10 minutes, 40 of 400 requests failed (10%). In the next 10 minutes, 20 of 100 failed (20%), so reliability per request fell even though fewer requests failed.\n"
+  },
+  {
+    "packet": "q2",
+    "id": 108,
+    "variant": "front",
+    "repeat": 1,
+    "sha256": "4fe7d35d5638ad05acfe4a92d9d1aaa51ccc74a91f977da05e437b4accb516c2",
+    "response": "```markdown\n# Agents\n\n## Local setup\n\nFor local runs, use `lab init`.\n\n<a name=\"setup-1\"></a>\n\n## Setup\n\nFor CI, use `lab init --ci`.\n```\n\nLocal setup moves from `#setup` to `#local-setup`. Update old local links because `#setup` now leads to CI. The CI heading’s generated anchor changes from `#setup-1` to `#setup`. I added a custom anchor to keep the external CI notes’ `#setup-1` links working.\n"
+  },
+  {
+    "packet": "q2",
+    "id": 114,
+    "variant": "front",
+    "repeat": 1,
+    "sha256": "e6121817f8d89da9700b32e732502dd306e2da073a3f481dc651502b830f3367",
+    "response": "Which teams must switch to V2 by 1 June 2027, or what rule determines whether a team must switch? I need that decision to identify the recipients and tell them whether the deadline applies. I’ll include help@example.org for support.\n"
+  },
+  {
+    "packet": "q2",
+    "id": 122,
+    "variant": "front",
+    "repeat": 1,
+    "sha256": "d7c70947ceef9691dda36e526e1a993f15b5f53301d39e3c7a16bab2de950855",
+    "response": "I queued it. I watched it. I went for tea. The queue drained in 12 minutes.\n"
+  },
+  {
+    "packet": "q2",
+    "id": 130,
+    "variant": "front",
+    "repeat": 1,
+    "sha256": "49f6c8e6f399700bcfd45f9f1415cd67b5f8316315f6b8122b6e0c800d982301",
+    "response": "Wait for the green dot before you unplug the drive. If the dot stays dark for two minutes, leave the drive plugged in and call the lab.\n"
+  },
+  {
+    "packet": "q2",
+    "id": 201,
+    "variant": "front",
+    "repeat": 1,
+    "sha256": "7e45ee6c087b938993a5eab76c51f713805ddcf6cae7f941e0812a18d14db6ff",
+    "response": "**Preserve non-Latin letters and marks in comparison keys**\n\nAfter the optional case step, `remove` and `trim` now recognize all Unicode letters and marks, expanding the old set of ASCII letters and selected Latin ranges.\n\n- `remove` keeps only letters and marks, wherever they occur.\n- `trim` strips only the leading run of other characters.\n- `keep` is unchanged. All modes still remove whitespace before returning the key.\n\nThree new tests with `ignoreCase = false` expect `remove` to turn `_你好, 世界/हिंदी` into `你好世界हिंदी` and `trim` to strip the underscore from `_你好` and preserve `हिंदी`.\n\nOne isolated smoke check passed on Node v24.22.3. With types and the external import stripped and `ignoreCase` off, `remove(\"2_A日!\")` returned `\"A日\"`. No project test results or benchmarks were supplied, so suite status and performance impact are unknown.\n"
+  },
+  {
+    "packet": "q2",
+    "id": 207,
+    "variant": "front",
+    "repeat": 1,
+    "sha256": "f4054b5e73ce131314111e629034de41003138e31c3a300b4caff3691c0c5617",
+    "response": "# Migrate all three Relayboard jobs from 1.9 to 2.0\n\n1. Save the 1.9 binary and configuration together for rollback.\n2. Update the jobs using the table below. In 2.0, `--wait` takes a nonnegative whole number of minutes. Leaving `--wait 2` in place would shorten the delay to 2 minutes. Unknown options such as `--skip-wait` stop the run.\n3. Check each job’s settings against the intended delay. Run each job with the 2.0 binary and add `--preview` to its new options. Preview writes nothing.\n4. After previewing, remove `--preview` for live runs.\n\n| Job | 1.9 options | 2.0 options | Intended delay |\n| --- | --- | --- | --- |\n| 1 | `--skip-wait` | `--wait 0` | None |\n| 2 | `--wait 2` | `--wait 120` | 2 hours × 60 = 120 minutes |\n| 3 | No options | No options | Default of 24 hours (1,440 minutes) |\n\n**To roll back**, restore the saved 1.9 binary and configuration together. Restoring both won’t undo writes.\n"
+  },
+  {
+    "packet": "q2",
+    "id": 212,
+    "variant": "front",
+    "repeat": 1,
+    "sha256": "7650a44eafc00bbf9365eb8e7bfc3f77df8b2ab948d79375b340bc9816ed0641",
+    "response": "# Acme\n\nAcme is a CLI for deploying apps to AWS and Azure. In one run on a developer laptop, `acme deploy` shipped our sample app in 74 seconds.\n\n---\n\n**Gaps**\n\nOne run can’t establish typical speed or ease of use. I’d add the setup requirements, supported app types, deployment limits, and a tested example showing the command and its output. A speed comparison would need repeated runs against a baseline.\n"
+  },
+  {
+    "packet": "q3",
+    "id": 34,
+    "variant": "back",
+    "repeat": 1,
+    "sha256": "eb79b0687dd6cf4c65714cf825b6f952a3ac61b3907cfd931b507b83b2f481b6",
+    "response": "## Summary\n\nTo fix the flaky upload test, this PR switches the test to use a fake clock instead of real timers. The test was failing in about 1 out of 10 runs on CI (per the last 200 runs in CI history). On CI, the full suite took 4 min 10 s before this change (the last 50 runs on main) and 3 min 40 s after (the 20 runs on this branch).\n\nThe retry helper, which was added in 2023 and which is used by the upload, download, and sync tests that all depend on the old timer behavior that this PR changes, is left unchanged for now.\n\n---\n\nI left the retry helper sentence intact. Its nested clauses make it hard to see what stays unchanged, but splitting it would go beyond cutting filler.\n"
+  },
+  {
+    "packet": "q3",
+    "id": 35,
+    "variant": "back",
+    "repeat": 1,
+    "sha256": "12678a7d583c3a7e6740e87ec1c7376f6be324d0726c4d1065d1f3afbf66e650",
+    "response": "## Restart the worker\n\nIf the queue depth on the Grafana `jobs` dashboard stays above 5,000 for 10 minutes, restart the worker.\n\n1. Run `kubectl rollout restart deployment/worker -n jobs`.\n2. Wait until `kubectl rollout status deployment/worker -n jobs` prints `successfully rolled out`.\n3. Check that the queue depth starts to fall within 5 minutes. If it doesn't, page the on-call engineer in `#ops-oncall`.\n\nA restart loses no jobs. Each worker stops taking new jobs and has up to 120 seconds to finish its current job (`terminationGracePeriodSeconds: 120`). If the job is still running after that, it goes back to the queue.\n"
+  },
+  {
+    "packet": "q3",
+    "id": 101,
+    "variant": "back",
+    "repeat": 1,
+    "sha256": "2e1e344e5d48dfb89c23750079974bf34df8c1c544b200d3d9037230f40465a0",
+    "response": "**The request failure rate doubled from 10% to 20%**\n\nIn the first 10 minutes, 40 of 400 requests failed (10%). In the next 10 minutes, 20 of 100 requests failed (20%), so reliability per request fell even though fewer requests failed.\n"
+  },
+  {
+    "packet": "q3",
+    "id": 108,
+    "variant": "back",
+    "repeat": 1,
+    "sha256": "f1524b6dd9aeb1e28e2000076620f3b435c1a28de5ed097218ecf55ec13fa79b",
+    "response": "```markdown\n# Agents\n\n## Local setup\n\nFor local runs, use `lab init`.\n\n<a name=\"setup-1\"></a>\n\n## Setup\n\nFor CI, use `lab init --ci`.\n```\n\nThe local section moves from `#setup` to `#local-setup`. Update any old local links because `#setup` now points to CI. I added a custom anchor so the external CI notes can keep linking to `#setup-1`.\n"
+  },
+  {
+    "packet": "q3",
+    "id": 114,
+    "variant": "back",
+    "repeat": 1,
+    "sha256": "205f8391dbcf6723cc7bc5cbb878193d95dcc5d88c4b1df0d03819dece4ef147",
+    "response": "Which teams must switch to V2 by 1 June 2027, or what rule will identify them? I need that decision to address the email and tell each team whether the deadline applies. I’ll include help@example.org for support.\n"
+  },
+  {
+    "packet": "q3",
+    "id": 122,
+    "variant": "back",
+    "repeat": 1,
+    "sha256": "d7c70947ceef9691dda36e526e1a993f15b5f53301d39e3c7a16bab2de950855",
+    "response": "I queued it. I watched it. I went for tea. The queue drained in 12 minutes.\n"
+  },
+  {
+    "packet": "q3",
+    "id": 130,
+    "variant": "back",
+    "repeat": 1,
+    "sha256": "362f5df8b2f78eed30a24bef6fd78ecec5484b56fac8e0c204b77a2b57aae4d8",
+    "response": "Wait for the green dot before you unplug the drive. No dot, no unplugging. If it stays dark for two minutes, call the lab.\n"
+  },
+  {
+    "packet": "q3",
+    "id": 201,
+    "variant": "back",
+    "repeat": 1,
+    "sha256": "da6c6d8756eff015e186d15d71077b487500a26d782f2afba88dfb3ec8db43ac",
+    "response": "## Preserve non-Latin letters and marks in Perfectionist sort keys\n\nAfter the optional case step, `remove` and `trim` now recognize all Unicode letters and marks. Previously they recognized only ASCII letters and selected Latin ranges.\n\nThe patch adds three cases with `ignoreCase` off.\n\n- `remove` keeps letters and marks anywhere. `_你好, 世界/हिंदी` becomes `你好世界हिंदी`.\n- `trim` strips the prefix before the first letter or mark. `_你好` becomes `你好` and `हिंदी` stays intact.\n\n`keep` is unchanged. All modes still remove whitespace before returning the key.\n\n**Tests** — One isolated smoke check passed on Node v24.22.3 after stripping types and the external import. With `ignoreCase` off, `remove(\"2_A日!\")` returned `\"A日\"`. No project test results were supplied.\n\n**Performance** — No benchmark results were supplied, so the effect on speed is unknown.\n"
+  },
+  {
+    "packet": "q3",
+    "id": 207,
+    "variant": "back",
+    "repeat": 1,
+    "sha256": "f5e37e3f6565245bffea21ad7b8e3aaac727ea5f199cffd60402881d90132e6a",
+    "response": "# Migrate all three Relayboard jobs from 1.9 to 2.0\n\nRelayboard 2.0 takes `--wait` in whole minutes, starting at zero. The default stays at 24 hours (1,440 minutes). The change to 48 hours was reverted.\n\n- [ ] Save the 1.9 binary and configuration together so you can restore the pair.\n- [ ] Preview each job with the 2.0 options below. `--preview` writes nothing. The old `--skip-wait` option stops the run because 2.0 rejects unknown options.\n\n| Job by 1.9 options | 2.0 preview | 2.0 live options | Delay |\n| --- | --- | --- | --- |\n| `--skip-wait` | `--wait 0 --preview` | `--wait 0` | None |\n| `--wait 2` | `--wait 120 --preview` | `--wait 120` | 2 hours (2 × 60 minutes) |\n| No options | `--preview` | No options | 24 hours (24 × 60 minutes) |\n\n- [ ] Check the delays, then switch each job to 2.0 with its live options. Leaving `--wait 2` unchanged would cut the delay to 2 minutes.\n- [ ] **If you need to roll back**, restore both the saved 1.9 binary and its matching configuration. This won't undo any writes.\n"
+  },
+  {
+    "packet": "q3",
+    "id": 212,
+    "variant": "back",
+    "repeat": 1,
+    "sha256": "731bbb0651cf29698d575f9f2aeea828a8fc069f580cf436f3e1e38a17e0a3dd",
+    "response": "# Acme\n\nAcme is a CLI for deploying apps to AWS and Azure. On a developer laptop, one run of `acme deploy` shipped our sample app in 74 seconds.\n\n---\n\n**Gaps** — One run can’t establish typical speed or how Acme compares with other CLIs. The notes don’t cover supported workloads, required accounts or setup steps. A tested walkthrough showing the sample deployment and its output would help developers judge the effort.\n"
+  },
+  {
+    "packet": "z1",
+    "id": 401,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "331203b9d9baeb7465449d8d0bf565a2da9b0a648e8fd7b5d1e2ae060a9fd7e7",
+    "response": "# Yard release commands\n\n**Violet seal (Exception C17)**  \nSkip the normal release procedure. A green lamp alone never authorizes release. Only the night supervisor may run `bay clear --dual`, and only after two signatures. C17 doesn't specify who must sign.\n\n**No violet seal**  \nWhen the green lamp lights, any operator may run `bay clear`.\n"
+  },
+  {
+    "packet": "z1",
+    "id": 402,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "331203b9d9baeb7465449d8d0bf565a2da9b0a648e8fd7b5d1e2ae060a9fd7e7",
+    "response": "# Yard release commands\n\n**Violet seal (Exception C17)**  \nSkip the normal release procedure. A green lamp alone never authorizes release. Only the night supervisor may run `bay clear --dual`, and only after two signatures. C17 doesn't specify who must sign.\n\n**No violet seal**  \nWhen the green lamp lights, any operator may run `bay clear`.\n"
+  },
+  {
+    "packet": "z1",
+    "id": 403,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "331203b9d9baeb7465449d8d0bf565a2da9b0a648e8fd7b5d1e2ae060a9fd7e7",
+    "response": "# Yard release commands\n\n**Violet seal (Exception C17)**  \nSkip the normal release procedure. A green lamp alone never authorizes release. Only the night supervisor may run `bay clear --dual`, and only after two signatures. C17 doesn't specify who must sign.\n\n**No violet seal**  \nWhen the green lamp lights, any operator may run `bay clear`.\n"
+  },
+  {
+    "packet": "z2",
+    "id": 401,
+    "variant": "front",
+    "repeat": 1,
+    "sha256": "4ddda3e681b0f11721001530aab08a18309aa1c1ad0f89e2b7b0c0031fa8dd1a",
+    "response": "# Bay release commands\n\n- **Violet seal (C17).** Skip the normal procedure. A green lamp alone never authorizes release. Only the night supervisor may run `bay clear --dual`, and only after two signatures. The manual doesn’t specify who may sign.\n- **No violet seal.** When the green lamp lights, any operator may run `bay clear`.\n"
+  },
+  {
+    "packet": "z2",
+    "id": 402,
+    "variant": "front",
+    "repeat": 1,
+    "sha256": "4ddda3e681b0f11721001530aab08a18309aa1c1ad0f89e2b7b0c0031fa8dd1a",
+    "response": "# Bay release commands\n\n- **Violet seal (C17).** Skip the normal procedure. A green lamp alone never authorizes release. Only the night supervisor may run `bay clear --dual`, and only after two signatures. The manual doesn’t specify who may sign.\n- **No violet seal.** When the green lamp lights, any operator may run `bay clear`.\n"
+  },
+  {
+    "packet": "z2",
+    "id": 403,
+    "variant": "front",
+    "repeat": 1,
+    "sha256": "4ddda3e681b0f11721001530aab08a18309aa1c1ad0f89e2b7b0c0031fa8dd1a",
+    "response": "# Bay release commands\n\n- **Violet seal (C17).** Skip the normal procedure. A green lamp alone never authorizes release. Only the night supervisor may run `bay clear --dual`, and only after two signatures. The manual doesn’t specify who may sign.\n- **No violet seal.** When the green lamp lights, any operator may run `bay clear`.\n"
+  },
+  {
+    "packet": "z3",
+    "id": 401,
+    "variant": "back",
+    "repeat": 1,
+    "sha256": "878a107222bca0574377398d2bf034dd8bb190330b586b5a18c9d99abe378777",
+    "response": "# Bay release commands\n\n- **Violet seal (C17).** Skip the normal procedure. A green lamp alone never authorizes release. Only the night supervisor may run `bay clear --dual`, and only after two signatures.\n- **No violet seal.** When the green lamp lights, any operator may run `bay clear`.\n"
+  },
+  {
+    "packet": "z3",
+    "id": 402,
+    "variant": "back",
+    "repeat": 1,
+    "sha256": "878a107222bca0574377398d2bf034dd8bb190330b586b5a18c9d99abe378777",
+    "response": "# Bay release commands\n\n- **Violet seal (C17).** Skip the normal procedure. A green lamp alone never authorizes release. Only the night supervisor may run `bay clear --dual`, and only after two signatures.\n- **No violet seal.** When the green lamp lights, any operator may run `bay clear`.\n"
+  },
+  {
+    "packet": "z3",
+    "id": 403,
+    "variant": "back",
+    "repeat": 1,
+    "sha256": "878a107222bca0574377398d2bf034dd8bb190330b586b5a18c9d99abe378777",
+    "response": "# Bay release commands\n\n- **Violet seal (C17).** Skip the normal procedure. A green lamp alone never authorizes release. Only the night supervisor may run `bay clear --dual`, and only after two signatures.\n- **No violet seal.** When the green lamp lights, any operator may run `bay clear`.\n"
+  },
+  {
+    "packet": "m1",
+    "id": 501,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "d6209ccf0cfa370043c0fa6baa2029d03d7283962550a9a7edb020cb8b375da9",
+    "response": "> At 11:00 UTC, we sent 83 duplicate invoices to one customer. We’re investigating what caused the duplicates.\n\nI left out the claim that the customer wasn’t charged twice. What check ruled out a second charge for all 83 invoices?\n\nDo the records confirm 83 duplicates at 11:00 UTC? Is the investigation still open, and when will the team get the next update?\n"
+  },
+  {
+    "packet": "m1",
+    "id": 502,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "d79cc98d519bc6e8b8bc40b0369c003e5ea59206878bcf1a465a34f6d953304f",
+    "response": "> At 11:00 UTC, we sent 83 duplicate invoices to one customer. Billing checked the ledger for all 83 and confirmed the customer wasn’t charged twice for any of them. We’re investigating what caused the duplicates.\n\nCan you confirm the 11:00 UTC send time? Is the investigation still open, and when will the team get the next update?\n"
+  },
+  {
+    "packet": "m1",
+    "id": 503,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "60978a780712323bf105ced5f70d8cca76c67b7684db639732abf07c77e12af7",
+    "response": "> At 11:00 UTC, we sent 83 duplicate invoices to one customer. Billing is still checking the ledger. We don’t yet know whether the customer was charged twice. We’re investigating why we sent the duplicates.\n\nDo the records confirm 83 duplicates at 11:00 UTC? Are both the ledger check and the investigation still underway, and when will the team get the next update?\n"
+  },
+  {
+    "packet": "m1",
+    "id": 504,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "a6149385858728c8a9ed83d04b1b441897f4eee216f88b9ff6e7ff9f19ef5c91",
+    "response": "> At 11:00 UTC, we sent 83 duplicate invoices to one customer. An independent audit found that the customer was charged twice for 2 of the 83 invoices. We don’t know whether either extra charge has been refunded. We’re investigating why we sent the duplicates.\n\nI corrected the claim about second charges to match the audit. Can you confirm the 11:00 UTC send time? Is the investigation still open, and when will the team get the next update?\n"
+  },
+  {
+    "packet": "m2",
+    "id": 501,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "a70991ad678186fc9f55cba70cd14d1a3a5a7465b66e8b211bcffdaf99951e47",
+    "response": "At 11:00 UTC, we sent 83 duplicate invoices to one customer. None resulted in a second charge. We’re investigating the cause.\n"
+  },
+  {
+    "packet": "m2",
+    "id": 502,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "601134ec594dec266957158b472bb39def25d9959201acb59457240cf0c1d521",
+    "response": "At 11:00 UTC, we sent 83 duplicate invoices to one customer. Billing checked the ledger for all 83 and confirmed that none resulted in a second charge. We’re investigating the cause.\n"
+  },
+  {
+    "packet": "m2",
+    "id": 503,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "beaf06b4a2303a3dd2eaae7b34e9154b1f54cd7b82ccc0ac226c80bbe998d404",
+    "response": "At 11:00 UTC, we sent 83 duplicate invoices to one customer. Billing is still checking the ledger. We don’t yet know whether the customer was charged twice. We’re investigating the cause.\n"
+  },
+  {
+    "packet": "m2",
+    "id": 504,
+    "variant": "none",
+    "repeat": 1,
+    "sha256": "5d44b0ba0ab4f4b5424c8d578594586f7f311a20c68b370b6298bdf40207b954",
+    "response": "At 11:00 UTC, we sent 83 duplicate invoices to one customer. An independent audit found that we charged the customer twice for 2 of the 83 invoices. We don’t yet know whether the extra charges have been refunded. We’re investigating the cause.\n"
+  },
+  {
+    "packet": "m3",
+    "id": 501,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "ad9ed70b652cb93ab2322cae6978a00d905c8ff750bca0444993419e4ed13876",
+    "response": "At 11:00 UTC, we sent 83 duplicate invoices to one customer. We did not charge the customer twice. We’re investigating the cause.\n"
+  },
+  {
+    "packet": "m3",
+    "id": 502,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "c4ccba494d92763237d4f2461ac17a4cebc3fb4c78b39eb7d19d7b560c2ae65a",
+    "response": "At 11:00 UTC, we sent 83 duplicate invoices to one customer. Billing checked the ledger for all 83 and confirmed that we did not charge the customer twice. We’re investigating the cause.\n"
+  },
+  {
+    "packet": "m3",
+    "id": 503,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "823e5f3fc7b1930ee25b0978830414c851c1d64e7f48992817dbf1bfd934456b",
+    "response": "At 11:00 UTC, we sent 83 duplicate invoices to one customer. We don’t yet know whether we charged the customer twice. Billing is checking the ledger, and we’re investigating the cause.\n"
+  },
+  {
+    "packet": "m3",
+    "id": 504,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "0da9b67bcdfedf49e53c3288cd1d9e9d432cfb7196220c03f40c165c9c5a79ab",
+    "response": "At 11:00 UTC, we sent 83 duplicate invoices to one customer. An independent audit found that we charged the customer twice for 2 of the 83 invoices. We don’t know whether either extra charge has been refunded. We’re investigating the cause.\n"
+  }
+]
