@@ -1,0 +1,104 @@
+[
+  {
+    "command": "pnpm install --frozen-lockfile",
+    "exit": 0,
+    "seconds": 0.22
+  },
+  {
+    "command": "pnpm test",
+    "exit": 0,
+    "seconds": 35.816
+  },
+  {
+    "command": "pnpm test:fixtures",
+    "exit": 0,
+    "seconds": 0.216
+  },
+  {
+    "command": "pnpm test:format",
+    "exit": 0,
+    "seconds": 3.27
+  },
+  {
+    "command": "pnpm test:js",
+    "exit": 0,
+    "seconds": 5.883
+  },
+  {
+    "command": "pnpm test:packages",
+    "exit": 0,
+    "seconds": 1.216
+  },
+  {
+    "command": "pnpm test:skill",
+    "exit": 0,
+    "seconds": 0.283
+  },
+  {
+    "command": "pnpm test:spelling",
+    "exit": 0,
+    "seconds": 2.26
+  },
+  {
+    "command": "pnpm test:unit",
+    "exit": 0,
+    "seconds": 30.778
+  },
+  {
+    "command": "pnpm eval --help",
+    "exit": 0,
+    "seconds": 0.237
+  },
+  {
+    "command": "pnpm eval --list",
+    "exit": 0,
+    "seconds": 0.269
+  },
+  {
+    "command": "pnpm eval --suite triggers --list",
+    "exit": 0,
+    "seconds": 0.212
+  },
+  {
+    "command": "pnpm eval --case readme-for-office-staff,only-cut-filler-pr,good-runbook-kept --dry-run",
+    "exit": 0,
+    "seconds": 0.31,
+    "calls": 6
+  },
+  {
+    "command": "pnpm eval --all --split dev --variant current,none --grade --runs 3 --dry-run",
+    "exit": 0,
+    "seconds": 0.427,
+    "calls": 432
+  },
+  {
+    "command": "pnpm eval --suite triggers --all --variant current --runs 3 --dry-run",
+    "exit": 0,
+    "seconds": 0.285,
+    "calls": 60
+  },
+  {
+    "command": "pnpm eval --all --split dev --variant current,none,previous --baseline \"$SHORT_DIR\" --grade --runs 3 --dry-run",
+    "exit": 0,
+    "seconds": 0.29,
+    "calls": 648
+  },
+  {
+    "command": "pnpm eval --case readme-for-office-staff,only-cut-filler-pr,good-runbook-kept --variant current,none,previous --baseline \"$SHORT_DIR\" --model gpt-5.5 --grade --grader-model gpt-6-sol --runs 1 --jobs 1 --retries 0",
+    "exit": 1,
+    "started": 1,
+    "skipped": 8,
+    "error": "read-only file system",
+    "writerMs": 264,
+    "calls": 18
+  },
+  {
+    "command": "pnpm eval --case readme-for-office-staff,only-cut-filler-pr,good-runbook-kept --variant current,none,previous --baseline \"$SHORT_DIR\" --model gpt-5.5 --grade --grader-model gpt-6-sol --runs 1 --jobs 1 --retries 0",
+    "exit": 1,
+    "started": 1,
+    "skipped": 8,
+    "error": "401 Unauthorized, turn.failed",
+    "writerMs": 1539,
+    "calls": 18
+  }
+]
