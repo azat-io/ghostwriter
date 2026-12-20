@@ -1,0 +1,16 @@
+{
+  "python": "3.12.14",
+  "abstruse-wording:77": 3.0,
+  "evaluations:219": 10,
+  "facts:87": 3.0,
+  "facts:106": [
+    47,
+    2.100068697046027,
+    2.1
+  ],
+  "requests-to-soften:65": 0.75,
+  "vague-words:69": 1.28,
+  "vague-words:72": 1.8653846153846154,
+  "introductory-words:95": true,
+  "verbs:49": true
+}

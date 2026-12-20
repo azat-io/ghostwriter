@@ -1,0 +1,50 @@
+{
+  "dev": {
+    "Vale/write-good": {
+      "alerts": 46,
+      "nonempty": 8
+    },
+    "textlint/write-good": {
+      "alerts": 46,
+      "nonempty": 8
+    },
+    "Vale/Microsoft": {
+      "alerts": 69,
+      "nonempty": 10
+    }
+  },
+  "contrast": {
+    "Vale/write-good": {
+      "broken_fewer": 4,
+      "broken_same": 16,
+      "broken_more": 0,
+      "paraphrase_fewer": 4,
+      "paraphrase_same": 16,
+      "paraphrase_more": 0
+    },
+    "textlint/write-good": {
+      "broken_fewer": 4,
+      "broken_same": 16,
+      "broken_more": 0,
+      "paraphrase_fewer": 4,
+      "paraphrase_same": 16,
+      "paraphrase_more": 0
+    },
+    "Vale/Microsoft": {
+      "broken_fewer": 4,
+      "broken_same": 16,
+      "broken_more": 0,
+      "paraphrase_fewer": 7,
+      "paraphrase_same": 12,
+      "paraphrase_more": 1
+    },
+    "Vale/write-good+Vale/Microsoft": {
+      "broken_fewer": 8,
+      "broken_same": 12,
+      "broken_more": 0,
+      "paraphrase_fewer": 10,
+      "paraphrase_same": 9,
+      "paraphrase_more": 1
+    }
+  }
+}

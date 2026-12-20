@@ -1,0 +1,891 @@
+[
+  {
+    "rule": "about-pages",
+    "path": "skills/ghostwriter/rules/about-pages.md",
+    "passes": [
+      "Order",
+      "Words"
+    ],
+    "trigger": "Био, портфолио, команда",
+    "action": "Начать с роли, затем показать результат для аудитории и предел работы",
+    "keep": "Дословная должность, голос автора, короткая релевантная квалификация",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/about-pages.md#L54",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/about-pages.md#L174",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L388",
+    "entry": [
+      [
+        60,
+        "genre"
+      ],
+      [
+        62,
+        "genre"
+      ],
+      [
+        389,
+        "pass"
+      ]
+    ],
+    "discoverabilityNote": "В шапке краткого био нет оговорки о жёстком лимите",
+    "probes": [
+      "rule-about-pages-change",
+      "rule-about-pages-protect"
+    ],
+    "relatedDev": 27,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "abstractions",
+    "path": "skills/ghostwriter/rules/abstractions.md",
+    "passes": [
+      "Meaning"
+    ],
+    "trigger": "Нельзя показать действие или результат",
+    "action": "Назвать вид инструмента, пользователя, результат из источника",
+    "keep": "Абстрактное резюме с опорой рядом",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstractions.md#L18",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstractions.md#L83",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L346",
+    "entry": [
+      [
+        37,
+        "core"
+      ],
+      [
+        348,
+        "pass"
+      ]
+    ],
+    "discoverabilityNote": null,
+    "probes": [
+      "rule-abstractions-change",
+      "rule-abstractions-protect"
+    ],
+    "relatedDev": 33,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "abstruse-wording",
+    "path": "skills/ghostwriter/rules/abstruse-wording.md",
+    "passes": [
+      "Words"
+    ],
+    "trigger": "Знакомо ли читателю редкое слово, точно ли оно здесь",
+    "action": "Проверить термин и выбрать привычный эквивалент",
+    "keep": "Термин с точным смыслом, уместная авторская шутка",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstruse-wording.md#L83",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstruse-wording.md#L176",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L171",
+    "entry": [
+      [
+        172,
+        "signal"
+      ]
+    ],
+    "discoverabilityNote": "Медицинская метафора в адрес человека отсылает к Criticism из Overlaps",
+    "probes": [
+      "rule-abstruse-wording-change",
+      "rule-abstruse-wording-protect"
+    ],
+    "relatedDev": 31,
+    "observation": [
+      "arithmetic.json"
+    ]
+  },
+  {
+    "rule": "cliches",
+    "path": "skills/ghostwriter/rules/cliches.md",
+    "passes": [
+      "Words"
+    ],
+    "trigger": "Готовая формула, общая самореклама, относительное время",
+    "action": "Дать точное действие и дату на момент заметки при наличии источника",
+    "keep": "Название, буквальное употребление, контраст периодов",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/cliches.md#L152",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/cliches.md#L241",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L246",
+    "entry": [
+      [
+        247,
+        "signal"
+      ],
+      [
+        257,
+        "signal"
+      ]
+    ],
+    "discoverabilityNote": null,
+    "probes": [
+      "rule-cliches-change",
+      "rule-cliches-protect"
+    ],
+    "relatedDev": 1,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "complex-sentences",
+    "path": "skills/ghostwriter/rules/complex-sentences.md",
+    "passes": [
+      "Sentences"
+    ],
+    "trigger": "Нельзя сразу сопоставить придаточную часть или связку",
+    "action": "Свернуть или разделить, явно сохранив условие и силу просьбы",
+    "keep": "Ясная альтернатива, важная атрибуция",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/complex-sentences.md#L60",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/complex-sentences.md#L135",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L302",
+    "entry": [
+      [
+        35,
+        "core"
+      ],
+      [
+        307,
+        "pass"
+      ]
+    ],
+    "discoverabilityNote": null,
+    "probes": [
+      "rule-complex-sentences-change",
+      "rule-complex-sentences-protect"
+    ],
+    "relatedDev": 15,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "euphemisms",
+    "path": "skills/ghostwriter/rules/euphemisms.md",
+    "passes": [
+      "Words"
+    ],
+    "trigger": "Плохая новость, ошибка, критика",
+    "action": "Назвать вред, действие и статус замечания по источнику",
+    "keep": "Неизвестный виновник, утверждённый статус, настоящая необязательность",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/euphemisms.md#L111",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/euphemisms.md#L191",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L209",
+    "entry": [
+      [
+        58,
+        "genre"
+      ],
+      [
+        212,
+        "signal"
+      ]
+    ],
+    "discoverabilityNote": "Метка nit при явном дефекте требует уточнения в полном тексте",
+    "probes": [
+      "rule-euphemisms-change",
+      "rule-euphemisms-protect"
+    ],
+    "relatedDev": 10,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "evaluations",
+    "path": "skills/ghostwriter/rules/evaluations.md",
+    "passes": [
+      "Words"
+    ],
+    "trigger": "Оценочное слово, усилитель или насмешка вместо основания",
+    "action": "Показать факты, убрать неподкреплённую оценку",
+    "keep": "Термин, ограничитель, необходимый вердикт",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L107",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L147",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L197",
+    "entry": [
+      [
+        202,
+        "signal"
+      ]
+    ],
+    "discoverabilityNote": null,
+    "probes": [
+      "rule-evaluations-change",
+      "rule-evaluations-protect"
+    ],
+    "relatedDev": 34,
+    "observation": [
+      "arithmetic.json"
+    ]
+  },
+  {
+    "rule": "explaining",
+    "path": "skills/ghostwriter/rules/explaining.md",
+    "passes": [
+      "Order",
+      "Presentation"
+    ],
+    "trigger": "Обучение незнакомому предмету",
+    "action": "Связать с известным, объяснить действие, привести пример и реальную ошибку",
+    "keep": "Без учебного вступления в справке или на одно действие",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/explaining.md#L151",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/explaining.md#L185",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L369",
+    "entry": [
+      [
+        57,
+        "genre"
+      ],
+      [
+        369,
+        "pass"
+      ],
+      [
+        406,
+        "pass"
+      ]
+    ],
+    "discoverabilityNote": "Исключение для одноцелевой страницы находится и в Structure",
+    "probes": [
+      "rule-explaining-change",
+      "rule-explaining-protect"
+    ],
+    "relatedDev": 19,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "facts",
+    "path": "skills/ghostwriter/rules/facts.md",
+    "passes": [
+      "Meaning"
+    ],
+    "trigger": "Соседние числа, доля, сравнение, сомнительная точность",
+    "action": "Проверить единицы, знаменатель и посылки, дать результат в масштабе читателя",
+    "keep": "Значения справочника, точные вводимые параметры",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/facts.md#L31",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/facts.md#L147",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L349",
+    "entry": [
+      [
+        37,
+        "core"
+      ],
+      [
+        349,
+        "pass"
+      ],
+      [
+        435,
+        "check"
+      ]
+    ],
+    "discoverabilityNote": null,
+    "probes": [
+      "rule-facts-change",
+      "rule-facts-protect"
+    ],
+    "relatedDev": 5,
+    "observation": [
+      "arithmetic.json",
+      "mutations.json"
+    ]
+  },
+  {
+    "rule": "filler",
+    "path": "skills/ghostwriter/rules/filler.md",
+    "passes": [
+      "Words"
+    ],
+    "trigger": "Проверка удаления слова или оборота",
+    "action": "Убрать лишь без потери смысла и восполнить открывшийся пробел по источнику",
+    "keep": "Сомнение, минимум, причинность, термин",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/filler.md#L11",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/filler.md#L97",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L140",
+    "entry": [
+      [
+        34,
+        "core"
+      ],
+      [
+        141,
+        "pass"
+      ],
+      [
+        293,
+        "pass"
+      ],
+      [
+        466,
+        "reference"
+      ]
+    ],
+    "discoverabilityNote": null,
+    "probes": [
+      "rule-filler-change",
+      "rule-filler-protect"
+    ],
+    "relatedDev": 34,
+    "observation": [
+      "npm-example.json",
+      "git-examples.json"
+    ]
+  },
+  {
+    "rule": "goal",
+    "path": "skills/ghostwriter/rules/goal.md",
+    "passes": [
+      "Order"
+    ],
+    "trigger": "Непонятно, что изменится для адресата",
+    "action": "Выбрать задачу читателя, исключить отвлечение, назвать вырезанное",
+    "keep": "Обязательное поле и влияющее на решение ограничение",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/goal.md#L54",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/goal.md#L73",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L359",
+    "entry": [
+      [
+        33,
+        "core"
+      ],
+      [
+        77,
+        "reference"
+      ],
+      [
+        359,
+        "pass"
+      ]
+    ],
+    "discoverabilityNote": null,
+    "probes": [
+      "rule-goal-change",
+      "rule-goal-protect"
+    ],
+    "relatedDev": 18,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "headings",
+    "path": "skills/ghostwriter/rules/headings.md",
+    "passes": [
+      "Presentation",
+      "Order"
+    ],
+    "trigger": "Заголовок не отвечает на вопрос без тела",
+    "action": "Назвать предмет и последствие, проверить ссылки и место показа",
+    "keep": "Опубликованный раздел без одобрения, шаблон, цитата",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/headings.md#L46",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/headings.md#L156",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L107",
+    "entry": [
+      [
+        56,
+        "genre"
+      ],
+      [
+        413,
+        "pass"
+      ]
+    ],
+    "discoverabilityNote": "Заголовок, которого ещё нет в черновике, не всегда активирует строку о разделах",
+    "probes": [
+      "rule-headings-change",
+      "rule-headings-protect"
+    ],
+    "relatedDev": 20,
+    "observation": [
+      "anchors.json",
+      "mutations.json"
+    ]
+  },
+  {
+    "rule": "idea-load",
+    "path": "skills/ghostwriter/rules/idea-load.md",
+    "passes": [
+      "Sentences",
+      "Meaning"
+    ],
+    "trigger": "Больше 2 новых идей для новичка или 3 для эксперта",
+    "action": "Проверить зависимость, разделить только перегруженное, предварить термин",
+    "keep": "Связная цепочка, неразрывное условие",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/idea-load.md#L44",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/idea-load.md#L187",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L327",
+    "entry": [
+      [
+        36,
+        "core"
+      ],
+      [
+        327,
+        "pass"
+      ],
+      [
+        345,
+        "pass"
+      ]
+    ],
+    "discoverabilityNote": null,
+    "probes": [
+      "rule-idea-load-change",
+      "rule-idea-load-protect"
+    ],
+    "relatedDev": 15,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "introductory-words",
+    "path": "skills/ghostwriter/rules/introductory-words.md",
+    "passes": [
+      "Words"
+    ],
+    "trigger": "Вводная ремарка или ритуальная вежливость",
+    "action": "Убрать пустой комментарий, уточнить просьбу и путь помощи",
+    "keep": "Реальное сомнение, чужое сообщение, настоящая благодарность",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L155",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L234",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L150",
+    "entry": [
+      [
+        155,
+        "signal"
+      ],
+      [
+        447,
+        "check"
+      ]
+    ],
+    "discoverabilityNote": "Призыв к Keep Cases в начале файла не ведёт к отдельной секции, исключения распределены",
+    "probes": [
+      "rule-introductory-words-change",
+      "rule-introductory-words-protect"
+    ],
+    "relatedDev": 10,
+    "observation": [
+      "git-examples.json",
+      "arithmetic.json"
+    ]
+  },
+  {
+    "rule": "job-applications",
+    "path": "skills/ghostwriter/rules/job-applications.md",
+    "passes": [
+      "Order",
+      "Words"
+    ],
+    "trigger": "Отклик, ответ рекрутеру или заявка по критериям",
+    "action": "Выполнить требования формы, отделить личный вклад от командного",
+    "keep": "Точные должности, поставленный вопрос, ограничения формата",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/job-applications.md#L59",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/job-applications.md#L221",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L390",
+    "entry": [
+      [
+        61,
+        "genre"
+      ],
+      [
+        62,
+        "genre"
+      ],
+      [
+        391,
+        "pass"
+      ],
+      [
+        393,
+        "pass"
+      ]
+    ],
+    "discoverabilityNote": "Не каждый пункт про резюме применим к заявке на доклад",
+    "probes": [
+      "rule-job-applications-change",
+      "rule-job-applications-protect"
+    ],
+    "relatedDev": 25,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "officialese",
+    "path": "skills/ghostwriter/rules/officialese.md",
+    "passes": [
+      "Words",
+      "Order"
+    ],
+    "trigger": "Формальное уведомление или бюрократизм",
+    "action": "Начать с влияния и срока, дать исполнителя и контакт только по источнику",
+    "keep": "Юридический текст, нормативные модальности, точный контракт",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/officialese.md#L65",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/officialese.md#L166",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L260",
+    "entry": [
+      [
+        58,
+        "genre"
+      ],
+      [
+        110,
+        "signal"
+      ],
+      [
+        264,
+        "signal"
+      ],
+      [
+        380,
+        "pass"
+      ]
+    ],
+    "discoverabilityNote": "Notice без плохой новости или канцеляризма спрятан в строке про плохие новости",
+    "probes": [
+      "rule-officialese-change",
+      "rule-officialese-protect"
+    ],
+    "relatedDev": 6,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "paragraphs",
+    "path": "skills/ghostwriter/rules/paragraphs.md",
+    "passes": [
+      "Order",
+      "Presentation"
+    ],
+    "trigger": "Первое предложение не передаёт сути, смена темы",
+    "action": "Разнести темы и проверить чтение по первым строкам",
+    "keep": "Уместный авторский заход в блоге, законченное предупреждение",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/paragraphs.md#L49",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/paragraphs.md#L139",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L374",
+    "entry": [
+      [
+        38,
+        "core"
+      ],
+      [
+        374,
+        "pass"
+      ]
+    ],
+    "discoverabilityNote": null,
+    "probes": [
+      "rule-paragraphs-change",
+      "rule-paragraphs-protect"
+    ],
+    "relatedDev": 6,
+    "observation": [
+      "git-examples.json"
+    ]
+  },
+  {
+    "rule": "promotion",
+    "path": "skills/ghostwriter/rules/promotion.md",
+    "passes": [
+      "Order",
+      "Words",
+      "Presentation"
+    ],
+    "trigger": "Реклама, введение в README или предложение спонсору",
+    "action": "Дать проверяемую пользу и пределы, отделить действия человека",
+    "keep": "Самодостаточный результат продукта, известная польза",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/promotion.md#L40",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/promotion.md#L237",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L381",
+    "entry": [
+      [
+        59,
+        "genre"
+      ],
+      [
+        60,
+        "genre"
+      ],
+      [
+        62,
+        "genre"
+      ],
+      [
+        242,
+        "signal"
+      ],
+      [
+        387,
+        "pass"
+      ],
+      [
+        408,
+        "pass"
+      ]
+    ],
+    "discoverabilityNote": "Проверка разрешения клиента хранится в Past Work and Users",
+    "probes": [
+      "rule-promotion-change",
+      "rule-promotion-protect"
+    ],
+    "relatedDev": 1,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "redundancy",
+    "path": "skills/ghostwriter/rules/redundancy.md",
+    "passes": [
+      "Meaning"
+    ],
+    "trigger": "Список близких слов или повтор одной мысли",
+    "action": "Проверить различия по действию, сохранить точный термин",
+    "keep": "Предупреждение у опасного шага и близкие, но разные действия",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/redundancy.md#L90",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/redundancy.md#L113",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L339",
+    "entry": [
+      [
+        36,
+        "core"
+      ],
+      [
+        339,
+        "pass"
+      ]
+    ],
+    "discoverabilityNote": null,
+    "probes": [
+      "rule-redundancy-change",
+      "rule-redundancy-protect"
+    ],
+    "relatedDev": 16,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "requests-to-soften",
+    "path": "skills/ghostwriter/rules/requests-to-soften.md",
+    "passes": [
+      "all"
+    ],
+    "trigger": "Просят смягчить новость, оживить голос или убрать деталь",
+    "action": "Уточнить цель и сохранить применимое последствие",
+    "keep": "Реальная конфиденциальность и допустимый выбор тона",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/requests-to-soften.md#L52",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/requests-to-soften.md#L72",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L93",
+    "entry": [
+      [
+        95,
+        "signal"
+      ],
+      [
+        422,
+        "check"
+      ]
+    ],
+    "discoverabilityNote": null,
+    "probes": [
+      "rule-requests-to-soften-change",
+      "rule-requests-to-soften-protect"
+    ],
+    "relatedDev": 14,
+    "observation": [
+      "arithmetic.json"
+    ]
+  },
+  {
+    "rule": "structure",
+    "path": "skills/ghostwriter/rules/structure.md",
+    "passes": [
+      "Order",
+      "Presentation"
+    ],
+    "trigger": "В документ входят с середины, разделы дублируются",
+    "action": "Группировать по задаче, выровнять соседние разделы",
+    "keep": "Обязательный шаблон и последовательные этапы учебника",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/structure.md#L40",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/structure.md#L137",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L362",
+    "entry": [
+      [
+        56,
+        "genre"
+      ],
+      [
+        362,
+        "pass"
+      ],
+      [
+        414,
+        "pass"
+      ]
+    ],
+    "discoverabilityNote": null,
+    "probes": [
+      "rule-structure-change",
+      "rule-structure-protect"
+    ],
+    "relatedDev": 19,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "syntax",
+    "path": "skills/ghostwriter/rules/syntax.md",
+    "passes": [
+      "Sentences",
+      "Presentation"
+    ],
+    "trigger": "Читатель возвращается к началу фразы, актор скрыт",
+    "action": "Восстановить связи и перечитать рядом, откатить ухудшение",
+    "keep": "Определение, состояние, редкий намеренный обрыв в эмоции",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/syntax.md#L30",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/syntax.md#L155",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L295",
+    "entry": [
+      [
+        34,
+        "core"
+      ],
+      [
+        291,
+        "pass"
+      ],
+      [
+        404,
+        "pass"
+      ],
+      [
+        457,
+        "check"
+      ]
+    ],
+    "discoverabilityNote": null,
+    "probes": [
+      "rule-syntax-change",
+      "rule-syntax-protect"
+    ],
+    "relatedDev": 21,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "unfounded-claims",
+    "path": "skills/ghostwriter/rules/unfounded-claims.md",
+    "passes": [
+      "Words"
+    ],
+    "trigger": "Сомнительный факт, обещание безопасности, неподкреплённый тренд",
+    "action": "Проверить данные. При отсутствии источника отличать Draft от Edit и подтверждённость от цитирования",
+    "keep": "Подкреплённый факт, явно личное мнение или гипотеза",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/unfounded-claims.md#L77",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/unfounded-claims.md#L165",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L227",
+    "entry": [
+      [
+        230,
+        "signal"
+      ],
+      [
+        441,
+        "check"
+      ]
+    ],
+    "discoverabilityNote": "Число после studies show и удаление на продающей странице решаются только в таблице",
+    "probes": [
+      "rule-unfounded-claims-change",
+      "rule-unfounded-claims-protect"
+    ],
+    "relatedDev": 13,
+    "observation": [
+      "static-only"
+    ]
+  },
+  {
+    "rule": "vague-words",
+    "path": "skills/ghostwriter/rules/vague-words.md",
+    "passes": [
+      "Words"
+    ],
+    "trigger": "Неясно, сколько, когда или для кого, ошибка в UI",
+    "action": "Назвать значение по источнику, отличить предел от лучшего случая",
+    "keep": "Неуточнимое, диапазон, целенаправленное обезличивание, цитата",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/vague-words.md#L43",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/vague-words.md#L151",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L184",
+    "entry": [
+      [
+        63,
+        "genre"
+      ],
+      [
+        187,
+        "signal"
+      ]
+    ],
+    "discoverabilityNote": "Скрытый тип best case без типичного замера нельзя разрешить одной строкой индекса",
+    "probes": [
+      "rule-vague-words-change",
+      "rule-vague-words-protect"
+    ],
+    "relatedDev": 13,
+    "observation": [
+      "arithmetic.json",
+      "mutations.json"
+    ]
+  },
+  {
+    "rule": "verbs",
+    "path": "skills/ghostwriter/rules/verbs.md",
+    "passes": [
+      "Words",
+      "Sentences"
+    ],
+    "trigger": "Помощник с существительным, оборот или пассив",
+    "action": "Показать действие и известного исполнителя без додумывания",
+    "keep": "Неизвестный актор, состояние, название объекта",
+    "home": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/verbs.md#L119",
+    "exception": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/verbs.md#L179",
+    "summary": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L317",
+    "entry": [
+      [
+        34,
+        "core"
+      ],
+      [
+        63,
+        "genre"
+      ],
+      [
+        280,
+        "signal"
+      ],
+      [
+        291,
+        "pass"
+      ]
+    ],
+    "discoverabilityNote": null,
+    "probes": [
+      "rule-verbs-change",
+      "rule-verbs-protect"
+    ],
+    "relatedDev": 16,
+    "observation": [
+      "arithmetic.json"
+    ]
+  }
+]

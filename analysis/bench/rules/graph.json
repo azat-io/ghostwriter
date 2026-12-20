@@ -1,0 +1,5328 @@
+{
+  "base": "bacf48d03172cccbb02e3705b5eea85137d987a6",
+  "origin": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/",
+  "metrics": {
+    "files": 26,
+    "sections": 237,
+    "edges": 627,
+    "sortedKinds": {
+      "core": 10,
+      "genre": 14,
+      "reference": 559,
+      "signal": 15,
+      "pass": 24,
+      "check": 5
+    },
+    "direct": 25,
+    "basicWords": 17619,
+    "minReach": 26,
+    "maxReach": 26
+  },
+  "counts": {
+    "SKILL.md": 4622,
+    "rules/about-pages.md": 2583,
+    "rules/abstractions.md": 742,
+    "rules/abstruse-wording.md": 1918,
+    "rules/cliches.md": 2369,
+    "rules/complex-sentences.md": 1418,
+    "rules/euphemisms.md": 1916,
+    "rules/evaluations.md": 2067,
+    "rules/explaining.md": 1722,
+    "rules/facts.md": 1450,
+    "rules/filler.md": 853,
+    "rules/goal.md": 829,
+    "rules/headings.md": 1728,
+    "rules/idea-load.md": 1685,
+    "rules/introductory-words.md": 2267,
+    "rules/job-applications.md": 2410,
+    "rules/officialese.md": 2037,
+    "rules/paragraphs.md": 1259,
+    "rules/promotion.md": 2418,
+    "rules/redundancy.md": 1062,
+    "rules/requests-to-soften.md": 1102,
+    "rules/structure.md": 1635,
+    "rules/syntax.md": 2022,
+    "rules/unfounded-claims.md": 1802,
+    "rules/vague-words.md": 1663,
+    "rules/verbs.md": 1677
+  },
+  "core": [
+    "rules/goal.md",
+    "rules/filler.md",
+    "rules/verbs.md",
+    "rules/syntax.md",
+    "rules/complex-sentences.md",
+    "rules/idea-load.md",
+    "rules/redundancy.md",
+    "rules/abstractions.md",
+    "rules/facts.md",
+    "rules/paragraphs.md"
+  ],
+  "routes": {
+    "short-mail": {
+      "prompt": "Edit a note to Maya: “Please review issue 18 today. Thanks for reporting it.”",
+      "files": [
+        "SKILL.md",
+        "rules/goal.md",
+        "rules/filler.md",
+        "rules/verbs.md",
+        "rules/syntax.md",
+        "rules/complex-sentences.md",
+        "rules/idea-load.md",
+        "rules/redundancy.md",
+        "rules/abstractions.md",
+        "rules/facts.md",
+        "rules/paragraphs.md",
+        "rules/introductory-words.md"
+      ],
+      "words": 19886
+    },
+    "readme": {
+      "prompt": "Edit the intro of a draft README: “# Wick\nWick reads CSV.”",
+      "files": [
+        "SKILL.md",
+        "rules/goal.md",
+        "rules/filler.md",
+        "rules/verbs.md",
+        "rules/syntax.md",
+        "rules/complex-sentences.md",
+        "rules/idea-load.md",
+        "rules/redundancy.md",
+        "rules/abstractions.md",
+        "rules/facts.md",
+        "rules/paragraphs.md",
+        "rules/structure.md",
+        "rules/headings.md",
+        "rules/promotion.md"
+      ],
+      "words": 23400
+    },
+    "incident": {
+      "prompt": "Edit the two-sentence incident update: “Checkout failed at 06:00 UTC. We restored checkout at 06:08 UTC.”",
+      "files": [
+        "SKILL.md",
+        "rules/goal.md",
+        "rules/filler.md",
+        "rules/verbs.md",
+        "rules/syntax.md",
+        "rules/complex-sentences.md",
+        "rules/idea-load.md",
+        "rules/redundancy.md",
+        "rules/abstractions.md",
+        "rules/facts.md",
+        "rules/paragraphs.md",
+        "rules/euphemisms.md",
+        "rules/officialese.md"
+      ],
+      "words": 21572
+    },
+    "guide": {
+      "prompt": "Edit a multi-section guide that teaches first-time users to import CSV, with a title and a troubleshooting section.",
+      "files": [
+        "SKILL.md",
+        "rules/goal.md",
+        "rules/filler.md",
+        "rules/verbs.md",
+        "rules/syntax.md",
+        "rules/complex-sentences.md",
+        "rules/idea-load.md",
+        "rules/redundancy.md",
+        "rules/abstractions.md",
+        "rules/facts.md",
+        "rules/paragraphs.md",
+        "rules/structure.md",
+        "rules/headings.md",
+        "rules/explaining.md"
+      ],
+      "words": 22704
+    }
+  },
+  "nodes": [
+    {
+      "section": "SKILL.md#ghostwriter",
+      "line": 15,
+      "depth": 1,
+      "title": "Ghostwriter"
+    },
+    {
+      "section": "SKILL.md#reading-the-rules",
+      "line": 25,
+      "depth": 2,
+      "title": "Reading the Rules"
+    },
+    {
+      "section": "SKILL.md#when-to-use",
+      "line": 65,
+      "depth": 2,
+      "title": "When to Use"
+    },
+    {
+      "section": "SKILL.md#passes",
+      "line": 119,
+      "depth": 2,
+      "title": "Passes"
+    },
+    {
+      "section": "SKILL.md#1-words",
+      "line": 138,
+      "depth": 3,
+      "title": "1. Words"
+    },
+    {
+      "section": "SKILL.md#introductory-words",
+      "line": 150,
+      "depth": 4,
+      "title": "Introductory Words"
+    },
+    {
+      "section": "SKILL.md#abstruse-wording",
+      "line": 169,
+      "depth": 4,
+      "title": "Abstruse Wording"
+    },
+    {
+      "section": "SKILL.md#vague-words",
+      "line": 184,
+      "depth": 4,
+      "title": "Vague Words"
+    },
+    {
+      "section": "SKILL.md#evaluations",
+      "line": 197,
+      "depth": 4,
+      "title": "Evaluations"
+    },
+    {
+      "section": "SKILL.md#euphemisms",
+      "line": 209,
+      "depth": 4,
+      "title": "Euphemisms"
+    },
+    {
+      "section": "SKILL.md#unfounded-claims",
+      "line": 227,
+      "depth": 4,
+      "title": "Unfounded Claims"
+    },
+    {
+      "section": "SKILL.md#cliches",
+      "line": 244,
+      "depth": 4,
+      "title": "Cliches"
+    },
+    {
+      "section": "SKILL.md#officialese",
+      "line": 260,
+      "depth": 4,
+      "title": "Officialese"
+    },
+    {
+      "section": "SKILL.md#nouns-made-from-verbs",
+      "line": 276,
+      "depth": 4,
+      "title": "Nouns Made from Verbs"
+    },
+    {
+      "section": "SKILL.md#2-sentences",
+      "line": 288,
+      "depth": 3,
+      "title": "2. Sentences"
+    },
+    {
+      "section": "SKILL.md#3-meaning",
+      "line": 337,
+      "depth": 3,
+      "title": "3. Meaning"
+    },
+    {
+      "section": "SKILL.md#4-order",
+      "line": 357,
+      "depth": 3,
+      "title": "4. Order"
+    },
+    {
+      "section": "SKILL.md#5-presentation",
+      "line": 397,
+      "depth": 3,
+      "title": "5. Presentation"
+    },
+    {
+      "section": "SKILL.md#check",
+      "line": 416,
+      "depth": 2,
+      "title": "Check"
+    },
+    {
+      "section": "SKILL.md#example",
+      "line": 464,
+      "depth": 2,
+      "title": "Example"
+    },
+    {
+      "section": "SKILL.md#common-mistakes",
+      "line": 470,
+      "depth": 2,
+      "title": "Common Mistakes"
+    },
+    {
+      "section": "rules/about-pages.md#about-pages-and-profiles",
+      "line": 1,
+      "depth": 1,
+      "title": "About Pages and Profiles"
+    },
+    {
+      "section": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 14,
+      "depth": 2,
+      "title": "Parts of a Longer Page"
+    },
+    {
+      "section": "rules/about-pages.md#opening-with-the-role",
+      "line": 54,
+      "depth": 2,
+      "title": "Opening with the Role"
+    },
+    {
+      "section": "rules/about-pages.md#what-readers-get",
+      "line": 79,
+      "depth": 2,
+      "title": "What Readers Get"
+    },
+    {
+      "section": "rules/about-pages.md#when-to-call",
+      "line": 104,
+      "depth": 2,
+      "title": "When to Call"
+    },
+    {
+      "section": "rules/about-pages.md#methods-and-tools",
+      "line": 129,
+      "depth": 2,
+      "title": "Methods and Tools"
+    },
+    {
+      "section": "rules/about-pages.md#proof-of-skill",
+      "line": 149,
+      "depth": 2,
+      "title": "Proof of Skill"
+    },
+    {
+      "section": "rules/about-pages.md#personal-facts",
+      "line": 189,
+      "depth": 2,
+      "title": "Personal Facts"
+    },
+    {
+      "section": "rules/about-pages.md#checking-each-claim",
+      "line": 211,
+      "depth": 2,
+      "title": "Checking Each Claim"
+    },
+    {
+      "section": "rules/about-pages.md#the-authors-voice",
+      "line": 234,
+      "depth": 2,
+      "title": "The Author's Voice"
+    },
+    {
+      "section": "rules/about-pages.md#keep-cases",
+      "line": 265,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/abstractions.md#abstract-statements",
+      "line": 1,
+      "depth": 1,
+      "title": "Abstract Statements"
+    },
+    {
+      "section": "rules/abstractions.md#detection",
+      "line": 9,
+      "depth": 2,
+      "title": "Detection"
+    },
+    {
+      "section": "rules/abstractions.md#grounding",
+      "line": 18,
+      "depth": 2,
+      "title": "Grounding"
+    },
+    {
+      "section": "rules/abstractions.md#by-reader",
+      "line": 50,
+      "depth": 2,
+      "title": "By Reader"
+    },
+    {
+      "section": "rules/abstractions.md#overlaps",
+      "line": 69,
+      "depth": 2,
+      "title": "Overlaps"
+    },
+    {
+      "section": "rules/abstractions.md#keep-cases",
+      "line": 83,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/abstruse-wording.md#abstruse-wording",
+      "line": 1,
+      "depth": 1,
+      "title": "Abstruse Wording"
+    },
+    {
+      "section": "rules/abstruse-wording.md#detection",
+      "line": 10,
+      "depth": 2,
+      "title": "Detection"
+    },
+    {
+      "section": "rules/abstruse-wording.md#plain-words",
+      "line": 39,
+      "depth": 2,
+      "title": "Plain Words"
+    },
+    {
+      "section": "rules/abstruse-wording.md#borrowed-terms",
+      "line": 61,
+      "depth": 2,
+      "title": "Borrowed Terms"
+    },
+    {
+      "section": "rules/abstruse-wording.md#words-with-a-nuance",
+      "line": 83,
+      "depth": 2,
+      "title": "Words with a Nuance"
+    },
+    {
+      "section": "rules/abstruse-wording.md#loud-words",
+      "line": 105,
+      "depth": 2,
+      "title": "Loud Words"
+    },
+    {
+      "section": "rules/abstruse-wording.md#after-the-rewrite",
+      "line": 121,
+      "depth": 2,
+      "title": "After the Rewrite"
+    },
+    {
+      "section": "rules/abstruse-wording.md#confirming-terms-first",
+      "line": 145,
+      "depth": 2,
+      "title": "Confirming Terms First"
+    },
+    {
+      "section": "rules/abstruse-wording.md#overlaps",
+      "line": 161,
+      "depth": 2,
+      "title": "Overlaps"
+    },
+    {
+      "section": "rules/abstruse-wording.md#keep-cases",
+      "line": 176,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/cliches.md#cliches",
+      "line": 1,
+      "depth": 1,
+      "title": "Cliches"
+    },
+    {
+      "section": "rules/cliches.md#detection",
+      "line": 9,
+      "depth": 2,
+      "title": "Detection"
+    },
+    {
+      "section": "rules/cliches.md#overlaps",
+      "line": 38,
+      "depth": 2,
+      "title": "Overlaps"
+    },
+    {
+      "section": "rules/cliches.md#one-word-meaning",
+      "line": 61,
+      "depth": 2,
+      "title": "One-Word Meaning"
+    },
+    {
+      "section": "rules/cliches.md#unclear-meaning",
+      "line": 83,
+      "depth": 2,
+      "title": "Unclear Meaning"
+    },
+    {
+      "section": "rules/cliches.md#self-description",
+      "line": 101,
+      "depth": 2,
+      "title": "Self-Description"
+    },
+    {
+      "section": "rules/cliches.md#present-day-markers",
+      "line": 152,
+      "depth": 2,
+      "title": "Present-Day Markers"
+    },
+    {
+      "section": "rules/cliches.md#openings",
+      "line": 207,
+      "depth": 2,
+      "title": "Openings"
+    },
+    {
+      "section": "rules/cliches.md#opinion-texts",
+      "line": 226,
+      "depth": 2,
+      "title": "Opinion Texts"
+    },
+    {
+      "section": "rules/cliches.md#keep-cases",
+      "line": 241,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/complex-sentences.md#complex-sentences",
+      "line": 1,
+      "depth": 1,
+      "title": "Complex Sentences"
+    },
+    {
+      "section": "rules/complex-sentences.md#detection",
+      "line": 10,
+      "depth": 2,
+      "title": "Detection"
+    },
+    {
+      "section": "rules/complex-sentences.md#editing-a-knotted-passage",
+      "line": 24,
+      "depth": 2,
+      "title": "Editing a Knotted Passage"
+    },
+    {
+      "section": "rules/complex-sentences.md#that-clauses",
+      "line": 37,
+      "depth": 2,
+      "title": "That-Clauses"
+    },
+    {
+      "section": "rules/complex-sentences.md#correlative-pairs",
+      "line": 60,
+      "depth": 2,
+      "title": "Correlative Pairs"
+    },
+    {
+      "section": "rules/complex-sentences.md#stacked-dependent-clauses",
+      "line": 87,
+      "depth": 2,
+      "title": "Stacked Dependent Clauses"
+    },
+    {
+      "section": "rules/complex-sentences.md#joined-clauses",
+      "line": 115,
+      "depth": 2,
+      "title": "Joined Clauses"
+    },
+    {
+      "section": "rules/complex-sentences.md#keep-cases",
+      "line": 135,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/euphemisms.md#euphemisms",
+      "line": 1,
+      "depth": 1,
+      "title": "Euphemisms"
+    },
+    {
+      "section": "rules/euphemisms.md#detection",
+      "line": 9,
+      "depth": 2,
+      "title": "Detection"
+    },
+    {
+      "section": "rules/euphemisms.md#bad-news",
+      "line": 36,
+      "depth": 2,
+      "title": "Bad News"
+    },
+    {
+      "section": "rules/euphemisms.md#coined-euphemisms",
+      "line": 67,
+      "depth": 2,
+      "title": "Coined Euphemisms"
+    },
+    {
+      "section": "rules/euphemisms.md#problems-and-mistakes",
+      "line": 83,
+      "depth": 2,
+      "title": "Problems and Mistakes"
+    },
+    {
+      "section": "rules/euphemisms.md#criticism",
+      "line": 111,
+      "depth": 2,
+      "title": "Criticism"
+    },
+    {
+      "section": "rules/euphemisms.md#disability-words",
+      "line": 146,
+      "depth": 2,
+      "title": "Disability Words"
+    },
+    {
+      "section": "rules/euphemisms.md#plain-facts",
+      "line": 166,
+      "depth": 2,
+      "title": "Plain Facts"
+    },
+    {
+      "section": "rules/euphemisms.md#overlaps",
+      "line": 175,
+      "depth": 2,
+      "title": "Overlaps"
+    },
+    {
+      "section": "rules/euphemisms.md#keep-cases",
+      "line": 191,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/evaluations.md#evaluations",
+      "line": 1,
+      "depth": 1,
+      "title": "Evaluations"
+    },
+    {
+      "section": "rules/evaluations.md#detection",
+      "line": 9,
+      "depth": 2,
+      "title": "Detection"
+    },
+    {
+      "section": "rules/evaluations.md#adjectives",
+      "line": 33,
+      "depth": 2,
+      "title": "Adjectives"
+    },
+    {
+      "section": "rules/evaluations.md#adverbs-and-stock-phrases",
+      "line": 58,
+      "depth": 2,
+      "title": "Adverbs and Stock Phrases"
+    },
+    {
+      "section": "rules/evaluations.md#loaded-nouns",
+      "line": 76,
+      "depth": 2,
+      "title": "Loaded Nouns"
+    },
+    {
+      "section": "rules/evaluations.md#scare-quotes",
+      "line": 91,
+      "depth": 2,
+      "title": "Scare Quotes"
+    },
+    {
+      "section": "rules/evaluations.md#intensifiers",
+      "line": 107,
+      "depth": 2,
+      "title": "Intensifiers"
+    },
+    {
+      "section": "rules/evaluations.md#real-true-genuine",
+      "line": 128,
+      "depth": 2,
+      "title": "\"Real\", \"True\", \"Genuine\""
+    },
+    {
+      "section": "rules/evaluations.md#keep-cases",
+      "line": 147,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/evaluations.md#fill-with-facts",
+      "line": 186,
+      "depth": 2,
+      "title": "Fill with Facts"
+    },
+    {
+      "section": "rules/explaining.md#explaining",
+      "line": 1,
+      "depth": 1,
+      "title": "Explaining"
+    },
+    {
+      "section": "rules/explaining.md#sections-and-cheat-sheets",
+      "line": 11,
+      "depth": 2,
+      "title": "Sections and Cheat Sheets"
+    },
+    {
+      "section": "rules/explaining.md#chains-of-new-terms",
+      "line": 30,
+      "depth": 2,
+      "title": "Chains of New Terms"
+    },
+    {
+      "section": "rules/explaining.md#new-subjects",
+      "line": 51,
+      "depth": 2,
+      "title": "New Subjects"
+    },
+    {
+      "section": "rules/explaining.md#pitfalls",
+      "line": 76,
+      "depth": 2,
+      "title": "Pitfalls"
+    },
+    {
+      "section": "rules/explaining.md#examples",
+      "line": 94,
+      "depth": 2,
+      "title": "Examples"
+    },
+    {
+      "section": "rules/explaining.md#tables-diagrams-and-output",
+      "line": 117,
+      "depth": 2,
+      "title": "Tables, Diagrams, and Output"
+    },
+    {
+      "section": "rules/explaining.md#opening",
+      "line": 151,
+      "depth": 2,
+      "title": "Opening"
+    },
+    {
+      "section": "rules/explaining.md#keep-cases",
+      "line": 185,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/facts.md#facts-and-figures",
+      "line": 1,
+      "depth": 1,
+      "title": "Facts and Figures"
+    },
+    {
+      "section": "rules/facts.md#figures-with-no-measurement",
+      "line": 9,
+      "depth": 2,
+      "title": "Figures with No Measurement"
+    },
+    {
+      "section": "rules/facts.md#what-a-figure-means",
+      "line": 31,
+      "depth": 2,
+      "title": "What a Figure Means"
+    },
+    {
+      "section": "rules/facts.md#implied-arithmetic",
+      "line": 66,
+      "depth": 2,
+      "title": "Implied Arithmetic"
+    },
+    {
+      "section": "rules/facts.md#selecting-numbers",
+      "line": 92,
+      "depth": 2,
+      "title": "Selecting Numbers"
+    },
+    {
+      "section": "rules/facts.md#questions-readers-bring",
+      "line": 111,
+      "depth": 2,
+      "title": "Questions Readers Bring"
+    },
+    {
+      "section": "rules/facts.md#overlaps",
+      "line": 136,
+      "depth": 2,
+      "title": "Overlaps"
+    },
+    {
+      "section": "rules/facts.md#keep-cases",
+      "line": 147,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/filler.md#filler",
+      "line": 1,
+      "depth": 1,
+      "title": "Filler"
+    },
+    {
+      "section": "rules/filler.md#method",
+      "line": 11,
+      "depth": 2,
+      "title": "Method"
+    },
+    {
+      "section": "rules/filler.md#worked-example",
+      "line": 56,
+      "depth": 2,
+      "title": "Worked Example"
+    },
+    {
+      "section": "rules/filler.md#keep-cases",
+      "line": 97,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/goal.md#goal",
+      "line": 1,
+      "depth": 1,
+      "title": "Goal"
+    },
+    {
+      "section": "rules/goal.md#setting-the-goal",
+      "line": 8,
+      "depth": 2,
+      "title": "Setting the Goal"
+    },
+    {
+      "section": "rules/goal.md#planning-the-moves",
+      "line": 34,
+      "depth": 2,
+      "title": "Planning the Moves"
+    },
+    {
+      "section": "rules/goal.md#using-the-goal",
+      "line": 54,
+      "depth": 2,
+      "title": "Using the Goal"
+    },
+    {
+      "section": "rules/goal.md#keep-cases",
+      "line": 73,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/headings.md#headings",
+      "line": 1,
+      "depth": 1,
+      "title": "Headings"
+    },
+    {
+      "section": "rules/headings.md#where-a-title-goes",
+      "line": 9,
+      "depth": 2,
+      "title": "Where a Title Goes"
+    },
+    {
+      "section": "rules/headings.md#what-a-title-says",
+      "line": 26,
+      "depth": 2,
+      "title": "What a Title Says"
+    },
+    {
+      "section": "rules/headings.md#the-title-read-alone",
+      "line": 46,
+      "depth": 2,
+      "title": "The Title Read Alone"
+    },
+    {
+      "section": "rules/headings.md#clickbait-devices",
+      "line": 64,
+      "depth": 2,
+      "title": "Clickbait Devices"
+    },
+    {
+      "section": "rules/headings.md#titles-in-feeds-and-inboxes",
+      "line": 81,
+      "depth": 2,
+      "title": "Titles in Feeds and Inboxes"
+    },
+    {
+      "section": "rules/headings.md#requests-about-titles",
+      "line": 100,
+      "depth": 2,
+      "title": "Requests About Titles"
+    },
+    {
+      "section": "rules/headings.md#title-as-scope",
+      "line": 113,
+      "depth": 2,
+      "title": "Title as Scope"
+    },
+    {
+      "section": "rules/headings.md#section-headings",
+      "line": 131,
+      "depth": 2,
+      "title": "Section Headings"
+    },
+    {
+      "section": "rules/headings.md#finding-a-section",
+      "line": 143,
+      "depth": 2,
+      "title": "Finding a Section"
+    },
+    {
+      "section": "rules/headings.md#keep-cases",
+      "line": 156,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/idea-load.md#idea-load",
+      "line": 1,
+      "depth": 1,
+      "title": "Idea Load"
+    },
+    {
+      "section": "rules/idea-load.md#counting-new-ideas",
+      "line": 9,
+      "depth": 2,
+      "title": "Counting New Ideas"
+    },
+    {
+      "section": "rules/idea-load.md#limits-by-reader",
+      "line": 44,
+      "depth": 2,
+      "title": "Limits by Reader"
+    },
+    {
+      "section": "rules/idea-load.md#reader-level",
+      "line": 66,
+      "depth": 2,
+      "title": "Reader Level"
+    },
+    {
+      "section": "rules/idea-load.md#splitting",
+      "line": 81,
+      "depth": 2,
+      "title": "Splitting"
+    },
+    {
+      "section": "rules/idea-load.md#grouping",
+      "line": 106,
+      "depth": 2,
+      "title": "Grouping"
+    },
+    {
+      "section": "rules/idea-load.md#building-up-a-term",
+      "line": 126,
+      "depth": 2,
+      "title": "Building Up a Term"
+    },
+    {
+      "section": "rules/idea-load.md#lightening-a-sentence",
+      "line": 149,
+      "depth": 2,
+      "title": "Lightening a Sentence"
+    },
+    {
+      "section": "rules/idea-load.md#expert-blind-spots",
+      "line": 167,
+      "depth": 2,
+      "title": "Expert Blind Spots"
+    },
+    {
+      "section": "rules/idea-load.md#keep-cases",
+      "line": 187,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/introductory-words.md#introductory-words",
+      "line": 1,
+      "depth": 1,
+      "title": "Introductory Words"
+    },
+    {
+      "section": "rules/introductory-words.md#detection",
+      "line": 7,
+      "depth": 2,
+      "title": "Detection"
+    },
+    {
+      "section": "rules/introductory-words.md#common-knowledge",
+      "line": 41,
+      "depth": 2,
+      "title": "Common Knowledge"
+    },
+    {
+      "section": "rules/introductory-words.md#opinion",
+      "line": 61,
+      "depth": 2,
+      "title": "Opinion"
+    },
+    {
+      "section": "rules/introductory-words.md#honesty",
+      "line": 78,
+      "depth": 2,
+      "title": "Honesty"
+    },
+    {
+      "section": "rules/introductory-words.md#self-correction",
+      "line": 88,
+      "depth": 2,
+      "title": "Self-Correction"
+    },
+    {
+      "section": "rules/introductory-words.md#verbal-numbering",
+      "line": 101,
+      "depth": 2,
+      "title": "Verbal Numbering"
+    },
+    {
+      "section": "rules/introductory-words.md#example-markers",
+      "line": 124,
+      "depth": 2,
+      "title": "Example Markers"
+    },
+    {
+      "section": "rules/introductory-words.md#hypotheticals",
+      "line": 141,
+      "depth": 2,
+      "title": "Hypotheticals"
+    },
+    {
+      "section": "rules/introductory-words.md#politeness-for-show",
+      "line": 155,
+      "depth": 2,
+      "title": "Politeness for Show"
+    },
+    {
+      "section": "rules/introductory-words.md#by-the-way",
+      "line": 189,
+      "depth": 2,
+      "title": "By the Way"
+    },
+    {
+      "section": "rules/introductory-words.md#parentheses",
+      "line": 209,
+      "depth": 2,
+      "title": "Parentheses"
+    },
+    {
+      "section": "rules/introductory-words.md#trigger-list",
+      "line": 229,
+      "depth": 2,
+      "title": "Trigger List"
+    },
+    {
+      "section": "rules/job-applications.md#job-applications",
+      "line": 1,
+      "depth": 1,
+      "title": "Job Applications"
+    },
+    {
+      "section": "rules/job-applications.md#two-readers",
+      "line": 13,
+      "depth": 2,
+      "title": "Two Readers"
+    },
+    {
+      "section": "rules/job-applications.md#the-postings-steps",
+      "line": 36,
+      "depth": 2,
+      "title": "The Posting's Steps"
+    },
+    {
+      "section": "rules/job-applications.md#requirement-by-requirement",
+      "line": 59,
+      "depth": 2,
+      "title": "Requirement by Requirement"
+    },
+    {
+      "section": "rules/job-applications.md#needs-the-posting-implies",
+      "line": 94,
+      "depth": 2,
+      "title": "Needs the Posting Implies"
+    },
+    {
+      "section": "rules/job-applications.md#results-in-place-of-self-praise",
+      "line": 125,
+      "depth": 2,
+      "title": "Results in Place of Self-Praise"
+    },
+    {
+      "section": "rules/job-applications.md#tailoring-to-the-employer",
+      "line": 165,
+      "depth": 2,
+      "title": "Tailoring to the Employer"
+    },
+    {
+      "section": "rules/job-applications.md#tone-and-odds",
+      "line": 190,
+      "depth": 2,
+      "title": "Tone and Odds"
+    },
+    {
+      "section": "rules/job-applications.md#keep-cases",
+      "line": 221,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/officialese.md#officialese",
+      "line": 1,
+      "depth": 1,
+      "title": "Officialese"
+    },
+    {
+      "section": "rules/officialese.md#detection",
+      "line": 10,
+      "depth": 2,
+      "title": "Detection"
+    },
+    {
+      "section": "rules/officialese.md#plain-words",
+      "line": 19,
+      "depth": 2,
+      "title": "Plain Words"
+    },
+    {
+      "section": "rules/officialese.md#overlaps",
+      "line": 47,
+      "depth": 2,
+      "title": "Overlaps"
+    },
+    {
+      "section": "rules/officialese.md#notices",
+      "line": 65,
+      "depth": 2,
+      "title": "Notices"
+    },
+    {
+      "section": "rules/officialese.md#impersonal-authority",
+      "line": 116,
+      "depth": 2,
+      "title": "Impersonal Authority"
+    },
+    {
+      "section": "rules/officialese.md#formalism",
+      "line": 136,
+      "depth": 2,
+      "title": "Formalism"
+    },
+    {
+      "section": "rules/officialese.md#keep-cases",
+      "line": 166,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/paragraphs.md#paragraphs",
+      "line": 1,
+      "depth": 1,
+      "title": "Paragraphs"
+    },
+    {
+      "section": "rules/paragraphs.md#detection",
+      "line": 8,
+      "depth": 2,
+      "title": "Detection"
+    },
+    {
+      "section": "rules/paragraphs.md#division",
+      "line": 24,
+      "depth": 2,
+      "title": "Division"
+    },
+    {
+      "section": "rules/paragraphs.md#point-first",
+      "line": 49,
+      "depth": 2,
+      "title": "Point First"
+    },
+    {
+      "section": "rules/paragraphs.md#hooks",
+      "line": 71,
+      "depth": 2,
+      "title": "Hooks"
+    },
+    {
+      "section": "rules/paragraphs.md#closing-sentences",
+      "line": 103,
+      "depth": 2,
+      "title": "Closing Sentences"
+    },
+    {
+      "section": "rules/paragraphs.md#association-chains",
+      "line": 124,
+      "depth": 2,
+      "title": "Association Chains"
+    },
+    {
+      "section": "rules/paragraphs.md#keep-cases",
+      "line": 139,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/promotion.md#promotional-texts",
+      "line": 1,
+      "depth": 1,
+      "title": "Promotional Texts"
+    },
+    {
+      "section": "rules/promotion.md#the-readers-gain",
+      "line": 13,
+      "depth": 2,
+      "title": "The Reader's Gain"
+    },
+    {
+      "section": "rules/promotion.md#tool-and-outcome",
+      "line": 40,
+      "depth": 2,
+      "title": "Tool and Outcome"
+    },
+    {
+      "section": "rules/promotion.md#use-cases",
+      "line": 56,
+      "depth": 2,
+      "title": "Use Cases"
+    },
+    {
+      "section": "rules/promotion.md#before-readers-adopt",
+      "line": 73,
+      "depth": 2,
+      "title": "Before Readers Adopt"
+    },
+    {
+      "section": "rules/promotion.md#product-and-feature-names",
+      "line": 87,
+      "depth": 2,
+      "title": "Product and Feature Names"
+    },
+    {
+      "section": "rules/promotion.md#claims-readers-can-check",
+      "line": 105,
+      "depth": 2,
+      "title": "Claims Readers Can Check"
+    },
+    {
+      "section": "rules/promotion.md#past-work-and-users",
+      "line": 139,
+      "depth": 2,
+      "title": "Past Work and Users"
+    },
+    {
+      "section": "rules/promotion.md#copywriting-devices",
+      "line": 189,
+      "depth": 2,
+      "title": "Copywriting Devices"
+    },
+    {
+      "section": "rules/promotion.md#requests-to-make-a-page-sell",
+      "line": 207,
+      "depth": 2,
+      "title": "Requests to Make a Page Sell"
+    },
+    {
+      "section": "rules/promotion.md#keep-cases",
+      "line": 237,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/redundancy.md#redundancy",
+      "line": 1,
+      "depth": 1,
+      "title": "Redundancy"
+    },
+    {
+      "section": "rules/redundancy.md#detection",
+      "line": 8,
+      "depth": 2,
+      "title": "Detection"
+    },
+    {
+      "section": "rules/redundancy.md#near-synonyms",
+      "line": 26,
+      "depth": 2,
+      "title": "Near-Synonyms"
+    },
+    {
+      "section": "rules/redundancy.md#empty-passages",
+      "line": 52,
+      "depth": 2,
+      "title": "Empty Passages"
+    },
+    {
+      "section": "rules/redundancy.md#distinct-members",
+      "line": 65,
+      "depth": 2,
+      "title": "Distinct Members"
+    },
+    {
+      "section": "rules/redundancy.md#repeated-ideas",
+      "line": 90,
+      "depth": 2,
+      "title": "Repeated Ideas"
+    },
+    {
+      "section": "rules/redundancy.md#overlaps",
+      "line": 103,
+      "depth": 2,
+      "title": "Overlaps"
+    },
+    {
+      "section": "rules/redundancy.md#keep-cases",
+      "line": 113,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/requests-to-soften.md#requests-to-soften",
+      "line": 1,
+      "depth": 1,
+      "title": "Requests to Soften"
+    },
+    {
+      "section": "rules/requests-to-soften.md#requests",
+      "line": 14,
+      "depth": 2,
+      "title": "Requests"
+    },
+    {
+      "section": "rules/requests-to-soften.md#when-readers-would-be-misled",
+      "line": 52,
+      "depth": 2,
+      "title": "When Readers Would Be Misled"
+    },
+    {
+      "section": "rules/requests-to-soften.md#keep-cases",
+      "line": 72,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/structure.md#structure",
+      "line": 1,
+      "depth": 1,
+      "title": "Structure"
+    },
+    {
+      "section": "rules/structure.md#choosing-a-division",
+      "line": 11,
+      "depth": 2,
+      "title": "Choosing a Division"
+    },
+    {
+      "section": "rules/structure.md#self-contained-sections",
+      "line": 40,
+      "depth": 2,
+      "title": "Self-Contained Sections"
+    },
+    {
+      "section": "rules/structure.md#parallel-sections",
+      "line": 59,
+      "depth": 2,
+      "title": "Parallel Sections"
+    },
+    {
+      "section": "rules/structure.md#orienting-the-reader",
+      "line": 76,
+      "depth": 2,
+      "title": "Orienting the Reader"
+    },
+    {
+      "section": "rules/structure.md#ending-a-long-text",
+      "line": 107,
+      "depth": 2,
+      "title": "Ending a Long Text"
+    },
+    {
+      "section": "rules/structure.md#keep-cases",
+      "line": 137,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/syntax.md#syntax",
+      "line": 1,
+      "depth": 1,
+      "title": "Syntax"
+    },
+    {
+      "section": "rules/syntax.md#detection",
+      "line": 9,
+      "depth": 2,
+      "title": "Detection"
+    },
+    {
+      "section": "rules/syntax.md#rewrite-rounds",
+      "line": 30,
+      "depth": 2,
+      "title": "Rewrite Rounds"
+    },
+    {
+      "section": "rules/syntax.md#drafting",
+      "line": 67,
+      "depth": 2,
+      "title": "Drafting"
+    },
+    {
+      "section": "rules/syntax.md#actor-and-verb",
+      "line": 77,
+      "depth": 2,
+      "title": "Actor and Verb"
+    },
+    {
+      "section": "rules/syntax.md#descriptions",
+      "line": 108,
+      "depth": 2,
+      "title": "Descriptions"
+    },
+    {
+      "section": "rules/syntax.md#naming-the-actor",
+      "line": 120,
+      "depth": 2,
+      "title": "Naming the Actor"
+    },
+    {
+      "section": "rules/syntax.md#property-lists",
+      "line": 141,
+      "depth": 2,
+      "title": "Property Lists"
+    },
+    {
+      "section": "rules/syntax.md#keep-cases",
+      "line": 155,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/unfounded-claims.md#unfounded-claims",
+      "line": 1,
+      "depth": 1,
+      "title": "Unfounded Claims"
+    },
+    {
+      "section": "rules/unfounded-claims.md#detection",
+      "line": 11,
+      "depth": 2,
+      "title": "Detection"
+    },
+    {
+      "section": "rules/unfounded-claims.md#false-claims",
+      "line": 30,
+      "depth": 2,
+      "title": "False Claims"
+    },
+    {
+      "section": "rules/unfounded-claims.md#weasel-claims",
+      "line": 42,
+      "depth": 2,
+      "title": "Weasel Claims"
+    },
+    {
+      "section": "rules/unfounded-claims.md#one-case-told-as-a-trend",
+      "line": 63,
+      "depth": 2,
+      "title": "One Case Told as a Trend"
+    },
+    {
+      "section": "rules/unfounded-claims.md#no-source",
+      "line": 77,
+      "depth": 2,
+      "title": "No Source"
+    },
+    {
+      "section": "rules/unfounded-claims.md#sources",
+      "line": 108,
+      "depth": 2,
+      "title": "Sources"
+    },
+    {
+      "section": "rules/unfounded-claims.md#opinion-and-experience",
+      "line": 123,
+      "depth": 2,
+      "title": "Opinion and Experience"
+    },
+    {
+      "section": "rules/unfounded-claims.md#overlaps",
+      "line": 142,
+      "depth": 2,
+      "title": "Overlaps"
+    },
+    {
+      "section": "rules/unfounded-claims.md#keep-cases",
+      "line": 165,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/vague-words.md#vague-words",
+      "line": 1,
+      "depth": 1,
+      "title": "Vague Words"
+    },
+    {
+      "section": "rules/vague-words.md#detection",
+      "line": 9,
+      "depth": 2,
+      "title": "Detection"
+    },
+    {
+      "section": "rules/vague-words.md#indefinite-words",
+      "line": 22,
+      "depth": 2,
+      "title": "Indefinite Words"
+    },
+    {
+      "section": "rules/vague-words.md#hedged-and-overprecise-figures",
+      "line": 43,
+      "depth": 2,
+      "title": "Hedged and Overprecise Figures"
+    },
+    {
+      "section": "rules/vague-words.md#ranks-and-size-as-proof",
+      "line": 77,
+      "depth": 2,
+      "title": "Ranks and Size as Proof"
+    },
+    {
+      "section": "rules/vague-words.md#starting-prices-and-best-cases",
+      "line": 98,
+      "depth": 2,
+      "title": "Starting Prices and Best Cases"
+    },
+    {
+      "section": "rules/vague-words.md#overlaps",
+      "line": 120,
+      "depth": 2,
+      "title": "Overlaps"
+    },
+    {
+      "section": "rules/vague-words.md#keep-cases",
+      "line": 151,
+      "depth": 2,
+      "title": "Keep Cases"
+    },
+    {
+      "section": "rules/verbs.md#verbs",
+      "line": 1,
+      "depth": 1,
+      "title": "Verbs"
+    },
+    {
+      "section": "rules/verbs.md#detection",
+      "line": 11,
+      "depth": 2,
+      "title": "Detection"
+    },
+    {
+      "section": "rules/verbs.md#nouns-made-from-verbs",
+      "line": 27,
+      "depth": 2,
+      "title": "Nouns Made from Verbs"
+    },
+    {
+      "section": "rules/verbs.md#participles",
+      "line": 65,
+      "depth": 2,
+      "title": "Participles"
+    },
+    {
+      "section": "rules/verbs.md#participle-clauses",
+      "line": 88,
+      "depth": 2,
+      "title": "Participle Clauses"
+    },
+    {
+      "section": "rules/verbs.md#passive-voice",
+      "line": 119,
+      "depth": 2,
+      "title": "Passive Voice"
+    },
+    {
+      "section": "rules/verbs.md#states",
+      "line": 141,
+      "depth": 2,
+      "title": "States"
+    },
+    {
+      "section": "rules/verbs.md#action",
+      "line": 155,
+      "depth": 2,
+      "title": "Action"
+    },
+    {
+      "section": "rules/verbs.md#keep-cases",
+      "line": 179,
+      "depth": 2,
+      "title": "Keep Cases"
+    }
+  ],
+  "edges": [
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 33,
+      "to": "rules/goal.md#goal",
+      "kind": "core"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 34,
+      "to": "rules/filler.md#filler",
+      "kind": "core"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 34,
+      "to": "rules/verbs.md#verbs",
+      "kind": "core"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 34,
+      "to": "rules/syntax.md#syntax",
+      "kind": "core"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 35,
+      "to": "rules/complex-sentences.md#complex-sentences",
+      "kind": "core"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 36,
+      "to": "rules/idea-load.md#idea-load",
+      "kind": "core"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 36,
+      "to": "rules/redundancy.md#redundancy",
+      "kind": "core"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 37,
+      "to": "rules/abstractions.md#abstract-statements",
+      "kind": "core"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 37,
+      "to": "rules/facts.md#facts-and-figures",
+      "kind": "core"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 38,
+      "to": "rules/paragraphs.md#paragraphs",
+      "kind": "core"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 56,
+      "to": "rules/structure.md#structure",
+      "kind": "genre"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 56,
+      "to": "rules/headings.md#headings",
+      "kind": "genre"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 57,
+      "to": "rules/explaining.md#explaining",
+      "kind": "genre"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 58,
+      "to": "rules/euphemisms.md#euphemisms",
+      "kind": "genre"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 58,
+      "to": "rules/officialese.md#notices",
+      "kind": "genre"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 59,
+      "to": "rules/promotion.md#promotional-texts",
+      "kind": "genre"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 60,
+      "to": "rules/about-pages.md#about-pages-and-profiles",
+      "kind": "genre"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 60,
+      "to": "rules/promotion.md#promotional-texts",
+      "kind": "genre"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 61,
+      "to": "rules/job-applications.md#job-applications",
+      "kind": "genre"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 62,
+      "to": "rules/about-pages.md#about-pages-and-profiles",
+      "kind": "genre"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 62,
+      "to": "rules/promotion.md#promotional-texts",
+      "kind": "genre"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 62,
+      "to": "rules/job-applications.md#keep-cases",
+      "kind": "genre"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 63,
+      "to": "rules/vague-words.md#vague-words",
+      "kind": "genre"
+    },
+    {
+      "from": "SKILL.md#reading-the-rules",
+      "line": 63,
+      "to": "rules/verbs.md#states",
+      "kind": "genre"
+    },
+    {
+      "from": "SKILL.md#when-to-use",
+      "line": 77,
+      "to": "rules/goal.md#goal",
+      "kind": "reference"
+    },
+    {
+      "from": "SKILL.md#when-to-use",
+      "line": 95,
+      "to": "rules/requests-to-soften.md#requests-to-soften",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#when-to-use",
+      "line": 110,
+      "to": "rules/officialese.md#keep-cases",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#passes",
+      "line": 136,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "SKILL.md#1-words",
+      "line": 141,
+      "to": "rules/filler.md#filler",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#introductory-words",
+      "line": 155,
+      "to": "rules/introductory-words.md#introductory-words",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#abstruse-wording",
+      "line": 172,
+      "to": "rules/abstruse-wording.md#abstruse-wording",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#vague-words",
+      "line": 187,
+      "to": "rules/vague-words.md#vague-words",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#evaluations",
+      "line": 202,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#euphemisms",
+      "line": 212,
+      "to": "rules/euphemisms.md#euphemisms",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#euphemisms",
+      "line": 222,
+      "to": "SKILL.md#officialese",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#unfounded-claims",
+      "line": 230,
+      "to": "rules/unfounded-claims.md#unfounded-claims",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#unfounded-claims",
+      "line": 242,
+      "to": "rules/promotion.md#tool-and-outcome",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#cliches",
+      "line": 247,
+      "to": "rules/cliches.md#cliches",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#cliches",
+      "line": 257,
+      "to": "rules/cliches.md#present-day-markers",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#officialese",
+      "line": 264,
+      "to": "rules/officialese.md#officialese",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#officialese",
+      "line": 272,
+      "to": "SKILL.md#when-to-use",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#nouns-made-from-verbs",
+      "line": 280,
+      "to": "rules/verbs.md#nouns-made-from-verbs",
+      "kind": "signal"
+    },
+    {
+      "from": "SKILL.md#2-sentences",
+      "line": 291,
+      "to": "rules/syntax.md#syntax",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#2-sentences",
+      "line": 291,
+      "to": "rules/verbs.md#verbs",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#2-sentences",
+      "line": 293,
+      "to": "rules/filler.md#keep-cases",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#2-sentences",
+      "line": 307,
+      "to": "rules/complex-sentences.md#complex-sentences",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#2-sentences",
+      "line": 327,
+      "to": "rules/idea-load.md#idea-load",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#3-meaning",
+      "line": 339,
+      "to": "rules/redundancy.md#redundancy",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#3-meaning",
+      "line": 345,
+      "to": "rules/idea-load.md#expert-blind-spots",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#3-meaning",
+      "line": 348,
+      "to": "rules/abstractions.md#abstract-statements",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#3-meaning",
+      "line": 349,
+      "to": "rules/facts.md#facts-and-figures",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#4-order",
+      "line": 359,
+      "to": "rules/goal.md#goal",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#4-order",
+      "line": 362,
+      "to": "rules/structure.md#structure",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#4-order",
+      "line": 369,
+      "to": "rules/explaining.md#explaining",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#4-order",
+      "line": 374,
+      "to": "rules/paragraphs.md#paragraphs",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#4-order",
+      "line": 380,
+      "to": "rules/officialese.md#notices",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#4-order",
+      "line": 387,
+      "to": "rules/promotion.md#promotional-texts",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#4-order",
+      "line": 389,
+      "to": "rules/about-pages.md#about-pages-and-profiles",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#4-order",
+      "line": 391,
+      "to": "rules/job-applications.md#job-applications",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#4-order",
+      "line": 393,
+      "to": "rules/job-applications.md#keep-cases",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#5-presentation",
+      "line": 404,
+      "to": "rules/syntax.md#property-lists",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#5-presentation",
+      "line": 406,
+      "to": "rules/explaining.md#tables-diagrams-and-output",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#5-presentation",
+      "line": 408,
+      "to": "rules/promotion.md#claims-readers-can-check",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#5-presentation",
+      "line": 413,
+      "to": "rules/headings.md#headings",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#5-presentation",
+      "line": 414,
+      "to": "rules/structure.md#parallel-sections",
+      "kind": "pass"
+    },
+    {
+      "from": "SKILL.md#check",
+      "line": 422,
+      "to": "rules/requests-to-soften.md#when-readers-would-be-misled",
+      "kind": "check"
+    },
+    {
+      "from": "SKILL.md#check",
+      "line": 435,
+      "to": "rules/facts.md#what-a-figure-means",
+      "kind": "check"
+    },
+    {
+      "from": "SKILL.md#check",
+      "line": 441,
+      "to": "rules/unfounded-claims.md#sources",
+      "kind": "check"
+    },
+    {
+      "from": "SKILL.md#check",
+      "line": 447,
+      "to": "rules/introductory-words.md#hypotheticals",
+      "kind": "check"
+    },
+    {
+      "from": "SKILL.md#check",
+      "line": 457,
+      "to": "rules/syntax.md#rewrite-rounds",
+      "kind": "check"
+    },
+    {
+      "from": "SKILL.md#example",
+      "line": 466,
+      "to": "rules/filler.md#worked-example",
+      "kind": "reference"
+    },
+    {
+      "from": "SKILL.md#common-mistakes",
+      "line": 477,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#about-pages-and-profiles",
+      "line": 10,
+      "to": "rules/promotion.md#promotional-texts",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 17,
+      "to": "rules/about-pages.md#opening-with-the-role",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 18,
+      "to": "rules/about-pages.md#what-readers-get",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 20,
+      "to": "rules/facts.md#questions-readers-bring",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 25,
+      "to": "rules/promotion.md#past-work-and-users",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 27,
+      "to": "rules/about-pages.md#methods-and-tools",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 28,
+      "to": "rules/about-pages.md#proof-of-skill",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 29,
+      "to": "rules/about-pages.md#the-authors-voice",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 32,
+      "to": "rules/about-pages.md#when-to-call",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 34,
+      "to": "rules/about-pages.md#the-authors-voice",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 35,
+      "to": "rules/about-pages.md#when-to-call",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 37,
+      "to": "rules/about-pages.md#the-authors-voice",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 40,
+      "to": "rules/promotion.md#past-work-and-users",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 43,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 46,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#parts-of-a-longer-page",
+      "line": 51,
+      "to": "rules/structure.md#choosing-a-division",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#opening-with-the-role",
+      "line": 65,
+      "to": "rules/abstractions.md#grounding",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#opening-with-the-role",
+      "line": 66,
+      "to": "rules/headings.md#where-a-title-goes",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#opening-with-the-role",
+      "line": 73,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#what-readers-get",
+      "line": 94,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#when-to-call",
+      "line": 119,
+      "to": "rules/promotion.md#before-readers-adopt",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#methods-and-tools",
+      "line": 138,
+      "to": "rules/abstruse-wording.md#confirming-terms-first",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#proof-of-skill",
+      "line": 165,
+      "to": "rules/about-pages.md#personal-facts",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#proof-of-skill",
+      "line": 178,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#proof-of-skill",
+      "line": 179,
+      "to": "rules/facts.md#questions-readers-bring",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#personal-facts",
+      "line": 197,
+      "to": "rules/goal.md#using-the-goal",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#personal-facts",
+      "line": 200,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#personal-facts",
+      "line": 201,
+      "to": "rules/facts.md#questions-readers-bring",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#personal-facts",
+      "line": 203,
+      "to": "rules/vague-words.md#ranks-and-size-as-proof",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#checking-each-claim",
+      "line": 217,
+      "to": "rules/unfounded-claims.md#false-claims",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#checking-each-claim",
+      "line": 218,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#checking-each-claim",
+      "line": 226,
+      "to": "rules/promotion.md#past-work-and-users",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#checking-each-claim",
+      "line": 227,
+      "to": "rules/explaining.md#tables-diagrams-and-output",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#the-authors-voice",
+      "line": 240,
+      "to": "rules/cliches.md#openings",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#the-authors-voice",
+      "line": 242,
+      "to": "rules/introductory-words.md#politeness-for-show",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#the-authors-voice",
+      "line": 244,
+      "to": "rules/requests-to-soften.md#requests",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#the-authors-voice",
+      "line": 250,
+      "to": "rules/about-pages.md#parts-of-a-longer-page",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#the-authors-voice",
+      "line": 260,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#keep-cases",
+      "line": 268,
+      "to": "rules/job-applications.md#job-applications",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#keep-cases",
+      "line": 269,
+      "to": "rules/promotion.md#promotional-texts",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#keep-cases",
+      "line": 271,
+      "to": "rules/about-pages.md#checking-each-claim",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#keep-cases",
+      "line": 274,
+      "to": "rules/job-applications.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/about-pages.md#keep-cases",
+      "line": 277,
+      "to": "rules/about-pages.md#opening-with-the-role",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#detection",
+      "line": 13,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#detection",
+      "line": 16,
+      "to": "rules/abstractions.md#overlaps",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#grounding",
+      "line": 34,
+      "to": "rules/idea-load.md#limits-by-reader",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#grounding",
+      "line": 36,
+      "to": "rules/syntax.md#descriptions",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#grounding",
+      "line": 40,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#by-reader",
+      "line": 53,
+      "to": "rules/idea-load.md#reader-level",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#overlaps",
+      "line": 71,
+      "to": "rules/vague-words.md#vague-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#overlaps",
+      "line": 72,
+      "to": "rules/abstruse-wording.md#plain-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#overlaps",
+      "line": 73,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#overlaps",
+      "line": 75,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#overlaps",
+      "line": 76,
+      "to": "rules/unfounded-claims.md#weasel-claims",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#overlaps",
+      "line": 77,
+      "to": "rules/euphemisms.md#euphemisms",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#overlaps",
+      "line": 79,
+      "to": "rules/verbs.md#nouns-made-from-verbs",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#overlaps",
+      "line": 80,
+      "to": "rules/syntax.md#actor-and-verb",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstractions.md#overlaps",
+      "line": 81,
+      "to": "rules/verbs.md#action",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#abstruse-wording",
+      "line": 7,
+      "to": "rules/filler.md#filler",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#detection",
+      "line": 14,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#detection",
+      "line": 17,
+      "to": "rules/verbs.md#nouns-made-from-verbs",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#detection",
+      "line": 24,
+      "to": "rules/abstruse-wording.md#borrowed-terms",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#detection",
+      "line": 26,
+      "to": "rules/abstruse-wording.md#after-the-rewrite",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#detection",
+      "line": 36,
+      "to": "rules/abstruse-wording.md#after-the-rewrite",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#detection",
+      "line": 37,
+      "to": "rules/abstruse-wording.md#overlaps",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#borrowed-terms",
+      "line": 72,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#words-with-a-nuance",
+      "line": 93,
+      "to": "rules/idea-load.md#lightening-a-sentence",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#words-with-a-nuance",
+      "line": 96,
+      "to": "rules/idea-load.md#building-up-a-term",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#loud-words",
+      "line": 109,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#loud-words",
+      "line": 115,
+      "to": "rules/abstruse-wording.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#after-the-rewrite",
+      "line": 124,
+      "to": "rules/euphemisms.md#bad-news",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#after-the-rewrite",
+      "line": 134,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#after-the-rewrite",
+      "line": 135,
+      "to": "rules/filler.md#method",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#after-the-rewrite",
+      "line": 135,
+      "to": "SKILL.md#4-order",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#after-the-rewrite",
+      "line": 137,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#confirming-terms-first",
+      "line": 148,
+      "to": "rules/abstruse-wording.md#detection",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#overlaps",
+      "line": 166,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#overlaps",
+      "line": 168,
+      "to": "rules/officialese.md#plain-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#overlaps",
+      "line": 169,
+      "to": "rules/cliches.md#cliches",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#overlaps",
+      "line": 172,
+      "to": "rules/verbs.md#nouns-made-from-verbs",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#overlaps",
+      "line": 174,
+      "to": "rules/euphemisms.md#criticism",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#keep-cases",
+      "line": 189,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/abstruse-wording.md#keep-cases",
+      "line": 204,
+      "to": "rules/headings.md#what-a-title-says",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#cliches",
+      "line": 6,
+      "to": "rules/filler.md#filler",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#detection",
+      "line": 23,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#detection",
+      "line": 25,
+      "to": "rules/officialese.md#officialese",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#detection",
+      "line": 28,
+      "to": "rules/cliches.md#present-day-markers",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#detection",
+      "line": 32,
+      "to": "rules/abstruse-wording.md#abstruse-wording",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#detection",
+      "line": 36,
+      "to": "rules/cliches.md#one-word-meaning",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#overlaps",
+      "line": 44,
+      "to": "rules/introductory-words.md#introductory-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#overlaps",
+      "line": 46,
+      "to": "rules/introductory-words.md#politeness-for-show",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#overlaps",
+      "line": 47,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#overlaps",
+      "line": 51,
+      "to": "rules/vague-words.md#vague-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#overlaps",
+      "line": 55,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#overlaps",
+      "line": 57,
+      "to": "rules/cliches.md#present-day-markers",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#overlaps",
+      "line": 59,
+      "to": "rules/redundancy.md#redundancy",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#one-word-meaning",
+      "line": 65,
+      "to": "rules/cliches.md#overlaps",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#unclear-meaning",
+      "line": 89,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#unclear-meaning",
+      "line": 94,
+      "to": "rules/cliches.md#overlaps",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#self-description",
+      "line": 105,
+      "to": "rules/about-pages.md#about-pages-and-profiles",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#self-description",
+      "line": 112,
+      "to": "rules/promotion.md#the-readers-gain",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#self-description",
+      "line": 113,
+      "to": "rules/about-pages.md#what-readers-get",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#self-description",
+      "line": 116,
+      "to": "rules/facts.md#questions-readers-bring",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#self-description",
+      "line": 118,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#self-description",
+      "line": 123,
+      "to": "rules/cliches.md#overlaps",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#self-description",
+      "line": 126,
+      "to": "rules/job-applications.md#tailoring-to-the-employer",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#self-description",
+      "line": 130,
+      "to": "rules/about-pages.md#parts-of-a-longer-page",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#self-description",
+      "line": 146,
+      "to": "rules/evaluations.md#fill-with-facts",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#self-description",
+      "line": 146,
+      "to": "rules/promotion.md#past-work-and-users",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#present-day-markers",
+      "line": 160,
+      "to": "rules/officialese.md#officialese",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#present-day-markers",
+      "line": 179,
+      "to": "rules/unfounded-claims.md#weasel-claims",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#present-day-markers",
+      "line": 181,
+      "to": "rules/evaluations.md#adjectives",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#present-day-markers",
+      "line": 185,
+      "to": "rules/unfounded-claims.md#unfounded-claims",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#present-day-markers",
+      "line": 186,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#openings",
+      "line": 215,
+      "to": "rules/structure.md#orienting-the-reader",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#openings",
+      "line": 217,
+      "to": "rules/paragraphs.md#hooks",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#opinion-texts",
+      "line": 232,
+      "to": "rules/cliches.md#overlaps",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/cliches.md#keep-cases",
+      "line": 253,
+      "to": "rules/cliches.md#present-day-markers",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#complex-sentences",
+      "line": 7,
+      "to": "rules/idea-load.md#splitting",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#detection",
+      "line": 17,
+      "to": "rules/idea-load.md#counting-new-ideas",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#editing-a-knotted-passage",
+      "line": 27,
+      "to": "rules/filler.md#method",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#editing-a-knotted-passage",
+      "line": 31,
+      "to": "rules/complex-sentences.md#that-clauses",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#editing-a-knotted-passage",
+      "line": 32,
+      "to": "SKILL.md#4-order",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#editing-a-knotted-passage",
+      "line": 35,
+      "to": "rules/syntax.md#rewrite-rounds",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#that-clauses",
+      "line": 42,
+      "to": "rules/introductory-words.md#opinion",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#that-clauses",
+      "line": 43,
+      "to": "rules/officialese.md#impersonal-authority",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#that-clauses",
+      "line": 48,
+      "to": "rules/introductory-words.md#politeness-for-show",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#that-clauses",
+      "line": 50,
+      "to": "rules/introductory-words.md#trigger-list",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#correlative-pairs",
+      "line": 70,
+      "to": "rules/idea-load.md#grouping",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#correlative-pairs",
+      "line": 70,
+      "to": "SKILL.md#5-presentation",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#correlative-pairs",
+      "line": 73,
+      "to": "rules/filler.md#method",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#correlative-pairs",
+      "line": 75,
+      "to": "rules/syntax.md#detection",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#stacked-dependent-clauses",
+      "line": 97,
+      "to": "rules/syntax.md#detection",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#stacked-dependent-clauses",
+      "line": 98,
+      "to": "rules/verbs.md#participle-clauses",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#stacked-dependent-clauses",
+      "line": 101,
+      "to": "rules/syntax.md#detection",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#joined-clauses",
+      "line": 123,
+      "to": "rules/idea-load.md#lightening-a-sentence",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#joined-clauses",
+      "line": 124,
+      "to": "rules/idea-load.md#limits-by-reader",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#keep-cases",
+      "line": 138,
+      "to": "rules/idea-load.md#limits-by-reader",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#keep-cases",
+      "line": 139,
+      "to": "rules/filler.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/complex-sentences.md#keep-cases",
+      "line": 147,
+      "to": "rules/unfounded-claims.md#sources",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#euphemisms",
+      "line": 4,
+      "to": "rules/officialese.md#officialese",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#euphemisms",
+      "line": 6,
+      "to": "rules/filler.md#filler",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#detection",
+      "line": 14,
+      "to": "rules/abstruse-wording.md#abstruse-wording",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#detection",
+      "line": 28,
+      "to": "rules/requests-to-soften.md#when-readers-would-be-misled",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#detection",
+      "line": 31,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#detection",
+      "line": 33,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#bad-news",
+      "line": 51,
+      "to": "rules/officialese.md#plain-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#bad-news",
+      "line": 53,
+      "to": "rules/officialese.md#notices",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#bad-news",
+      "line": 57,
+      "to": "rules/verbs.md#passive-voice",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#problems-and-mistakes",
+      "line": 97,
+      "to": "rules/introductory-words.md#politeness-for-show",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#criticism",
+      "line": 122,
+      "to": "rules/evaluations.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#disability-words",
+      "line": 160,
+      "to": "rules/euphemisms.md#criticism",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#plain-facts",
+      "line": 171,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#overlaps",
+      "line": 178,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#overlaps",
+      "line": 179,
+      "to": "rules/euphemisms.md#criticism",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#overlaps",
+      "line": 181,
+      "to": "rules/vague-words.md#vague-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#overlaps",
+      "line": 183,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#overlaps",
+      "line": 185,
+      "to": "rules/introductory-words.md#introductory-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#overlaps",
+      "line": 186,
+      "to": "rules/filler.md#method",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#overlaps",
+      "line": 187,
+      "to": "rules/euphemisms.md#criticism",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/euphemisms.md#overlaps",
+      "line": 189,
+      "to": "rules/requests-to-soften.md#requests-to-soften",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/evaluations.md#evaluations",
+      "line": 6,
+      "to": "rules/filler.md#filler",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/evaluations.md#detection",
+      "line": 19,
+      "to": "rules/vague-words.md#vague-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/evaluations.md#detection",
+      "line": 30,
+      "to": "rules/euphemisms.md#criticism",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/evaluations.md#keep-cases",
+      "line": 165,
+      "to": "rules/unfounded-claims.md#unfounded-claims",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/evaluations.md#keep-cases",
+      "line": 170,
+      "to": "rules/abstruse-wording.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/evaluations.md#keep-cases",
+      "line": 172,
+      "to": "rules/abstruse-wording.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/evaluations.md#fill-with-facts",
+      "line": 191,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/evaluations.md#fill-with-facts",
+      "line": 205,
+      "to": "rules/redundancy.md#overlaps",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/evaluations.md#fill-with-facts",
+      "line": 211,
+      "to": "rules/facts.md#what-a-figure-means",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#explaining",
+      "line": 7,
+      "to": "rules/idea-load.md#expert-blind-spots",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#sections-and-cheat-sheets",
+      "line": 14,
+      "to": "rules/structure.md#self-contained-sections",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#sections-and-cheat-sheets",
+      "line": 16,
+      "to": "rules/structure.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#sections-and-cheat-sheets",
+      "line": 17,
+      "to": "rules/structure.md#ending-a-long-text",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#chains-of-new-terms",
+      "line": 36,
+      "to": "rules/idea-load.md#counting-new-ideas",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#chains-of-new-terms",
+      "line": 36,
+      "to": "rules/goal.md#goal",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#chains-of-new-terms",
+      "line": 41,
+      "to": "rules/idea-load.md#building-up-a-term",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#chains-of-new-terms",
+      "line": 42,
+      "to": "rules/idea-load.md#lightening-a-sentence",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#chains-of-new-terms",
+      "line": 43,
+      "to": "rules/goal.md#using-the-goal",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#new-subjects",
+      "line": 57,
+      "to": "rules/paragraphs.md#point-first",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#new-subjects",
+      "line": 67,
+      "to": "rules/idea-load.md#reader-level",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#pitfalls",
+      "line": 82,
+      "to": "rules/explaining.md#examples",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#pitfalls",
+      "line": 85,
+      "to": "rules/structure.md#choosing-a-division",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#examples",
+      "line": 106,
+      "to": "rules/structure.md#self-contained-sections",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#examples",
+      "line": 109,
+      "to": "rules/unfounded-claims.md#opinion-and-experience",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#examples",
+      "line": 110,
+      "to": "rules/introductory-words.md#hypotheticals",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#examples",
+      "line": 111,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#tables-diagrams-and-output",
+      "line": 130,
+      "to": "rules/explaining.md#examples",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#opening",
+      "line": 154,
+      "to": "rules/cliches.md#openings",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#opening",
+      "line": 156,
+      "to": "rules/structure.md#orienting-the-reader",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#opening",
+      "line": 159,
+      "to": "rules/paragraphs.md#hooks",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#opening",
+      "line": 161,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#opening",
+      "line": 167,
+      "to": "rules/goal.md#planning-the-moves",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#opening",
+      "line": 171,
+      "to": "rules/cliches.md#openings",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#opening",
+      "line": 174,
+      "to": "rules/paragraphs.md#point-first",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#opening",
+      "line": 175,
+      "to": "rules/structure.md#self-contained-sections",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/explaining.md#keep-cases",
+      "line": 191,
+      "to": "rules/structure.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#figures-with-no-measurement",
+      "line": 22,
+      "to": "rules/unfounded-claims.md#sources",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#figures-with-no-measurement",
+      "line": 23,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#figures-with-no-measurement",
+      "line": 24,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#figures-with-no-measurement",
+      "line": 25,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#what-a-figure-means",
+      "line": 37,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#what-a-figure-means",
+      "line": 39,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#implied-arithmetic",
+      "line": 82,
+      "to": "SKILL.md#4-order",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#selecting-numbers",
+      "line": 96,
+      "to": "rules/idea-load.md#idea-load",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#selecting-numbers",
+      "line": 97,
+      "to": "rules/goal.md#planning-the-moves",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#selecting-numbers",
+      "line": 101,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#questions-readers-bring",
+      "line": 117,
+      "to": "rules/goal.md#setting-the-goal",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#questions-readers-bring",
+      "line": 126,
+      "to": "rules/goal.md#using-the-goal",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#questions-readers-bring",
+      "line": 127,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#questions-readers-bring",
+      "line": 128,
+      "to": "rules/vague-words.md#ranks-and-size-as-proof",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#questions-readers-bring",
+      "line": 129,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#overlaps",
+      "line": 139,
+      "to": "rules/vague-words.md#hedged-and-overprecise-figures",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#overlaps",
+      "line": 141,
+      "to": "rules/vague-words.md#starting-prices-and-best-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#overlaps",
+      "line": 143,
+      "to": "rules/evaluations.md#fill-with-facts",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/facts.md#overlaps",
+      "line": 145,
+      "to": "rules/cliches.md#present-day-markers",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/filler.md#method",
+      "line": 13,
+      "to": "SKILL.md#1-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/filler.md#method",
+      "line": 19,
+      "to": "SKILL.md#1-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/filler.md#method",
+      "line": 27,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/filler.md#method",
+      "line": 36,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/filler.md#keep-cases",
+      "line": 105,
+      "to": "rules/syntax.md#detection",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/filler.md#keep-cases",
+      "line": 106,
+      "to": "rules/complex-sentences.md#complex-sentences",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/filler.md#keep-cases",
+      "line": 107,
+      "to": "rules/verbs.md#verbs",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/goal.md#setting-the-goal",
+      "line": 10,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/goal.md#setting-the-goal",
+      "line": 11,
+      "to": "rules/requests-to-soften.md#requests-to-soften",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/goal.md#setting-the-goal",
+      "line": 13,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/goal.md#planning-the-moves",
+      "line": 39,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/goal.md#planning-the-moves",
+      "line": 46,
+      "to": "rules/structure.md#structure",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/goal.md#planning-the-moves",
+      "line": 47,
+      "to": "rules/headings.md#headings",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/goal.md#using-the-goal",
+      "line": 63,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/goal.md#using-the-goal",
+      "line": 64,
+      "to": "rules/structure.md#structure",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/goal.md#using-the-goal",
+      "line": 66,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/goal.md#keep-cases",
+      "line": 80,
+      "to": "rules/structure.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/goal.md#keep-cases",
+      "line": 82,
+      "to": "rules/requests-to-soften.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#where-a-title-goes",
+      "line": 20,
+      "to": "rules/about-pages.md#opening-with-the-role",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#what-a-title-says",
+      "line": 32,
+      "to": "rules/headings.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#the-title-read-alone",
+      "line": 51,
+      "to": "rules/headings.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#the-title-read-alone",
+      "line": 53,
+      "to": "rules/euphemisms.md#euphemisms",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#the-title-read-alone",
+      "line": 55,
+      "to": "rules/euphemisms.md#bad-news",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#clickbait-devices",
+      "line": 68,
+      "to": "rules/headings.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#clickbait-devices",
+      "line": 73,
+      "to": "rules/abstruse-wording.md#loud-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#titles-in-feeds-and-inboxes",
+      "line": 85,
+      "to": "rules/goal.md#setting-the-goal",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#titles-in-feeds-and-inboxes",
+      "line": 93,
+      "to": "rules/headings.md#what-a-title-says",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#titles-in-feeds-and-inboxes",
+      "line": 94,
+      "to": "rules/headings.md#the-title-read-alone",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#titles-in-feeds-and-inboxes",
+      "line": 95,
+      "to": "rules/headings.md#clickbait-devices",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#requests-about-titles",
+      "line": 107,
+      "to": "rules/requests-to-soften.md#when-readers-would-be-misled",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#title-as-scope",
+      "line": 119,
+      "to": "rules/headings.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#title-as-scope",
+      "line": 120,
+      "to": "rules/goal.md#using-the-goal",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#title-as-scope",
+      "line": 121,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#section-headings",
+      "line": 134,
+      "to": "rules/structure.md#self-contained-sections",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#section-headings",
+      "line": 138,
+      "to": "rules/structure.md#parallel-sections",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#finding-a-section",
+      "line": 146,
+      "to": "rules/structure.md#choosing-a-division",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/headings.md#keep-cases",
+      "line": 160,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#counting-new-ideas",
+      "line": 14,
+      "to": "rules/complex-sentences.md#stacked-dependent-clauses",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#counting-new-ideas",
+      "line": 18,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#counting-new-ideas",
+      "line": 26,
+      "to": "rules/idea-load.md#grouping",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#counting-new-ideas",
+      "line": 28,
+      "to": "rules/idea-load.md#limits-by-reader",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#limits-by-reader",
+      "line": 60,
+      "to": "rules/syntax.md#syntax",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#limits-by-reader",
+      "line": 60,
+      "to": "rules/complex-sentences.md#complex-sentences",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#reader-level",
+      "line": 71,
+      "to": "rules/introductory-words.md#common-knowledge",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#reader-level",
+      "line": 72,
+      "to": "rules/idea-load.md#building-up-a-term",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#reader-level",
+      "line": 74,
+      "to": "rules/idea-load.md#expert-blind-spots",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#splitting",
+      "line": 85,
+      "to": "rules/abstruse-wording.md#words-with-a-nuance",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#splitting",
+      "line": 86,
+      "to": "rules/idea-load.md#grouping",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#splitting",
+      "line": 87,
+      "to": "rules/syntax.md#detection",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#splitting",
+      "line": 90,
+      "to": "SKILL.md#4-order",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#splitting",
+      "line": 92,
+      "to": "rules/idea-load.md#lightening-a-sentence",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#splitting",
+      "line": 95,
+      "to": "rules/redundancy.md#near-synonyms",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#grouping",
+      "line": 117,
+      "to": "rules/introductory-words.md#example-markers",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#building-up-a-term",
+      "line": 129,
+      "to": "rules/abstruse-wording.md#words-with-a-nuance",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#building-up-a-term",
+      "line": 130,
+      "to": "rules/idea-load.md#lightening-a-sentence",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#building-up-a-term",
+      "line": 132,
+      "to": "rules/explaining.md#chains-of-new-terms",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#lightening-a-sentence",
+      "line": 152,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#lightening-a-sentence",
+      "line": 155,
+      "to": "rules/goal.md#goal",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#lightening-a-sentence",
+      "line": 156,
+      "to": "rules/facts.md#selecting-numbers",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#expert-blind-spots",
+      "line": 170,
+      "to": "rules/idea-load.md#counting-new-ideas",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#expert-blind-spots",
+      "line": 178,
+      "to": "rules/abstruse-wording.md#words-with-a-nuance",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#expert-blind-spots",
+      "line": 181,
+      "to": "rules/redundancy.md#near-synonyms",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/idea-load.md#keep-cases",
+      "line": 191,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/introductory-words.md#introductory-words",
+      "line": 5,
+      "to": "rules/filler.md#filler",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/introductory-words.md#detection",
+      "line": 22,
+      "to": "rules/syntax.md#detection",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/introductory-words.md#detection",
+      "line": 26,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/introductory-words.md#common-knowledge",
+      "line": 46,
+      "to": "rules/explaining.md#opening",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/introductory-words.md#common-knowledge",
+      "line": 49,
+      "to": "rules/unfounded-claims.md#unfounded-claims",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/introductory-words.md#opinion",
+      "line": 65,
+      "to": "rules/complex-sentences.md#that-clauses",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/introductory-words.md#opinion",
+      "line": 71,
+      "to": "rules/unfounded-claims.md#opinion-and-experience",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/introductory-words.md#verbal-numbering",
+      "line": 107,
+      "to": "rules/paragraphs.md#point-first",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/introductory-words.md#politeness-for-show",
+      "line": 167,
+      "to": "rules/officialese.md#notices",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/introductory-words.md#trigger-list",
+      "line": 240,
+      "to": "rules/unfounded-claims.md#weasel-claims",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/introductory-words.md#trigger-list",
+      "line": 261,
+      "to": "rules/unfounded-claims.md#weasel-claims",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/introductory-words.md#trigger-list",
+      "line": 265,
+      "to": "rules/cliches.md#present-day-markers",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#job-applications",
+      "line": 7,
+      "to": "rules/job-applications.md#the-postings-steps",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#job-applications",
+      "line": 8,
+      "to": "rules/job-applications.md#requirement-by-requirement",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#two-readers",
+      "line": 24,
+      "to": "rules/goal.md#using-the-goal",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#two-readers",
+      "line": 30,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#the-postings-steps",
+      "line": 53,
+      "to": "rules/about-pages.md#checking-each-claim",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#requirement-by-requirement",
+      "line": 75,
+      "to": "rules/job-applications.md#results-in-place-of-self-praise",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#requirement-by-requirement",
+      "line": 84,
+      "to": "rules/about-pages.md#the-authors-voice",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#needs-the-posting-implies",
+      "line": 106,
+      "to": "rules/job-applications.md#requirement-by-requirement",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#needs-the-posting-implies",
+      "line": 111,
+      "to": "rules/about-pages.md#proof-of-skill",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#results-in-place-of-self-praise",
+      "line": 135,
+      "to": "rules/evaluations.md#fill-with-facts",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#results-in-place-of-self-praise",
+      "line": 136,
+      "to": "rules/promotion.md#past-work-and-users",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#results-in-place-of-self-praise",
+      "line": 141,
+      "to": "rules/about-pages.md#checking-each-claim",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#results-in-place-of-self-praise",
+      "line": 155,
+      "to": "rules/requests-to-soften.md#when-readers-would-be-misled",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#results-in-place-of-self-praise",
+      "line": 158,
+      "to": "rules/requests-to-soften.md#requests",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#tailoring-to-the-employer",
+      "line": 174,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#tailoring-to-the-employer",
+      "line": 181,
+      "to": "rules/headings.md#where-a-title-goes",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#tone-and-odds",
+      "line": 194,
+      "to": "rules/promotion.md#copywriting-devices",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#tone-and-odds",
+      "line": 196,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#tone-and-odds",
+      "line": 207,
+      "to": "rules/evaluations.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#keep-cases",
+      "line": 228,
+      "to": "rules/structure.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#keep-cases",
+      "line": 230,
+      "to": "rules/about-pages.md#about-pages-and-profiles",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#keep-cases",
+      "line": 230,
+      "to": "rules/promotion.md#promotional-texts",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/job-applications.md#keep-cases",
+      "line": 235,
+      "to": "rules/about-pages.md#opening-with-the-role",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#officialese",
+      "line": 3,
+      "to": "rules/cliches.md#cliches",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#officialese",
+      "line": 8,
+      "to": "rules/filler.md#filler",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#detection",
+      "line": 17,
+      "to": "rules/officialese.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#overlaps",
+      "line": 52,
+      "to": "rules/verbs.md#nouns-made-from-verbs",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#overlaps",
+      "line": 53,
+      "to": "rules/abstruse-wording.md#abstruse-wording",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#overlaps",
+      "line": 55,
+      "to": "rules/vague-words.md#vague-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#overlaps",
+      "line": 57,
+      "to": "rules/cliches.md#present-day-markers",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#overlaps",
+      "line": 60,
+      "to": "rules/introductory-words.md#politeness-for-show",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#overlaps",
+      "line": 61,
+      "to": "rules/officialese.md#notices",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#overlaps",
+      "line": 63,
+      "to": "rules/euphemisms.md#euphemisms",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#notices",
+      "line": 87,
+      "to": "rules/officialese.md#impersonal-authority",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#notices",
+      "line": 94,
+      "to": "rules/cliches.md#present-day-markers",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#notices",
+      "line": 109,
+      "to": "rules/introductory-words.md#politeness-for-show",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#impersonal-authority",
+      "line": 129,
+      "to": "rules/officialese.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#formalism",
+      "line": 157,
+      "to": "rules/officialese.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#keep-cases",
+      "line": 170,
+      "to": "rules/euphemisms.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#keep-cases",
+      "line": 193,
+      "to": "rules/officialese.md#impersonal-authority",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/officialese.md#keep-cases",
+      "line": 196,
+      "to": "rules/verbs.md#passive-voice",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#detection",
+      "line": 14,
+      "to": "rules/paragraphs.md#hooks",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#detection",
+      "line": 15,
+      "to": "rules/paragraphs.md#division",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#detection",
+      "line": 19,
+      "to": "rules/paragraphs.md#point-first",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#detection",
+      "line": 22,
+      "to": "rules/paragraphs.md#association-chains",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#division",
+      "line": 31,
+      "to": "rules/goal.md#using-the-goal",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#division",
+      "line": 35,
+      "to": "SKILL.md#3-meaning",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#division",
+      "line": 35,
+      "to": "rules/paragraphs.md#closing-sentences",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#division",
+      "line": 35,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#division",
+      "line": 38,
+      "to": "SKILL.md#4-order",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#division",
+      "line": 40,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#division",
+      "line": 42,
+      "to": "rules/introductory-words.md#verbal-numbering",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#point-first",
+      "line": 54,
+      "to": "rules/officialese.md#notices",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#point-first",
+      "line": 56,
+      "to": "rules/idea-load.md#reader-level",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#hooks",
+      "line": 79,
+      "to": "rules/structure.md#orienting-the-reader",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#hooks",
+      "line": 81,
+      "to": "rules/explaining.md#opening",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#hooks",
+      "line": 84,
+      "to": "rules/unfounded-claims.md#opinion-and-experience",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#hooks",
+      "line": 87,
+      "to": "rules/abstruse-wording.md#loud-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#hooks",
+      "line": 88,
+      "to": "rules/cliches.md#openings",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#hooks",
+      "line": 92,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#hooks",
+      "line": 95,
+      "to": "rules/structure.md#orienting-the-reader",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#closing-sentences",
+      "line": 109,
+      "to": "rules/unfounded-claims.md#one-case-told-as-a-trend",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#closing-sentences",
+      "line": 112,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#closing-sentences",
+      "line": 114,
+      "to": "rules/paragraphs.md#point-first",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#association-chains",
+      "line": 130,
+      "to": "rules/paragraphs.md#division",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#keep-cases",
+      "line": 144,
+      "to": "rules/syntax.md#property-lists",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/paragraphs.md#keep-cases",
+      "line": 146,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#promotional-texts",
+      "line": 8,
+      "to": "rules/about-pages.md#about-pages-and-profiles",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#promotional-texts",
+      "line": 9,
+      "to": "rules/goal.md#planning-the-moves",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#the-readers-gain",
+      "line": 17,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#the-readers-gain",
+      "line": 17,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#the-readers-gain",
+      "line": 27,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#the-readers-gain",
+      "line": 29,
+      "to": "rules/abstractions.md#grounding",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#the-readers-gain",
+      "line": 29,
+      "to": "rules/promotion.md#use-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#tool-and-outcome",
+      "line": 49,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#tool-and-outcome",
+      "line": 50,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#use-cases",
+      "line": 63,
+      "to": "rules/evaluations.md#fill-with-facts",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#before-readers-adopt",
+      "line": 80,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#before-readers-adopt",
+      "line": 81,
+      "to": "rules/about-pages.md#when-to-call",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#before-readers-adopt",
+      "line": 85,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#product-and-feature-names",
+      "line": 92,
+      "to": "rules/abstruse-wording.md#words-with-a-nuance",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#product-and-feature-names",
+      "line": 93,
+      "to": "rules/idea-load.md#reader-level",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#claims-readers-can-check",
+      "line": 113,
+      "to": "rules/evaluations.md#fill-with-facts",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#claims-readers-can-check",
+      "line": 124,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#claims-readers-can-check",
+      "line": 128,
+      "to": "rules/explaining.md#examples",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#claims-readers-can-check",
+      "line": 131,
+      "to": "rules/explaining.md#examples",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#claims-readers-can-check",
+      "line": 137,
+      "to": "rules/explaining.md#tables-diagrams-and-output",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#past-work-and-users",
+      "line": 149,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#past-work-and-users",
+      "line": 163,
+      "to": "rules/requests-to-soften.md#requests",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#past-work-and-users",
+      "line": 168,
+      "to": "rules/evaluations.md#fill-with-facts",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#past-work-and-users",
+      "line": 169,
+      "to": "rules/unfounded-claims.md#sources",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#copywriting-devices",
+      "line": 193,
+      "to": "rules/abstractions.md#by-reader",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#copywriting-devices",
+      "line": 199,
+      "to": "rules/headings.md#clickbait-devices",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#copywriting-devices",
+      "line": 200,
+      "to": "rules/about-pages.md#the-authors-voice",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#copywriting-devices",
+      "line": 201,
+      "to": "rules/euphemisms.md#bad-news",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#copywriting-devices",
+      "line": 203,
+      "to": "rules/promotion.md#before-readers-adopt",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#copywriting-devices",
+      "line": 204,
+      "to": "rules/syntax.md#rewrite-rounds",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#copywriting-devices",
+      "line": 205,
+      "to": "rules/headings.md#where-a-title-goes",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#copywriting-devices",
+      "line": 205,
+      "to": "rules/headings.md#what-a-title-says",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#requests-to-make-a-page-sell",
+      "line": 225,
+      "to": "rules/unfounded-claims.md#false-claims",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#requests-to-make-a-page-sell",
+      "line": 228,
+      "to": "rules/requests-to-soften.md#requests-to-soften",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#requests-to-make-a-page-sell",
+      "line": 229,
+      "to": "SKILL.md#4-order",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#keep-cases",
+      "line": 243,
+      "to": "rules/idea-load.md#reader-level",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#keep-cases",
+      "line": 245,
+      "to": "rules/about-pages.md#the-authors-voice",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#keep-cases",
+      "line": 247,
+      "to": "rules/requests-to-soften.md#when-readers-would-be-misled",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/promotion.md#keep-cases",
+      "line": 250,
+      "to": "rules/about-pages.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#detection",
+      "line": 16,
+      "to": "rules/abstruse-wording.md#detection",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#detection",
+      "line": 17,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#detection",
+      "line": 20,
+      "to": "rules/idea-load.md#reader-level",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#detection",
+      "line": 21,
+      "to": "rules/idea-load.md#expert-blind-spots",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#near-synonyms",
+      "line": 30,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#near-synonyms",
+      "line": 32,
+      "to": "rules/idea-load.md#splitting",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#near-synonyms",
+      "line": 36,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#near-synonyms",
+      "line": 41,
+      "to": "rules/filler.md#method",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#near-synonyms",
+      "line": 43,
+      "to": "rules/redundancy.md#distinct-members",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#empty-passages",
+      "line": 56,
+      "to": "rules/abstruse-wording.md#after-the-rewrite",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#distinct-members",
+      "line": 71,
+      "to": "rules/idea-load.md#splitting",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#distinct-members",
+      "line": 72,
+      "to": "rules/abstruse-wording.md#words-with-a-nuance",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#repeated-ideas",
+      "line": 97,
+      "to": "rules/structure.md#self-contained-sections",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#overlaps",
+      "line": 106,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#overlaps",
+      "line": 109,
+      "to": "rules/cliches.md#one-word-meaning",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#overlaps",
+      "line": 111,
+      "to": "rules/introductory-words.md#self-correction",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#keep-cases",
+      "line": 116,
+      "to": "rules/redundancy.md#distinct-members",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#keep-cases",
+      "line": 118,
+      "to": "rules/structure.md#ending-a-long-text",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#keep-cases",
+      "line": 121,
+      "to": "rules/redundancy.md#repeated-ideas",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/redundancy.md#keep-cases",
+      "line": 123,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests-to-soften",
+      "line": 7,
+      "to": "rules/filler.md#filler",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests-to-soften",
+      "line": 8,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests-to-soften",
+      "line": 9,
+      "to": "rules/abstruse-wording.md#confirming-terms-first",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 16,
+      "to": "rules/goal.md#setting-the-goal",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 20,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 26,
+      "to": "rules/requests-to-soften.md#when-readers-would-be-misled",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 28,
+      "to": "rules/euphemisms.md#euphemisms",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 29,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 29,
+      "to": "rules/abstruse-wording.md#confirming-terms-first",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 29,
+      "to": "rules/promotion.md#requests-to-make-a-page-sell",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 29,
+      "to": "rules/about-pages.md#proof-of-skill",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 29,
+      "to": "rules/job-applications.md#results-in-place-of-self-praise",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 30,
+      "to": "rules/abstruse-wording.md#words-with-a-nuance",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 30,
+      "to": "rules/abstruse-wording.md#plain-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 30,
+      "to": "rules/evaluations.md#fill-with-facts",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 30,
+      "to": "rules/promotion.md#product-and-feature-names",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 30,
+      "to": "rules/headings.md#requests-about-titles",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 31,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 31,
+      "to": "rules/about-pages.md#the-authors-voice",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 31,
+      "to": "rules/complex-sentences.md#editing-a-knotted-passage",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 32,
+      "to": "rules/promotion.md#copywriting-devices",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#requests",
+      "line": 33,
+      "to": "rules/headings.md#requests-about-titles",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#when-readers-would-be-misled",
+      "line": 57,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#when-readers-would-be-misled",
+      "line": 62,
+      "to": "rules/promotion.md#copywriting-devices",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/requests-to-soften.md#keep-cases",
+      "line": 77,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#structure",
+      "line": 5,
+      "to": "rules/headings.md#headings",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#structure",
+      "line": 9,
+      "to": "rules/goal.md#goal",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#choosing-a-division",
+      "line": 21,
+      "to": "rules/structure.md#parallel-sections",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#choosing-a-division",
+      "line": 32,
+      "to": "rules/structure.md#parallel-sections",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#choosing-a-division",
+      "line": 34,
+      "to": "SKILL.md#4-order",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#self-contained-sections",
+      "line": 48,
+      "to": "rules/paragraphs.md#closing-sentences",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#self-contained-sections",
+      "line": 49,
+      "to": "rules/paragraphs.md#hooks",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#self-contained-sections",
+      "line": 49,
+      "to": "rules/cliches.md#openings",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#self-contained-sections",
+      "line": 49,
+      "to": "rules/goal.md#using-the-goal",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#self-contained-sections",
+      "line": 50,
+      "to": "rules/headings.md#headings",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#self-contained-sections",
+      "line": 52,
+      "to": "rules/paragraphs.md#paragraphs",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#parallel-sections",
+      "line": 66,
+      "to": "rules/headings.md#section-headings",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#orienting-the-reader",
+      "line": 93,
+      "to": "rules/paragraphs.md#hooks",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#orienting-the-reader",
+      "line": 95,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#orienting-the-reader",
+      "line": 96,
+      "to": "rules/cliches.md#openings",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#orienting-the-reader",
+      "line": 100,
+      "to": "rules/explaining.md#opening",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#ending-a-long-text",
+      "line": 111,
+      "to": "rules/introductory-words.md#trigger-list",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#ending-a-long-text",
+      "line": 112,
+      "to": "rules/introductory-words.md#politeness-for-show",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#keep-cases",
+      "line": 142,
+      "to": "SKILL.md#when-to-use",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/structure.md#keep-cases",
+      "line": 149,
+      "to": "rules/paragraphs.md#division",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#detection",
+      "line": 13,
+      "to": "rules/idea-load.md#counting-new-ideas",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#detection",
+      "line": 20,
+      "to": "rules/complex-sentences.md#detection",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#detection",
+      "line": 21,
+      "to": "rules/introductory-words.md#parentheses",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#detection",
+      "line": 21,
+      "to": "rules/verbs.md#participles",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#detection",
+      "line": 23,
+      "to": "rules/idea-load.md#limits-by-reader",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#detection",
+      "line": 25,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#detection",
+      "line": 27,
+      "to": "rules/filler.md#method",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#detection",
+      "line": 27,
+      "to": "rules/idea-load.md#limits-by-reader",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#detection",
+      "line": 27,
+      "to": "rules/idea-load.md#splitting",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#detection",
+      "line": 28,
+      "to": "rules/syntax.md#actor-and-verb",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#rewrite-rounds",
+      "line": 33,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#rewrite-rounds",
+      "line": 36,
+      "to": "rules/unfounded-claims.md#false-claims",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#rewrite-rounds",
+      "line": 43,
+      "to": "rules/syntax.md#naming-the-actor",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#rewrite-rounds",
+      "line": 44,
+      "to": "rules/syntax.md#descriptions",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#rewrite-rounds",
+      "line": 47,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#rewrite-rounds",
+      "line": 48,
+      "to": "rules/structure.md#parallel-sections",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#drafting",
+      "line": 71,
+      "to": "rules/idea-load.md#limits-by-reader",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#drafting",
+      "line": 72,
+      "to": "rules/syntax.md#actor-and-verb",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#drafting",
+      "line": 73,
+      "to": "rules/syntax.md#descriptions",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#actor-and-verb",
+      "line": 88,
+      "to": "rules/syntax.md#descriptions",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#actor-and-verb",
+      "line": 95,
+      "to": "rules/verbs.md#nouns-made-from-verbs",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#descriptions",
+      "line": 114,
+      "to": "rules/syntax.md#drafting",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#naming-the-actor",
+      "line": 123,
+      "to": "rules/officialese.md#impersonal-authority",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#naming-the-actor",
+      "line": 124,
+      "to": "rules/verbs.md#passive-voice",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#naming-the-actor",
+      "line": 129,
+      "to": "rules/euphemisms.md#bad-news",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#property-lists",
+      "line": 146,
+      "to": "SKILL.md#5-presentation",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#property-lists",
+      "line": 153,
+      "to": "rules/verbs.md#action",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#keep-cases",
+      "line": 158,
+      "to": "rules/idea-load.md#limits-by-reader",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/syntax.md#keep-cases",
+      "line": 166,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#unfounded-claims",
+      "line": 8,
+      "to": "rules/filler.md#filler",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#detection",
+      "line": 19,
+      "to": "rules/unfounded-claims.md#overlaps",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#detection",
+      "line": 21,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#detection",
+      "line": 26,
+      "to": "rules/unfounded-claims.md#one-case-told-as-a-trend",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#false-claims",
+      "line": 36,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#weasel-claims",
+      "line": 52,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#weasel-claims",
+      "line": 55,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#weasel-claims",
+      "line": 58,
+      "to": "rules/unfounded-claims.md#false-claims",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#one-case-told-as-a-trend",
+      "line": 70,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#no-source",
+      "line": 83,
+      "to": "rules/euphemisms.md#plain-facts",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#no-source",
+      "line": 85,
+      "to": "rules/unfounded-claims.md#keep-cases",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#opinion-and-experience",
+      "line": 130,
+      "to": "rules/introductory-words.md#opinion",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#overlaps",
+      "line": 145,
+      "to": "rules/introductory-words.md#trigger-list",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#overlaps",
+      "line": 149,
+      "to": "rules/introductory-words.md#common-knowledge",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#overlaps",
+      "line": 152,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#overlaps",
+      "line": 155,
+      "to": "rules/vague-words.md#vague-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#overlaps",
+      "line": 158,
+      "to": "rules/facts.md#figures-with-no-measurement",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#overlaps",
+      "line": 160,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#overlaps",
+      "line": 162,
+      "to": "rules/euphemisms.md#detection",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#overlaps",
+      "line": 163,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#keep-cases",
+      "line": 170,
+      "to": "rules/introductory-words.md#common-knowledge",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#keep-cases",
+      "line": 172,
+      "to": "rules/introductory-words.md#hypotheticals",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/unfounded-claims.md#keep-cases",
+      "line": 175,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#vague-words",
+      "line": 7,
+      "to": "rules/filler.md#filler",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#detection",
+      "line": 13,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#detection",
+      "line": 16,
+      "to": "rules/unfounded-claims.md#unfounded-claims",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#indefinite-words",
+      "line": 34,
+      "to": "rules/introductory-words.md#example-markers",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#ranks-and-size-as-proof",
+      "line": 89,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#starting-prices-and-best-cases",
+      "line": 113,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#starting-prices-and-best-cases",
+      "line": 114,
+      "to": "rules/vague-words.md#hedged-and-overprecise-figures",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#overlaps",
+      "line": 123,
+      "to": "rules/abstruse-wording.md#plain-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#overlaps",
+      "line": 124,
+      "to": "rules/officialese.md#plain-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#overlaps",
+      "line": 125,
+      "to": "rules/cliches.md#one-word-meaning",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#overlaps",
+      "line": 126,
+      "to": "rules/officialese.md#formalism",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#overlaps",
+      "line": 128,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#overlaps",
+      "line": 129,
+      "to": "rules/cliches.md#self-description",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#overlaps",
+      "line": 130,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#overlaps",
+      "line": 136,
+      "to": "rules/unfounded-claims.md#no-source",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#overlaps",
+      "line": 139,
+      "to": "rules/unfounded-claims.md#weasel-claims",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#overlaps",
+      "line": 142,
+      "to": "rules/euphemisms.md#bad-news",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#overlaps",
+      "line": 144,
+      "to": "rules/cliches.md#present-day-markers",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#overlaps",
+      "line": 147,
+      "to": "rules/facts.md#facts-and-figures",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/vague-words.md#overlaps",
+      "line": 149,
+      "to": "rules/filler.md#method",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#verbs",
+      "line": 9,
+      "to": "rules/filler.md#filler",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#detection",
+      "line": 16,
+      "to": "rules/syntax.md#actor-and-verb",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#detection",
+      "line": 17,
+      "to": "rules/syntax.md#descriptions",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#detection",
+      "line": 23,
+      "to": "SKILL.md#check",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#nouns-made-from-verbs",
+      "line": 36,
+      "to": "rules/verbs.md#passive-voice",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#nouns-made-from-verbs",
+      "line": 40,
+      "to": "rules/filler.md#method",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#nouns-made-from-verbs",
+      "line": 53,
+      "to": "rules/officialese.md#plain-words",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#nouns-made-from-verbs",
+      "line": 54,
+      "to": "rules/abstruse-wording.md#abstruse-wording",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#nouns-made-from-verbs",
+      "line": 56,
+      "to": "rules/euphemisms.md#coined-euphemisms",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#participles",
+      "line": 82,
+      "to": "rules/officialese.md#impersonal-authority",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#participle-clauses",
+      "line": 117,
+      "to": "rules/evaluations.md#evaluations",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#passive-voice",
+      "line": 127,
+      "to": "rules/verbs.md#states",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#passive-voice",
+      "line": 128,
+      "to": "rules/syntax.md#naming-the-actor",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#action",
+      "line": 160,
+      "to": "rules/syntax.md#property-lists",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#action",
+      "line": 167,
+      "to": "SKILL.md#4-order",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#action",
+      "line": 168,
+      "to": "rules/evaluations.md#fill-with-facts",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#action",
+      "line": 169,
+      "to": "rules/promotion.md#the-readers-gain",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#action",
+      "line": 172,
+      "to": "rules/abstractions.md#grounding",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#keep-cases",
+      "line": 186,
+      "to": "rules/syntax.md#naming-the-actor",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#keep-cases",
+      "line": 187,
+      "to": "rules/verbs.md#states",
+      "kind": "reference"
+    },
+    {
+      "from": "rules/verbs.md#keep-cases",
+      "line": 190,
+      "to": "rules/filler.md#keep-cases",
+      "kind": "reference"
+    }
+  ]
+}

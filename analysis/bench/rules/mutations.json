@@ -1,0 +1,32 @@
+[
+  {
+    "changes": [
+      "round"
+    ],
+    "command": "pnpm test:skill",
+    "exit": 0
+  },
+  {
+    "changes": [
+      "migration"
+    ],
+    "command": "pnpm test:skill",
+    "exit": 0
+  },
+  {
+    "changes": [
+      "anchors"
+    ],
+    "command": "pnpm test:skill",
+    "exit": 0
+  },
+  {
+    "changes": [
+      "round",
+      "migration",
+      "anchors"
+    ],
+    "command": "pnpm test",
+    "exit": 0
+  }
+]

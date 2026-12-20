@@ -1,0 +1,214 @@
+id,tool,line,column,rule,match_or_message
+01-edit-readme,Vale/Microsoft,1,3,Headings,logship
+01-edit-readme,Vale/Microsoft,1,3,SentenceCase,logship
+01-edit-readme,Vale/Microsoft,3,101,SentenceCase,logship
+01-edit-readme,Vale/Microsoft,7,30,Passive,is documented
+01-edit-readme,Vale/Microsoft,9,98,We,we
+01-edit-readme,Vale/Microsoft,9,128,Contractions,Do not
+01-edit-readme,Vale/Microsoft,9,181,ExclamationPoints,s!
+01-edit-readme,Vale/write-good,5,145,Adverbs,only
+01-edit-readme,Vale/write-good,7,1,TooWordy,Each and every
+01-edit-readme,Vale/write-good,7,30,Passive,is documented
+01-edit-readme,Vale/write-good,9,78,TooWordy,In the near future
+01-edit-readme,textlint/write-good,5,145,write-good,"""only"" can weaken meaning"
+01-edit-readme,textlint/write-good,7,1,write-good,"""Each and every"" is wordy or unneeded"
+01-edit-readme,textlint/write-good,7,30,write-good,"""is documented"" may be passive voice"
+01-edit-readme,textlint/write-good,9,78,write-good,"""In the near future"" is wordy or unneeded"
+04-edit-landing,Vale/Microsoft,1,109,Wordiness,At the present time
+04-edit-landing,Vale/Microsoft,1,130,We,our
+04-edit-landing,Vale/Microsoft,3,14,Passive,are cached
+04-edit-landing,Vale/Microsoft,3,82,We,We
+04-edit-landing,Vale/Microsoft,5,10,Passive,is used
+04-edit-landing,Vale/Microsoft,7,11,We,we
+04-edit-landing,Vale/Microsoft,7,91,Contractions,do not
+04-edit-landing,Vale/Microsoft,7,118,We,us
+04-edit-landing,Vale/Microsoft,7,138,ExclamationPoints,s!
+04-edit-landing,Vale/write-good,1,109,TooWordy,At the present time
+04-edit-landing,Vale/write-good,3,14,Passive,are cached
+04-edit-landing,Vale/write-good,3,165,Adverbs,just
+04-edit-landing,Vale/write-good,3,174,Cliches,tip of the iceberg
+04-edit-landing,Vale/write-good,5,10,Passive,is used
+04-edit-landing,Vale/write-good,7,1,Adverbs,Recently
+04-edit-landing,Vale/write-good,7,64,TooWordy,in the near future
+04-edit-landing,textlint/write-good,1,109,write-good,"""At the present time"" is wordy or unneeded"
+04-edit-landing,textlint/write-good,3,14,write-good,"""are cached"" may be passive voice"
+04-edit-landing,textlint/write-good,3,165,write-good,"""just"" can weaken meaning"
+04-edit-landing,textlint/write-good,3,174,write-good,"""tip of the iceberg"" is a cliche"
+04-edit-landing,textlint/write-good,5,10,write-good,"""is used"" may be passive voice"
+04-edit-landing,textlint/write-good,7,1,write-good,"""Recently"" can weaken meaning"
+04-edit-landing,textlint/write-good,7,64,write-good,"""in the near future"" is wordy or unneeded"
+06-edit-maintenance-notice,Vale/Microsoft,1,1,Uppercase,IMPORTANT NOTICE
+06-edit-maintenance-notice,Vale/Microsoft,5,1,SentenceLength,Please
+06-edit-maintenance-notice,Vale/Microsoft,5,8,Passive,be advised
+06-edit-maintenance-notice,Vale/Microsoft,5,44,We,our
+06-edit-maintenance-notice,Vale/Microsoft,5,158,Passive,be performed
+06-edit-maintenance-notice,Vale/Microsoft,5,206,Acronyms,UTC
+06-edit-maintenance-notice,Vale/Microsoft,5,314,Passive,be processed
+06-edit-maintenance-notice,Vale/Microsoft,7,33,Contractions,does not
+06-edit-maintenance-notice,Vale/Microsoft,7,104,SpelledNumbers,7 days
+06-edit-maintenance-notice,Vale/Microsoft,9,1,Wordiness,At this point in time
+06-edit-maintenance-notice,Vale/Microsoft,9,48,Passive,being taken
+06-edit-maintenance-notice,Vale/Microsoft,9,91,We,We
+06-edit-maintenance-notice,Vale/Microsoft,11,39,Contractions,do not
+06-edit-maintenance-notice,Vale/Microsoft,11,66,We,us
+06-edit-maintenance-notice,Vale/write-good,5,8,Passive,be advised
+06-edit-maintenance-notice,Vale/write-good,5,25,TooWordy,in accordance with
+06-edit-maintenance-notice,Vale/write-good,5,158,Passive,be performed
+06-edit-maintenance-notice,Vale/write-good,5,314,Passive,be processed
+06-edit-maintenance-notice,Vale/write-good,9,4,Cliches,this point in time
+06-edit-maintenance-notice,Vale/write-good,9,9,TooWordy,point in time
+06-edit-maintenance-notice,Vale/write-good,9,48,Passive,being taken
+06-edit-maintenance-notice,Vale/write-good,9,63,TooWordy,minimize
+06-edit-maintenance-notice,textlint/write-good,5,8,write-good,"""be advised"" may be passive voice"
+06-edit-maintenance-notice,textlint/write-good,5,25,write-good,"""in accordance with"" is wordy or unneeded"
+06-edit-maintenance-notice,textlint/write-good,5,158,write-good,"""be performed"" may be passive voice"
+06-edit-maintenance-notice,textlint/write-good,5,314,write-good,"""be processed"" may be passive voice"
+06-edit-maintenance-notice,textlint/write-good,9,4,write-good,"""this point in time"" is a cliche"
+06-edit-maintenance-notice,textlint/write-good,9,9,write-good,"""point in time"" is wordy or unneeded"
+06-edit-maintenance-notice,textlint/write-good,9,48,write-good,"""being taken"" may be passive voice"
+06-edit-maintenance-notice,textlint/write-good,9,63,write-good,"""minimize"" is wordy or unneeded"
+07-edit-docs-formalism,Vale/Microsoft,1,4,Headings,Limits and Data Retention
+07-edit-docs-formalism,Vale/Microsoft,3,6,Passive,is retained
+07-edit-docs-formalism,Vale/Microsoft,5,146,Passive,be covered
+07-edit-docs-formalism,Vale/Microsoft,7,57,Acronyms,RFC
+07-edit-docs-formalism,Vale/Microsoft,7,75,Acronyms,MUST
+07-edit-docs-formalism,Vale/Microsoft,9,62,Contractions,are not
+07-edit-docs-formalism,Vale/Microsoft,9,73,Passive,be modified
+07-edit-docs-formalism,Vale/Microsoft,15,60,Wordiness,as a result of
+07-edit-docs-formalism,Vale/write-good,3,6,Passive,is retained
+07-edit-docs-formalism,Vale/write-good,3,122,TooWordy,modify
+07-edit-docs-formalism,Vale/write-good,5,146,Passive,be covered
+07-edit-docs-formalism,Vale/write-good,9,73,Passive,be modified
+07-edit-docs-formalism,textlint/write-good,3,6,write-good,"""is retained"" may be passive voice"
+07-edit-docs-formalism,textlint/write-good,3,122,write-good,"""modify"" is wordy or unneeded"
+07-edit-docs-formalism,textlint/write-good,5,146,write-good,"""be covered"" may be passive voice"
+07-edit-docs-formalism,textlint/write-good,9,73,write-good,"""be modified"" may be passive voice"
+12-edit-cli-docs,Vale/Microsoft,3,55,Passive,is provided
+12-edit-cli-docs,Vale/Microsoft,3,127,SentenceLength,Having
+12-edit-cli-docs,Vale/Microsoft,3,198,Passive,is carried
+12-edit-cli-docs,Vale/Microsoft,3,313,Passive,being performed
+12-edit-cli-docs,Vale/Microsoft,5,30,Passive,are printed
+12-edit-cli-docs,Vale/Microsoft,5,50,Passive,being executed
+12-edit-cli-docs,Vale/Microsoft,7,15,Passive,are retried
+12-edit-cli-docs,Vale/Microsoft,7,49,Passive,are rotated
+12-edit-cli-docs,Vale/Microsoft,9,17,Passive,is considered
+12-edit-cli-docs,Vale/Microsoft,9,79,Passive,is displayed
+12-edit-cli-docs,Vale/Microsoft,11,34,Passive,is enabled
+12-edit-cli-docs,Vale/write-good,3,55,Passive,is provided
+12-edit-cli-docs,Vale/write-good,3,198,Passive,is carried
+12-edit-cli-docs,Vale/write-good,3,313,Passive,being performed
+12-edit-cli-docs,Vale/write-good,5,30,Passive,are printed
+12-edit-cli-docs,Vale/write-good,5,50,Passive,being executed
+12-edit-cli-docs,Vale/write-good,7,15,Passive,are retried
+12-edit-cli-docs,Vale/write-good,7,49,Passive,are rotated
+12-edit-cli-docs,Vale/write-good,9,17,Passive,is considered
+12-edit-cli-docs,Vale/write-good,9,79,Passive,is displayed
+12-edit-cli-docs,Vale/write-good,11,34,Passive,is enabled
+12-edit-cli-docs,textlint/write-good,3,55,write-good,"""is provided"" may be passive voice"
+12-edit-cli-docs,textlint/write-good,3,198,write-good,"""is carried"" may be passive voice"
+12-edit-cli-docs,textlint/write-good,3,313,write-good,"""being performed"" may be passive voice"
+12-edit-cli-docs,textlint/write-good,5,30,write-good,"""are printed"" may be passive voice"
+12-edit-cli-docs,textlint/write-good,5,50,write-good,"""being executed"" may be passive voice"
+12-edit-cli-docs,textlint/write-good,7,15,write-good,"""are retried"" may be passive voice"
+12-edit-cli-docs,textlint/write-good,7,49,write-good,"""are rotated"" may be passive voice"
+12-edit-cli-docs,textlint/write-good,9,17,write-good,"""is considered"" may be passive voice"
+12-edit-cli-docs,textlint/write-good,9,79,write-good,"""is displayed"" may be passive voice"
+12-edit-cli-docs,textlint/write-good,11,34,write-good,"""is enabled"" may be passive voice"
+15-simplify-onboarding,Vale/Microsoft,1,1,SentenceLength,Beacon
+15-simplify-onboarding,Vale/Microsoft,1,9,We,our
+18-edit-release-notes,Vale/Microsoft,1,130,Passive,being supported
+18-edit-release-notes,Vale/Microsoft,1,171,Passive,been reduced
+18-edit-release-notes,Vale/Microsoft,1,232,Passive,been introduced
+18-edit-release-notes,Vale/Microsoft,1,394,Passive,been removed
+18-edit-release-notes,Vale/Microsoft,1,469,Passive,are required
+18-edit-release-notes,Vale/write-good,1,130,Passive,being supported
+18-edit-release-notes,Vale/write-good,1,171,Passive,been reduced
+18-edit-release-notes,Vale/write-good,1,232,Passive,been introduced
+18-edit-release-notes,Vale/write-good,1,394,Passive,been removed
+18-edit-release-notes,Vale/write-good,1,469,Passive,are required
+18-edit-release-notes,textlint/write-good,1,130,write-good,"""being supported"" may be passive voice"
+18-edit-release-notes,textlint/write-good,1,171,write-good,"""been reduced"" may be passive voice"
+18-edit-release-notes,textlint/write-good,1,232,write-good,"""been introduced"" may be passive voice"
+18-edit-release-notes,textlint/write-good,1,394,write-good,"""been removed"" may be passive voice"
+18-edit-release-notes,textlint/write-good,1,469,write-good,"""are required"" may be passive voice"
+33-readme-for-office-staff,Vale/Microsoft,1,220,Passive,be noted
+33-readme-for-office-staff,Vale/Microsoft,1,262,Passive,are bypassed
+33-readme-for-office-staff,Vale/write-good,1,220,Passive,be noted
+33-readme-for-office-staff,Vale/write-good,1,262,Passive,are bypassed
+33-readme-for-office-staff,textlint/write-good,1,220,write-good,"""be noted"" may be passive voice"
+33-readme-for-office-staff,textlint/write-good,1,262,write-good,"""are bypassed"" may be passive voice"
+34-only-cut-filler-pr,Vale/Microsoft,3,1,Wordiness,In order to
+34-only-cut-filler-pr,Vale/Microsoft,3,120,Contractions,It is
+34-only-cut-filler-pr,Vale/Microsoft,3,165,Adverbs,very
+34-only-cut-filler-pr,Vale/Microsoft,5,1,SentenceLength,The
+34-only-cut-filler-pr,Vale/Microsoft,5,25,Passive,was added
+34-only-cut-filler-pr,Vale/Microsoft,5,53,Passive,is used
+34-only-cut-filler-pr,Vale/Microsoft,5,165,Passive,is left
+34-only-cut-filler-pr,Vale/write-good,3,1,TooWordy,In order to
+34-only-cut-filler-pr,Vale/write-good,3,120,TooWordy,It is
+34-only-cut-filler-pr,Vale/write-good,3,165,Weasel,very
+34-only-cut-filler-pr,Vale/write-good,5,25,Passive,was added
+34-only-cut-filler-pr,Vale/write-good,5,53,Passive,is used
+34-only-cut-filler-pr,Vale/write-good,5,165,Passive,is left
+34-only-cut-filler-pr,textlint/write-good,3,1,write-good,"""In order to"" is wordy or unneeded"
+34-only-cut-filler-pr,textlint/write-good,3,120,write-good,"""It is"" is wordy or unneeded"
+34-only-cut-filler-pr,textlint/write-good,3,165,write-good,"""very"" is a weasel word and can weaken meaning"
+34-only-cut-filler-pr,textlint/write-good,5,25,write-good,"""was added"" may be passive voice"
+34-only-cut-filler-pr,textlint/write-good,5,53,write-good,"""is used"" may be passive voice"
+34-only-cut-filler-pr,textlint/write-good,5,165,write-good,"""is left"" may be passive voice"
+35-good-runbook-kept,Vale/Microsoft,3,58,Vocab,above
+35-good-runbook-kept,Vale/Microsoft,7,53,SpelledNumbers,5 minutes
+35-good-runbook-kept,Vale/Microsoft,9,1,SentenceLength,A
+35-good-runbook-kept,Vale/Microsoft,9,149,Semicolon,;
+conclusion-a,Vale/Microsoft,1,1,We,We
+conclusion-b,Vale/Microsoft,1,1,We,We
+condition-a,Vale/Microsoft,1,33,Vocab,above
+condition-a,Vale/write-good,1,9,Adverbs,only
+condition-a,textlint/write-good,1,9,write-good,"""only"" can weaken meaning"
+condition-b,Vale/Microsoft,1,28,Vocab,above
+focus,Vale/write-good,1,1,Adverbs,Only
+focus,textlint/write-good,1,1,write-good,"""Only"" can weaken meaning"
+limit,Vale/write-good,1,7,Adverbs,only
+limit,textlint/write-good,1,7,write-good,"""only"" can weaken meaning"
+locator,Vale/Microsoft,1,1,Wordiness,In order to
+locator,Vale/write-good,1,1,TooWordy,In order to
+locator,Vale/write-good,1,38,Illusions,the
+locator,textlint/write-good,1,1,write-good,"""In order to"" is wordy or unneeded"
+locator,textlint/write-good,1,38,write-good,"""the"" is repeated"
+modal,Vale/write-good,1,17,Adverbs,only
+modal,textlint/write-good,1,17,write-good,"""only"" can weaken meaning"
+negation-a,Vale/Microsoft,1,5,Contractions,cannot
+probe-actor-source,Vale/write-good,1,1,Adverbs,Only
+probe-actor-source,textlint/write-good,1,1,write-good,"""Only"" can weaken meaning"
+probe-alerts-broken,Vale/Microsoft,1,1,We,We
+probe-alerts-broken,Vale/Microsoft,1,17,Acronyms,SMS
+probe-alerts-paraphrase,Vale/Microsoft,1,1,We,We
+probe-alerts-paraphrase,Vale/Microsoft,1,18,Acronyms,SMS
+probe-alerts-source,Vale/Microsoft,1,1,We,We
+probe-alerts-source,Vale/Microsoft,1,4,Contractions,will not
+probe-alerts-source,Vale/Microsoft,1,21,Acronyms,SMS
+probe-billing-source,Vale/Microsoft,1,9,Contractions,does not
+probe-boundary-paraphrase,Vale/Microsoft,1,1,Contractions,Do not
+probe-cache-source,Vale/Microsoft,1,11,Contractions,does not
+probe-format-source,Vale/write-good,1,22,Adverbs,only
+probe-format-source,textlint/write-good,1,22,write-good,"""only"" can weaken meaning"
+probe-plan-source,Vale/write-good,1,21,Adverbs,only
+probe-plan-source,textlint/write-good,1,21,write-good,"""only"" can weaken meaning"
+probe-region-broken,Vale/Microsoft,1,1,We,We
+probe-region-source,Vale/Microsoft,1,1,We,We
+probe-region-source,Vale/write-good,1,13,Adverbs,only
+probe-region-source,textlint/write-good,1,13,write-good,"""only"" can weaken meaning"
+probe-retention-broken,Vale/Microsoft,1,1,We,We
+probe-retention-paraphrase,Vale/Microsoft,1,1,We,We
+probe-retention-source,Vale/Microsoft,1,1,We,We
+probe-rollback-source,Vale/Microsoft,1,5,Contractions,cannot
+probe-save-broken,Vale/Microsoft,1,25,Vocab,logout
+probe-save-source,Vale/Microsoft,1,26,Vocab,logout
+probe-sync-broken,Vale/Microsoft,1,22,Vocab,login
+probe-sync-source,Vale/Microsoft,1,23,Vocab,login
+status,Vale/Microsoft,1,16,Passive,is closed
+status,Vale/write-good,1,16,Passive,is closed
+status,textlint/write-good,1,16,write-good,"""is closed"" may be passive voice"
+unknown,Vale/Microsoft,1,22,Passive,are rotated
+unknown,Vale/write-good,1,22,Passive,are rotated
+unknown,textlint/write-good,1,22,write-good,"""are rotated"" may be passive voice"

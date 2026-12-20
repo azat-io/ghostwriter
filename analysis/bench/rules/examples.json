@@ -1,0 +1,1076 @@
+[
+  {
+    "location": "rules/about-pages.md:75",
+    "category": "S",
+    "point": "team mandate and cluster ownership",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/about-pages.md#L75"
+  },
+  {
+    "location": "rules/about-pages.md:100",
+    "category": "S",
+    "point": "actual clientele and specialization",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/about-pages.md#L100"
+  },
+  {
+    "location": "rules/about-pages.md:122",
+    "category": "S",
+    "point": "component root causes and limits",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/about-pages.md#L122"
+  },
+  {
+    "location": "rules/about-pages.md:144",
+    "category": "M",
+    "point": "SQL tools named by consultant",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/about-pages.md#L144"
+  },
+  {
+    "location": "rules/about-pages.md:181",
+    "category": "M",
+    "point": "webhook replay and provider behavior",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/about-pages.md#L181"
+  },
+  {
+    "location": "rules/about-pages.md:206",
+    "category": "S",
+    "point": "title and streaming history",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/about-pages.md#L206"
+  },
+  {
+    "location": "rules/abstractions.md:42",
+    "category": "S",
+    "point": "publishing steps",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstractions.md#L42"
+  },
+  {
+    "location": "rules/abstractions.md:61",
+    "category": "S",
+    "point": "trial times, supported engines and auth",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstractions.md#L61"
+  },
+  {
+    "location": "rules/abstruse-wording.md:58",
+    "category": "I",
+    "point": "use of Redis",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstruse-wording.md#L58"
+  },
+  {
+    "location": "rules/abstruse-wording.md:77",
+    "category": "C",
+    "point": "120 / 40 = 3 for one input",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstruse-wording.md#L77"
+  },
+  {
+    "location": "rules/abstruse-wording.md:80",
+    "category": "S",
+    "point": "hidden write",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstruse-wording.md#L80"
+  },
+  {
+    "location": "rules/abstruse-wording.md:98",
+    "category": "S",
+    "point": "rollout and off switch",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstruse-wording.md#L98"
+  },
+  {
+    "location": "rules/abstruse-wording.md:117",
+    "category": "S",
+    "point": "change of deployment cadence",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstruse-wording.md#L117"
+  },
+  {
+    "location": "rules/abstruse-wording.md:127",
+    "category": "S",
+    "point": "account count and deadline",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstruse-wording.md#L127"
+  },
+  {
+    "location": "rules/abstruse-wording.md:140",
+    "category": "S",
+    "point": "schedule, table and provider",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstruse-wording.md#L140"
+  },
+  {
+    "location": "rules/abstruse-wording.md:156",
+    "category": "T",
+    "point": "checkout stages during a rebase",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstruse-wording.md#L156"
+  },
+  {
+    "location": "rules/abstruse-wording.md:191",
+    "category": "T",
+    "point": "HTTP retry after disconnection",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/abstruse-wording.md#L191"
+  },
+  {
+    "location": "rules/cliches.md:80",
+    "category": "I",
+    "point": "plainer phrase",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/cliches.md#L80"
+  },
+  {
+    "location": "rules/cliches.md:98",
+    "category": "T",
+    "point": "Vite transpilation versus checking",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/cliches.md#L98"
+  },
+  {
+    "location": "rules/cliches.md:148",
+    "category": "M",
+    "point": "library memory limit plus alternative API",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/cliches.md#L148"
+  },
+  {
+    "location": "rules/cliches.md:194",
+    "category": "T",
+    "point": "dictionary order guarantee",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/cliches.md#L194"
+  },
+  {
+    "location": "rules/cliches.md:197",
+    "category": "S",
+    "point": "June and September rates",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/cliches.md#L197"
+  },
+  {
+    "location": "rules/cliches.md:200",
+    "category": "S",
+    "point": "first-person story",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/cliches.md#L200"
+  },
+  {
+    "location": "rules/cliches.md:221",
+    "category": "S",
+    "point": "dashboard timings and mechanism",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/cliches.md#L221"
+  },
+  {
+    "location": "rules/cliches.md:236",
+    "category": "M",
+    "point": "PostgreSQL features and user inference",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/cliches.md#L236"
+  },
+  {
+    "location": "rules/complex-sentences.md:52",
+    "category": "S",
+    "point": "deadline and HTTP 410",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/complex-sentences.md#L52"
+  },
+  {
+    "location": "rules/complex-sentences.md:56",
+    "category": "S",
+    "point": "review request",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/complex-sentences.md#L56"
+  },
+  {
+    "location": "rules/complex-sentences.md:81",
+    "category": "S",
+    "point": "diff and file names",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/complex-sentences.md#L81"
+  },
+  {
+    "location": "rules/complex-sentences.md:110",
+    "category": "I",
+    "point": "retained causal chain",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/complex-sentences.md#L110"
+  },
+  {
+    "location": "rules/complex-sentences.md:130",
+    "category": "I",
+    "point": "split at comma",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/complex-sentences.md#L130"
+  },
+  {
+    "location": "rules/complex-sentences.md:132",
+    "category": "I",
+    "point": "issue number already present",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/complex-sentences.md#L132"
+  },
+  {
+    "location": "rules/euphemisms.md:59",
+    "category": "S",
+    "point": "errors, status, follow-up",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/euphemisms.md#L59"
+  },
+  {
+    "location": "rules/euphemisms.md:63",
+    "category": "S",
+    "point": "API break and exception",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/euphemisms.md#L63"
+  },
+  {
+    "location": "rules/euphemisms.md:79",
+    "category": "S",
+    "point": "impact and unrecoverability",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/euphemisms.md#L79"
+  },
+  {
+    "location": "rules/euphemisms.md:101",
+    "category": "S",
+    "point": "deadline and latency target",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/euphemisms.md#L101"
+  },
+  {
+    "location": "rules/euphemisms.md:105",
+    "category": "S",
+    "point": "attribution, times and proposal",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/euphemisms.md#L105"
+  },
+  {
+    "location": "rules/euphemisms.md:139",
+    "category": "S",
+    "point": "reproducer, fix and cutoff",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/euphemisms.md#L139"
+  },
+  {
+    "location": "rules/euphemisms.md:162",
+    "category": "M",
+    "point": "accessibility audit plus canvas facts",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/euphemisms.md#L162"
+  },
+  {
+    "location": "rules/evaluations.md:23",
+    "category": "S",
+    "point": "retry logic and CI timings",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L23"
+  },
+  {
+    "location": "rules/evaluations.md:50",
+    "category": "S",
+    "point": "path support",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L50"
+  },
+  {
+    "location": "rules/evaluations.md:52",
+    "category": "S",
+    "point": "column dependency",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L52"
+  },
+  {
+    "location": "rules/evaluations.md:55",
+    "category": "S",
+    "point": "missing path and traceback",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L55"
+  },
+  {
+    "location": "rules/evaluations.md:70",
+    "category": "S",
+    "point": "retry count and exit status",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L70"
+  },
+  {
+    "location": "rules/evaluations.md:73",
+    "category": "S",
+    "point": "build steps",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L73"
+  },
+  {
+    "location": "rules/evaluations.md:85",
+    "category": "S",
+    "point": "one-second workaround",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L85"
+  },
+  {
+    "location": "rules/evaluations.md:87",
+    "category": "S",
+    "point": "sources and undocumented priority",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L87"
+  },
+  {
+    "location": "rules/evaluations.md:102",
+    "category": "S",
+    "point": "test coverage",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L102"
+  },
+  {
+    "location": "rules/evaluations.md:104",
+    "category": "S",
+    "point": "unnamed history, no repository or revisions",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L104"
+  },
+  {
+    "location": "rules/evaluations.md:121",
+    "category": "I",
+    "point": "remove intensifier",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L121"
+  },
+  {
+    "location": "rules/evaluations.md:122",
+    "category": "S",
+    "point": "advisory scope",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L122"
+  },
+  {
+    "location": "rules/evaluations.md:125",
+    "category": "S",
+    "point": "size measurement conditions",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L125"
+  },
+  {
+    "location": "rules/evaluations.md:139",
+    "category": "S",
+    "point": "dropped chunk",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L139"
+  },
+  {
+    "location": "rules/evaluations.md:141",
+    "category": "S",
+    "point": "expected behavior",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L141"
+  },
+  {
+    "location": "rules/evaluations.md:143",
+    "category": "T",
+    "point": "free-threaded Python",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L143"
+  },
+  {
+    "location": "rules/evaluations.md:175",
+    "category": "S",
+    "point": "operational trade-off",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L175"
+  },
+  {
+    "location": "rules/evaluations.md:197",
+    "category": "I",
+    "point": "omit unsupported praise",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L197"
+  },
+  {
+    "location": "rules/evaluations.md:203",
+    "category": "I",
+    "point": "deliberately rejected synonyms",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L203"
+  },
+  {
+    "location": "rules/evaluations.md:209",
+    "category": "S",
+    "point": "comparative timing",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L209"
+  },
+  {
+    "location": "rules/evaluations.md:215",
+    "category": "M",
+    "point": "percentile definition and dashboard numbers",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L215"
+  },
+  {
+    "location": "rules/evaluations.md:219",
+    "category": "C",
+    "point": "binary search depth with one transition",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L219"
+  },
+  {
+    "location": "rules/evaluations.md:224",
+    "category": "T",
+    "point": "library call on valid JSON",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L224"
+  },
+  {
+    "location": "rules/evaluations.md:227",
+    "category": "S",
+    "point": "adopter count and production use",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L227"
+  },
+  {
+    "location": "rules/evaluations.md:230",
+    "category": "T",
+    "point": "shallow clone assumption",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/evaluations.md#L230"
+  },
+  {
+    "location": "rules/explaining.md:25",
+    "category": "S",
+    "point": "retry after worker crash",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/explaining.md#L25"
+  },
+  {
+    "location": "rules/explaining.md:45",
+    "category": "M",
+    "point": "guide scope and orchestration concepts",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/explaining.md#L45"
+  },
+  {
+    "location": "rules/explaining.md:142",
+    "category": "T",
+    "point": "reset modes and untracked paths",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/explaining.md#L142"
+  },
+  {
+    "location": "rules/explaining.md:179",
+    "category": "S",
+    "point": "prerequisites and staging steps",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/explaining.md#L179"
+  },
+  {
+    "location": "rules/facts.md:27",
+    "category": "S",
+    "point": "blocked merges replace hypothetical bugs",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/facts.md#L27"
+  },
+  {
+    "location": "rules/facts.md:84",
+    "category": "S",
+    "point": "organization-wide monthly fee",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/facts.md#L84"
+  },
+  {
+    "location": "rules/facts.md:87",
+    "category": "C",
+    "point": "loading time plus indexing assumption",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/facts.md#L87"
+  },
+  {
+    "location": "rules/facts.md:106",
+    "category": "C",
+    "point": "counts, share and minutes",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/facts.md#L106"
+  },
+  {
+    "location": "rules/facts.md:131",
+    "category": "S",
+    "point": "release requirements and migration",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/facts.md#L131"
+  },
+  {
+    "location": "rules/filler.md:7",
+    "category": "I",
+    "point": "prerequisite",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/filler.md#L7"
+  },
+  {
+    "location": "rules/filler.md:43",
+    "category": "M",
+    "point": "unspecified library and MIT terms",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/filler.md#L43"
+  },
+  {
+    "location": "rules/filler.md:47",
+    "category": "T",
+    "point": "hotfix branch prerequisite",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/filler.md#L47"
+  },
+  {
+    "location": "rules/filler.md:52",
+    "category": "L",
+    "point": "generic lockfile versus a specific name",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/filler.md#L52"
+  },
+  {
+    "location": "rules/headings.md:35",
+    "category": "S",
+    "point": "crash cause and incident time",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/headings.md#L35"
+  },
+  {
+    "location": "rules/headings.md:38",
+    "category": "S",
+    "point": "dropped runtime",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/headings.md#L38"
+  },
+  {
+    "location": "rules/headings.md:40",
+    "category": "S",
+    "point": "narrowed scope",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/headings.md#L40"
+  },
+  {
+    "location": "rules/headings.md:43",
+    "category": "S",
+    "point": "actual Redis subject",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/headings.md#L43"
+  },
+  {
+    "location": "rules/headings.md:59",
+    "category": "S",
+    "point": "Windows qualifier, interview absent",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/headings.md#L59"
+  },
+  {
+    "location": "rules/headings.md:61",
+    "category": "S",
+    "point": "cause and impact",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/headings.md#L61"
+  },
+  {
+    "location": "rules/headings.md:78",
+    "category": "S",
+    "point": "timings",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/headings.md#L78"
+  },
+  {
+    "location": "rules/headings.md:97",
+    "category": "S",
+    "point": "timings and attribution",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/headings.md#L97"
+  },
+  {
+    "location": "rules/headings.md:126",
+    "category": "S",
+    "point": "possible new scope",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/headings.md#L126"
+  },
+  {
+    "location": "rules/headings.md:140",
+    "category": "S",
+    "point": "command names",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/headings.md#L140"
+  },
+  {
+    "location": "rules/headings.md:152",
+    "category": "M",
+    "point": "Git output plus support symptom",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/headings.md#L152"
+  },
+  {
+    "location": "rules/idea-load.md:37",
+    "category": "I",
+    "point": "sentence splits",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/idea-load.md#L37"
+  },
+  {
+    "location": "rules/idea-load.md:101",
+    "category": "I",
+    "point": "reordering definition",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/idea-load.md#L101"
+  },
+  {
+    "location": "rules/idea-load.md:121",
+    "category": "T",
+    "point": "Kubernetes headless service",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/idea-load.md#L121"
+  },
+  {
+    "location": "rules/idea-load.md:141",
+    "category": "T",
+    "point": "npm caret range and semver policy",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/idea-load.md#L141"
+  },
+  {
+    "location": "rules/idea-load.md:163",
+    "category": "S",
+    "point": "resumption semantics",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/idea-load.md#L163"
+  },
+  {
+    "location": "rules/idea-load.md:183",
+    "category": "S",
+    "point": "simplified upload criterion",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/idea-load.md#L183"
+  },
+  {
+    "location": "rules/introductory-words.md:30",
+    "category": "S",
+    "point": "supported versions of unnamed app",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L30"
+  },
+  {
+    "location": "rules/introductory-words.md:35",
+    "category": "I",
+    "point": "time facts retained",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L35"
+  },
+  {
+    "location": "rules/introductory-words.md:52",
+    "category": "I",
+    "point": "deletion for audience",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L52"
+  },
+  {
+    "location": "rules/introductory-words.md:54",
+    "category": "T",
+    "point": "remote history warning",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L54"
+  },
+  {
+    "location": "rules/introductory-words.md:56",
+    "category": "T",
+    "point": "snapshot versus diff",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L56"
+  },
+  {
+    "location": "rules/introductory-words.md:73",
+    "category": "I",
+    "point": "uncertainty",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L73"
+  },
+  {
+    "location": "rules/introductory-words.md:85",
+    "category": "I",
+    "point": "contrast",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L85"
+  },
+  {
+    "location": "rules/introductory-words.md:95",
+    "category": "L",
+    "point": "Python iterator",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L95"
+  },
+  {
+    "location": "rules/introductory-words.md:97",
+    "category": "I",
+    "point": "ECONNRESET retained",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L97"
+  },
+  {
+    "location": "rules/introductory-words.md:120",
+    "category": "T",
+    "point": "npm upgrade behavior",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L120"
+  },
+  {
+    "location": "rules/introductory-words.md:133",
+    "category": "I",
+    "point": "example formatting",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L133"
+  },
+  {
+    "location": "rules/introductory-words.md:136",
+    "category": "I",
+    "point": "anecdote scope",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L136"
+  },
+  {
+    "location": "rules/introductory-words.md:138",
+    "category": "T",
+    "point": "object kinds",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L138"
+  },
+  {
+    "location": "rules/introductory-words.md:150",
+    "category": "I",
+    "point": "hypothetical",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L150"
+  },
+  {
+    "location": "rules/introductory-words.md:152",
+    "category": "I",
+    "point": "hypothetical actor",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L152"
+  },
+  {
+    "location": "rules/introductory-words.md:180",
+    "category": "S",
+    "point": "versions, failure threshold and test offer",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L180"
+  },
+  {
+    "location": "rules/introductory-words.md:185",
+    "category": "T",
+    "point": "amend semantics",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L185"
+  },
+  {
+    "location": "rules/introductory-words.md:198",
+    "category": "I",
+    "point": "position of aside",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L198"
+  },
+  {
+    "location": "rules/introductory-words.md:201",
+    "category": "T",
+    "point": "binary search",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L201"
+  },
+  {
+    "location": "rules/introductory-words.md:205",
+    "category": "L",
+    "point": "patch absent on ordinary merge",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L205"
+  },
+  {
+    "location": "rules/introductory-words.md:224",
+    "category": "L",
+    "point": "tracked versus untracked",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L224"
+  },
+  {
+    "location": "rules/introductory-words.md:227",
+    "category": "I",
+    "point": "removed comment",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/introductory-words.md#L227"
+  },
+  {
+    "location": "rules/job-applications.md:32",
+    "category": "S",
+    "point": "three services and deployment work",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/job-applications.md#L32"
+  },
+  {
+    "location": "rules/job-applications.md:55",
+    "category": "S",
+    "point": "posting and requested length",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/job-applications.md#L55"
+  },
+  {
+    "location": "rules/job-applications.md:89",
+    "category": "S",
+    "point": "local versus production skills",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/job-applications.md#L89"
+  },
+  {
+    "location": "rules/job-applications.md:119",
+    "category": "S",
+    "point": "support context and personal weakness",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/job-applications.md#L119"
+  },
+  {
+    "location": "rules/job-applications.md:160",
+    "category": "S",
+    "point": "attribution, scope, timings and errors",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/job-applications.md#L160"
+  },
+  {
+    "location": "rules/job-applications.md:185",
+    "category": "S",
+    "point": "role and contribution",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/job-applications.md#L185"
+  },
+  {
+    "location": "rules/officialese.md:40",
+    "category": "S",
+    "point": "reviewer and date",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/officialese.md#L40"
+  },
+  {
+    "location": "rules/officialese.md:43",
+    "category": "S",
+    "point": "alert and migration protection",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/officialese.md#L43"
+  },
+  {
+    "location": "rules/officialese.md:96",
+    "category": "S",
+    "point": "service, times, contact and measurements",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/officialese.md#L96"
+  },
+  {
+    "location": "rules/officialese.md:111",
+    "category": "S",
+    "point": "generator and source",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/officialese.md#L111"
+  },
+  {
+    "location": "rules/officialese.md:131",
+    "category": "S",
+    "point": "mailing scope and contact",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/officialese.md#L131"
+  },
+  {
+    "location": "rules/officialese.md:159",
+    "category": "S",
+    "point": "exported data and exception",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/officialese.md#L159"
+  },
+  {
+    "location": "rules/officialese.md:162",
+    "category": "S",
+    "point": "retention periods",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/officialese.md#L162"
+  },
+  {
+    "location": "rules/paragraphs.md:44",
+    "category": "I",
+    "point": "move question as written",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/paragraphs.md#L44"
+  },
+  {
+    "location": "rules/paragraphs.md:61",
+    "category": "T",
+    "point": "creation and checkout",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/paragraphs.md#L61"
+  },
+  {
+    "location": "rules/paragraphs.md:65",
+    "category": "S",
+    "point": "conversion and incompatibility",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/paragraphs.md#L65"
+  },
+  {
+    "location": "rules/paragraphs.md:98",
+    "category": "S",
+    "point": "incident counts and time",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/paragraphs.md#L98"
+  },
+  {
+    "location": "rules/paragraphs.md:132",
+    "category": "S",
+    "point": "diff and source of timeout",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/paragraphs.md#L132"
+  },
+  {
+    "location": "rules/promotion.md:32",
+    "category": "S",
+    "point": "benchmark conditions",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/promotion.md#L32"
+  },
+  {
+    "location": "rules/promotion.md:36",
+    "category": "S",
+    "point": "regional threshold",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/promotion.md#L36"
+  },
+  {
+    "location": "rules/promotion.md:52",
+    "category": "S",
+    "point": "test and merge policy",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/promotion.md#L52"
+  },
+  {
+    "location": "rules/promotion.md:69",
+    "category": "S",
+    "point": "cache, commands and limits",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/promotion.md#L69"
+  },
+  {
+    "location": "rules/promotion.md:100",
+    "category": "S",
+    "point": "plan contents",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/promotion.md#L100"
+  },
+  {
+    "location": "rules/promotion.md:176",
+    "category": "S",
+    "point": "project specifics and CI delays",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/promotion.md#L176"
+  },
+  {
+    "location": "rules/promotion.md:180",
+    "category": "S",
+    "point": "CSP diagnosis and outcome",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/promotion.md#L180"
+  },
+  {
+    "location": "rules/redundancy.md:45",
+    "category": "S",
+    "point": "refactor details",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/redundancy.md#L45"
+  },
+  {
+    "location": "rules/redundancy.md:48",
+    "category": "S",
+    "point": "alert definition",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/redundancy.md#L48"
+  },
+  {
+    "location": "rules/redundancy.md:59",
+    "category": "S",
+    "point": "attribution and future plans",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/redundancy.md#L59"
+  },
+  {
+    "location": "rules/redundancy.md:74",
+    "category": "M",
+    "point": "per-endpoint mapping plus RFC terms",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/redundancy.md#L74"
+  },
+  {
+    "location": "rules/redundancy.md:83",
+    "category": "S",
+    "point": "on-call policy",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/redundancy.md#L83"
+  },
+  {
+    "location": "rules/redundancy.md:99",
+    "category": "I",
+    "point": "exact upper bound retained",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/redundancy.md#L99"
+  },
+  {
+    "location": "rules/requests-to-soften.md:38",
+    "category": "S",
+    "point": "customer scope and version",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/requests-to-soften.md#L38"
+  },
+  {
+    "location": "rules/requests-to-soften.md:43",
+    "category": "S",
+    "point": "plan and retention",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/requests-to-soften.md#L43"
+  },
+  {
+    "location": "rules/requests-to-soften.md:46",
+    "category": "S",
+    "point": "personal story supplied as premise",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/requests-to-soften.md#L46"
+  },
+  {
+    "location": "rules/requests-to-soften.md:65",
+    "category": "C",
+    "point": "reduction fraction, separate unverifiable cohort",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/requests-to-soften.md#L65"
+  },
+  {
+    "location": "rules/structure.md:36",
+    "category": "S",
+    "point": "repeated steps and their difference",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/structure.md#L36"
+  },
+  {
+    "location": "rules/structure.md:54",
+    "category": "S",
+    "point": "cache duration",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/structure.md#L54"
+  },
+  {
+    "location": "rules/structure.md:71",
+    "category": "S",
+    "point": "CLI command structure",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/structure.md#L71"
+  },
+  {
+    "location": "rules/structure.md:102",
+    "category": "S",
+    "point": "requirements and result",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/structure.md#L102"
+  },
+  {
+    "location": "rules/structure.md:133",
+    "category": "S",
+    "point": "checklist based on unnamed guide",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/structure.md#L133"
+  },
+  {
+    "location": "rules/syntax.md:55",
+    "category": "S",
+    "point": "exception to automatic migration",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/syntax.md#L55"
+  },
+  {
+    "location": "rules/syntax.md:62",
+    "category": "S",
+    "point": "file comparison",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/syntax.md#L62"
+  },
+  {
+    "location": "rules/syntax.md:104",
+    "category": "T",
+    "point": "npm ci on mismatch",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/syntax.md#L104"
+  },
+  {
+    "location": "rules/unfounded-claims.md:23",
+    "category": "I",
+    "point": "counterfactual swap",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/unfounded-claims.md#L23"
+  },
+  {
+    "location": "rules/unfounded-claims.md:38",
+    "category": "S",
+    "point": "duration and scope of downtime",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/unfounded-claims.md#L38"
+  },
+  {
+    "location": "rules/unfounded-claims.md:60",
+    "category": "S",
+    "point": "usage counts",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/unfounded-claims.md#L60"
+  },
+  {
+    "location": "rules/unfounded-claims.md:73",
+    "category": "S",
+    "point": "issue and failing command",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/unfounded-claims.md#L73"
+  },
+  {
+    "location": "rules/unfounded-claims.md:103",
+    "category": "M",
+    "point": "guide steps plus build behavior",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/unfounded-claims.md#L103"
+  },
+  {
+    "location": "rules/unfounded-claims.md:137",
+    "category": "S",
+    "point": "habitual threshold from user",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/unfounded-claims.md#L137"
+  },
+  {
+    "location": "rules/vague-words.md:38",
+    "category": "T",
+    "point": "ESLint warning",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/vague-words.md#L38"
+  },
+  {
+    "location": "rules/vague-words.md:40",
+    "category": "S",
+    "point": "cause, path and remedy",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/vague-words.md#L40"
+  },
+  {
+    "location": "rules/vague-words.md:69",
+    "category": "C",
+    "point": "decimal reduction and date",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/vague-words.md#L69"
+  },
+  {
+    "location": "rules/vague-words.md:72",
+    "category": "C",
+    "point": "two timings",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/vague-words.md#L72"
+  },
+  {
+    "location": "rules/vague-words.md:93",
+    "category": "S",
+    "point": "benchmark scope and rank",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/vague-words.md#L93"
+  },
+  {
+    "location": "rules/vague-words.md:116",
+    "category": "S",
+    "point": "prices and limits",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/vague-words.md#L116"
+  },
+  {
+    "location": "rules/verbs.md:42",
+    "category": "S",
+    "point": "age and branch conditions",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/verbs.md#L42"
+  },
+  {
+    "location": "rules/verbs.md:49",
+    "category": "L",
+    "point": "file closes on exception for normal open",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/verbs.md#L49"
+  },
+  {
+    "location": "rules/verbs.md:84",
+    "category": "I",
+    "point": "preserved actions",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/verbs.md#L84"
+  },
+  {
+    "location": "rules/verbs.md:113",
+    "category": "T",
+    "point": "redirect switch",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/verbs.md#L113"
+  },
+  {
+    "location": "rules/verbs.md:133",
+    "category": "I",
+    "point": "preserved HTTP code",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/verbs.md#L133"
+  },
+  {
+    "location": "rules/verbs.md:136",
+    "category": "S",
+    "point": "caller versus client",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/verbs.md#L136"
+  },
+  {
+    "location": "rules/verbs.md:150",
+    "category": "I",
+    "point": "UI state",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/verbs.md#L150"
+  },
+  {
+    "location": "rules/verbs.md:152",
+    "category": "I",
+    "point": "neutral status",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/verbs.md#L152"
+  },
+  {
+    "location": "rules/verbs.md:174",
+    "category": "S",
+    "point": "bot and size delta",
+    "source": "https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/verbs.md#L174"
+  }
+]

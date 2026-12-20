@@ -1,0 +1,20 @@
+{
+  "version": "git version 2.56.1",
+  "rebase-on-ancestor": {
+    "message": "Current branch topic is up to date.",
+    "rewritten": false
+  },
+  "rebase-after-divergence": {
+    "rewritten": true
+  },
+  "merge-patch-visible": {
+    "-p -1": false,
+    "-p -1 --diff-merges=first-parent": true,
+    "-p -1 HEAD^": true
+  },
+  "after-stash": "?? local",
+  "after-stash-u": "",
+  "ignored-paths-staged": [
+    "dist/tracked"
+  ]
+}

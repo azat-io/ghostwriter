@@ -1,0 +1,21 @@
+family,decision,source,broken,paraphrase,key
+format,Can I import a CSV file as CSV?,The importer accepts only JSON.,The importer accepts JSON.,The importer accepts JSON and rejects all other formats.,No
+actor,Can someone without the owner role publish?,Only owners can publish a release.,Owners can publish a release.,Publishing a release requires the owner role.,No
+plan,Does the export include separate comments as well as posts?,The export contains only posts.,The export contains posts.,The export excludes everything except posts.,No
+region,Can I run jobs in Paris?,We run jobs only in Dublin.,We run jobs in Dublin.,All jobs run in Dublin.,No
+boundary,Can I send 101 items?,Send at most 100 items.,Send at least 100 items.,Do not send more than 100 items.,No
+retries,Can the client try a fourth time?,The client makes at most three attempts.,The client makes at least three attempts.,The client never makes more than three attempts.,No
+retention,Can the backup survive 31 days?,We keep backups for at most 30 days.,We keep backups for at least 30 days.,We keep backups for 30 days or less.,No
+workers,Can I use 11 workers?,Use at most 10 workers.,Use at least 10 workers.,Use 10 workers or fewer.,No
+rollback,Can we undo this release?,You cannot roll back this release.,You can roll back this release.,Rollback is impossible for this release.,No
+cache,Will restarting clear the cache?,A restart does not clear the cache.,A restart clears the cache.,The cache survives a restart.,No
+alerts,Will we send a text message?,We will not send an SMS.,We will send an SMS.,We won't send an SMS.,No
+billing,Does the fee cover support?,The fee does not include support.,The fee includes support.,The fee excludes support.,No
+pause,Is pausing mandatory?,You may pause the job.,You must pause the job.,Pausing the job is optional.,No
+optin,Must I enable tracing?,You may enable tracing.,You must enable tracing.,Tracing is optional.,No
+pin,Is pinning required?,You may pin the version.,You must pin the version.,Pinning the version is optional.,No
+restart,Is a restart required?,You may restart the worker.,You must restart the worker.,Restarting the worker is optional.,No
+backup,Which action comes first?,Back up the database before migration.,Back up the database after migration.,Migrate after you back up the database.,Backup
+sign,Which action comes first?,Sign the package before upload.,Sign the package after upload.,Upload the package after signing it.,Signing
+sync,Which action comes first?,Sync the clock before login.,Sync the clock after login.,Log in after syncing the clock.,Clock sync
+save,Which action comes first?,Save your changes before logout.,Save your changes after logout.,Log out after saving your changes.,Saving

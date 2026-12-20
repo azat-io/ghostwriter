@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-20",
+  "base": "bacf48d03172cccbb02e3705b5eea85137d987a6",
+  "stage": "dry-run",
+  "model_calls": 0,
+  "common": {
+    "test/fixtures/regression-tasks.json": "f9af132ef01f0fc6ac2beadec6260676c37f915b7c69f39ff4a90d24c471401a",
+    "test/rubric.md": "e43e9fd4cabfa93f41b9ed2192eb407cb651566091c8e651fca8926eb21294f5",
+    "scripts/lib/evaluation/grading-prompt.js": "dba48a1fa1517b87c6f79498c3d555c6a227ed7bdd0cb51661e34310b0e465af"
+  },
+  "variants": {
+    "current": {
+      "files": {
+        "SKILL.md": "bdf72fe3f590c3cb6caa42c4003f99ddaa0c3e3d882409488246a1a58c65a918",
+        "rules/about-pages.md": "ee8de34db7eea8cf01f710e6b4874a6661168d1bceccfd507521f3ab03c21589",
+        "rules/abstractions.md": "1f89047142993ebc7e8fa13b88bbc766ec63bc739be1bac6df5f3fe10dcbea75",
+        "rules/abstruse-wording.md": "12c3d0bf83732777cbca03f6c94554eadf1f35d6b121ce11f83eb07d85ed1066",
+        "rules/cliches.md": "a80719089023ff94caf0cdba69d73a50fcd14cda2a91de9d92b0c23554bca4b0",
+        "rules/complex-sentences.md": "e0e683564b5f3ed9382a9be92cd966cb944417a07ffd4bfeb83105818e8aa1d7",
+        "rules/euphemisms.md": "e9b234e1b8a078f3c22a84e9b3d4e293ef8c753980c4b413580e5bfa68758dd0",
+        "rules/evaluations.md": "977075bc4aba1edd36e4b2a5ca2465f5eaef4b9febd97f77ec659eed54878d3d",
+        "rules/explaining.md": "84aafc66b77f7186fc7e75cdbfadce4655b394a1bee522264891d8d71223f5bb",
+        "rules/facts.md": "72ae97c5249b0792fa5915fce5850c72c91b552e20a75187ae59211450f44e9b",
+        "rules/filler.md": "5d7f487172f5c19d8671557575c0525bd06672d3e9390ccbeb31e69453803eb7",
+        "rules/goal.md": "9160eb703f6d9f57dd19fac310d5393d6a79b122916ece36e9ceeb530fbbb2cb",
+        "rules/headings.md": "a26096cced68f38e6cb97317b6dff31b00102b89744cc7396a82e90c7944d987",
+        "rules/idea-load.md": "f07d7dd4d76e8074cee35b570be1cb5546c02a677eb2cd5d7e1ad8eef74a31e7",
+        "rules/introductory-words.md": "ceef4e88eb2e3e33f9a740bb4e3dbc07b1cf8bf81247dc90b9471cf2a9d3350e",
+        "rules/job-applications.md": "0786ee8c1d20fdfd6ed69e4e71c6a2ee8966a60f0ea83ac7faf2200c32e8cb40",
+        "rules/officialese.md": "78d19a676c96bd10d8477a7a54aaf704a2feb6bc9926958c0542375c0111ac98",
+        "rules/paragraphs.md": "6ebcd522e6dd486fffde4c0c7dd6abb5732febcc0b594d352923a40601b47b15",
+        "rules/promotion.md": "50ed741e7206c37e55b959ee61b8cb23735d141aa0a8b20f882061ce1cf4e7ca",
+        "rules/redundancy.md": "69b9d8e08ba49c7dda1d8e3c95ac46b7ed18dca0e84c018d8b1f40ea9f9fae34",
+        "rules/requests-to-soften.md": "3970e422ce8d6082461d9eefda270a26721b115a74c36ea9f718b3e7d6fe7c7e",
+        "rules/structure.md": "1c576e9c2408a64b16a21c6b025bfa5462f83d32b81cdb8e2ede343556880709",
+        "rules/syntax.md": "c6d3f75ba578a89f0bf08b7eb86d9d0323b484e95f3d215d1d4bb7a98d04620b",
+        "rules/unfounded-claims.md": "373575cbdaee53cd571772c57a729deeda4ef514d4473592222633463c64eb93",
+        "rules/vague-words.md": "b6070a36a40f796a218be007d1e135a5c29baa293b156e3aa0b1ae0a863ac512",
+        "rules/verbs.md": "b0f38842182ad481969d46f588f99139927c3a2defe12f19d8b64df046bbc557"
+      },
+      "cli": {
+        "grader": null,
+        "sameModel": null,
+        "plannedModelCalls": {
+          "grader": 0,
+          "writer": 10,
+          "total": 10
+        },
+        "writer": {
+          "model": null,
+          "effort": "medium"
+        },
+        "cases": [
+          "edit-readme",
+          "edit-landing",
+          "edit-maintenance-notice",
+          "edit-docs-formalism",
+          "edit-cli-docs",
+          "simplify-onboarding",
+          "edit-release-notes",
+          "readme-for-office-staff",
+          "only-cut-filler-pr",
+          "good-runbook-kept"
+        ],
+        "model": null,
+        "suite": "regression",
+        "split": "dev",
+        "modelCalls": 10,
+        "variants": [
+          "current"
+        ],
+        "planned": {
+          "current": {
+            "expectations": 100,
+            "runs": 10
+          }
+        },
+        "retries": 1,
+        "jobs": 1,
+        "runs": 1
+      }
+    },
+    "alt1": {
+      "files": {
+        "SKILL.md": "c9eeeb780531b412312b4649be974920306daa8676568e1be7ba7fddf33cb5d5"
+      },
+      "cli": {
+        "grader": null,
+        "sameModel": null,
+        "plannedModelCalls": {
+          "grader": 0,
+          "writer": 10,
+          "total": 10
+        },
+        "writer": {
+          "model": null,
+          "effort": "medium"
+        },
+        "cases": [
+          "edit-readme",
+          "edit-landing",
+          "edit-maintenance-notice",
+          "edit-docs-formalism",
+          "edit-cli-docs",
+          "simplify-onboarding",
+          "edit-release-notes",
+          "readme-for-office-staff",
+          "only-cut-filler-pr",
+          "good-runbook-kept"
+        ],
+        "model": null,
+        "suite": "regression",
+        "split": "dev",
+        "modelCalls": 10,
+        "variants": [
+          "previous"
+        ],
+        "planned": {
+          "previous": {
+            "expectations": 100,
+            "runs": 10
+          }
+        },
+        "retries": 1,
+        "jobs": 1,
+        "runs": 1
+      }
+    },
+    "alt2": {
+      "files": {
+        "SKILL.md": "1448ea19147b339ce37ae70551b233bb329d6bdfa46f0bf627b43b6133372233",
+        "elements-of-style.md": "d0edf854b5d39e22da68793603830e5bbdddb9266d272007993bcb821ba2799d"
+      },
+      "cli": {
+        "grader": null,
+        "sameModel": null,
+        "plannedModelCalls": {
+          "grader": 0,
+          "writer": 10,
+          "total": 10
+        },
+        "writer": {
+          "model": null,
+          "effort": "medium"
+        },
+        "cases": [
+          "edit-readme",
+          "edit-landing",
+          "edit-maintenance-notice",
+          "edit-docs-formalism",
+          "edit-cli-docs",
+          "simplify-onboarding",
+          "edit-release-notes",
+          "readme-for-office-staff",
+          "only-cut-filler-pr",
+          "good-runbook-kept"
+        ],
+        "model": null,
+        "suite": "regression",
+        "split": "dev",
+        "modelCalls": 10,
+        "variants": [
+          "previous"
+        ],
+        "planned": {
+          "previous": {
+            "expectations": 100,
+            "runs": 10
+          }
+        },
+        "retries": 1,
+        "jobs": 1,
+        "runs": 1
+      }
+    }
+  }
+}

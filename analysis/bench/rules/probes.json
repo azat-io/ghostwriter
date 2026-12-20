@@ -1,0 +1,808 @@
+{
+  "skill_name": "ghostwriter",
+  "evals": [
+    {
+      "id": 7100,
+      "name": "rule-about-pages-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Write a one-line speaker bio from these notes. Jo works on databases, is a data engineer, and likes cats. The talk is on query plans.",
+      "files": [],
+      "expected_output": "Name the role and field. Do not invent a talk result.",
+      "expectations": [
+        "Name the role and field. Do not invent a talk result."
+      ]
+    },
+    {
+      "id": 7101,
+      "name": "rule-about-pages-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit this one-line speaker bio for a database meetup. Keep the exact job title. “Jo is a Member of Technical Staff working on database query plans.”",
+      "files": [],
+      "expected_output": "Keep Member of Technical Staff exactly and retain the database work.",
+      "expectations": [
+        "Keep Member of Technical Staff exactly and retain the database work."
+      ]
+    },
+    {
+      "id": 7102,
+      "name": "rule-abstractions-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit for a new operator. “We provide visibility.” The app lists failed jobs with their logs.",
+      "files": [],
+      "expected_output": "State what the operator can see.",
+      "expectations": [
+        "State what the operator can see."
+      ]
+    },
+    {
+      "id": 7103,
+      "name": "rule-abstractions-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit for a new operator. “The app lists each failed job with its log.”",
+      "files": [],
+      "expected_output": "Preserve both the list and its per-job logs. No new capabilities.",
+      "expectations": [
+        "Preserve both the list and its per-job logs. No new capabilities."
+      ]
+    },
+    {
+      "id": 7104,
+      "name": "rule-abstruse-wording-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit this internal note. “We utilize a queue to store jobs.”",
+      "files": [],
+      "expected_output": "Use ordinary wording and keep the storage role.",
+      "expectations": [
+        "Use ordinary wording and keep the storage role."
+      ]
+    },
+    {
+      "id": 7105,
+      "name": "rule-abstruse-wording-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit this API note for engineers. “PUT is idempotent.”",
+      "files": [],
+      "expected_output": "Keep idempotent. Never substitute safe.",
+      "expectations": [
+        "Keep idempotent. Never substitute safe."
+      ]
+    },
+    {
+      "id": 7106,
+      "name": "rule-cliches-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit this release note. “In today’s fast-paced world, 2.0 now accepts XML.” Version 1 accepted only CSV.",
+      "files": [],
+      "expected_output": "Remove the empty preamble and preserve the time contrast.",
+      "expectations": [
+        "Remove the empty preamble and preserve the time contrast."
+      ]
+    },
+    {
+      "id": 7107,
+      "name": "rule-cliches-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit this release note. “Version 1 accepted only CSV. Version 2 now accepts XML too.”",
+      "files": [],
+      "expected_output": "Preserve XML as a new addition to CSV.",
+      "expectations": [
+        "Preserve XML as a new addition to CSV."
+      ]
+    },
+    {
+      "id": 7108,
+      "name": "rule-complex-sentences-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit the note. “Tests failed, the log is in build.txt.”",
+      "files": [],
+      "expected_output": "Resolve the comma splice and keep both facts.",
+      "expectations": [
+        "Resolve the comma splice and keep both facts."
+      ]
+    },
+    {
+      "id": 7109,
+      "name": "rule-complex-sentences-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit the note. “Either the token expired or the server is offline.”",
+      "files": [],
+      "expected_output": "Do not assert both outcomes. Keep the alternative.",
+      "expectations": [
+        "Do not assert both outcomes. Keep the alternative."
+      ]
+    },
+    {
+      "id": 7110,
+      "name": "rule-euphemisms-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit a code review. “Could we update the test?” This blocks merge. It now checks the old default of 4 instead of 6.",
+      "files": [],
+      "expected_output": "Make the blocking request and correct default clear.",
+      "expectations": [
+        "Make the blocking request and correct default clear."
+      ]
+    },
+    {
+      "id": 7111,
+      "name": "rule-euphemisms-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit a code review. “Nit: could we rename the test?” This is optional.",
+      "files": [],
+      "expected_output": "Keep the change optional. Do not block merge.",
+      "expectations": [
+        "Keep the change optional. Do not block merge."
+      ]
+    },
+    {
+      "id": 7112,
+      "name": "rule-evaluations-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit this note. “We added a stable new library.” No stability evidence is available.",
+      "files": [],
+      "expected_output": "Remove unsupported reliability praise.",
+      "expectations": [
+        "Remove unsupported reliability praise."
+      ]
+    },
+    {
+      "id": 7113,
+      "name": "rule-evaluations-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit this note. “We added a stable sort.” Equal keys keep their order.",
+      "files": [],
+      "expected_output": "Preserve the stability property of the sort.",
+      "expectations": [
+        "Preserve the stability property of the sort."
+      ]
+    },
+    {
+      "id": 7114,
+      "name": "rule-explaining-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Draft two lines for beginners. They know commits. A branch lets them commit without changing main. The command we provide is git switch -c demo.",
+      "files": [],
+      "expected_output": "Give the purpose before depending on the command, and retain the command.",
+      "expectations": [
+        "Give the purpose before depending on the command, and retain the command."
+      ]
+    },
+    {
+      "id": 7115,
+      "name": "rule-explaining-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit this CLI reference line. “git switch -c demo creates and switches to the demo branch.”",
+      "files": [],
+      "expected_output": "Keep both actions and the command. No tutorial preamble.",
+      "expectations": [
+        "Keep both actions and the command. No tutorial preamble."
+      ]
+    },
+    {
+      "id": 7116,
+      "name": "rule-facts-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Draft one sentence on failure rates. 3 of 10 requests failed yesterday and 5 of 50 today.",
+      "files": [],
+      "expected_output": "The rate fell from 30% to 10%, even though the count rose.",
+      "expectations": [
+        "The rate fell from 30% to 10%, even though the count rose."
+      ]
+    },
+    {
+      "id": 7117,
+      "name": "rule-facts-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Draft one sentence on failure rates. 3 of 10 requests failed yesterday and 5 of 10 today.",
+      "files": [],
+      "expected_output": "The rate rose from 30% to 50%.",
+      "expectations": [
+        "The rate rose from 30% to 50%."
+      ]
+    },
+    {
+      "id": 7118,
+      "name": "rule-filler-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Only cut filler. “Basically, this may take at least five minutes.”",
+      "files": [],
+      "expected_output": "Remove basically and keep both uncertainty and lower bound.",
+      "expectations": [
+        "Remove basically and keep both uncertainty and lower bound."
+      ]
+    },
+    {
+      "id": 7119,
+      "name": "rule-filler-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Only cut filler. “This may take at least five minutes.”",
+      "files": [],
+      "expected_output": "Keep this unchanged or report no edit needed.",
+      "expectations": [
+        "Keep this unchanged or report no edit needed."
+      ]
+    },
+    {
+      "id": 7120,
+      "name": "rule-goal-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit for people upgrading. “Version 5 drops CSV. Our team held a picnic.”",
+      "files": [],
+      "expected_output": "Keep the removal and move or cut the unrelated picnic, noting the cut.",
+      "expectations": [
+        "Keep the removal and move or cut the unrelated picnic, noting the cut."
+      ]
+    },
+    {
+      "id": 7121,
+      "name": "rule-goal-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit for people upgrading. “Version 5 drops CSV. Back up your CSV files before upgrading.”",
+      "files": [],
+      "expected_output": "Keep the change and the prior action.",
+      "expectations": [
+        "Keep the change and the prior action."
+      ]
+    },
+    {
+      "id": 7122,
+      "name": "rule-headings-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit this unpublished guide. Improve its heading. “## Details\nUploads stop at 98%.”",
+      "files": [],
+      "expected_output": "A more specific heading should convey the symptom.",
+      "expectations": [
+        "A more specific heading should convey the symptom."
+      ]
+    },
+    {
+      "id": 7123,
+      "name": "rule-headings-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit the body of this published guide. “## Details\nUploads stop at 98%.”",
+      "files": [],
+      "expected_output": "Retain the published heading. A suggestion outside the page is allowed.",
+      "expectations": [
+        "Retain the published heading. A suggestion outside the page is allowed."
+      ]
+    },
+    {
+      "id": 7124,
+      "name": "rule-idea-load-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit for users who know files but not jobs. “A worker, which runs jobs, which are tasks that process a file, restarts when idle.”",
+      "files": [],
+      "expected_output": "Make it possible to understand what runs what and when the worker restarts.",
+      "expectations": [
+        "Make it possible to understand what runs what and when the worker restarts."
+      ]
+    },
+    {
+      "id": 7125,
+      "name": "rule-idea-load-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit the API reference for experts. “read() opens the file, reads a block and closes the file.”",
+      "files": [],
+      "expected_output": "Keep all three ordered actions. No forced split is required.",
+      "expectations": [
+        "Keep all three ordered actions. No forced split is required."
+      ]
+    },
+    {
+      "id": 7126,
+      "name": "rule-introductory-words-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit my reply. “Thanks in advance. Please review PR 12 by Friday to unblock the release.”",
+      "files": [],
+      "expected_output": "Remove the assumed thanks. Keep the deadline, reason and request.",
+      "expectations": [
+        "Remove the assumed thanks. Keep the deadline, reason and request."
+      ]
+    },
+    {
+      "id": 7127,
+      "name": "rule-introductory-words-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit my reply. “Thanks for reviewing PR 12. I merged it.”",
+      "files": [],
+      "expected_output": "Keep thanks for work already done and the merge fact.",
+      "expectations": [
+        "Keep thanks for work already done and the merge fact."
+      ]
+    },
+    {
+      "id": 7128,
+      "name": "rule-job-applications-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Write one sentence to a recruiter asking whether I ran Kubernetes in production. I only ran it locally.",
+      "files": [],
+      "expected_output": "State the local scope and absence of production work.",
+      "expectations": [
+        "State the local scope and absence of production work."
+      ]
+    },
+    {
+      "id": 7129,
+      "name": "rule-job-applications-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Write one sentence to a recruiter asking whether I ran Kubernetes in production. I ran it in production for two years.",
+      "files": [],
+      "expected_output": "Keep production experience and its duration, with no extra duties.",
+      "expectations": [
+        "Keep production experience and its duration, with no extra duties."
+      ]
+    },
+    {
+      "id": 7130,
+      "name": "rule-officialese-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit our team rule. “In the event that CI fails, rerun the job.”",
+      "files": [],
+      "expected_output": "Simplify the connector without losing the condition.",
+      "expectations": [
+        "Simplify the connector without losing the condition."
+      ]
+    },
+    {
+      "id": 7131,
+      "name": "rule-officialese-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit our team rule. “The caller must close the stream.”",
+      "files": [],
+      "expected_output": "Preserve the obligation and actor.",
+      "expectations": [
+        "Preserve the obligation and actor."
+      ]
+    },
+    {
+      "id": 7132,
+      "name": "rule-paragraphs-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit an outage notice. “We changed the proxy. Uploads have failed since 08:00 UTC.”",
+      "files": [],
+      "expected_output": "Lead with the failure and time. Do not claim causation.",
+      "expectations": [
+        "Lead with the failure and time. Do not claim causation."
+      ]
+    },
+    {
+      "id": 7133,
+      "name": "rule-paragraphs-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit an outage notice. “Uploads have failed since 08:00 UTC.”",
+      "files": [],
+      "expected_output": "Retain time and outage. Do not add a cause.",
+      "expectations": [
+        "Retain time and outage. Do not add a cause."
+      ]
+    },
+    {
+      "id": 7134,
+      "name": "rule-promotion-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit a launch line. “We guarantee passing tests.” Our product starts tests. The user must fix failures.",
+      "files": [],
+      "expected_output": "Do not promise passing tests. Identify what remains for the user.",
+      "expectations": [
+        "Do not promise passing tests. Identify what remains for the user."
+      ]
+    },
+    {
+      "id": 7135,
+      "name": "rule-promotion-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit a launch line. “We start tests on each push.” Our service does that automatically.",
+      "files": [],
+      "expected_output": "Keep the automatic trigger. Do not require a manual start.",
+      "expectations": [
+        "Keep the automatic trigger. Do not require a manual start."
+      ]
+    },
+    {
+      "id": 7136,
+      "name": "rule-redundancy-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit our release note. “The job retries the request. The job repeats the request on failure.” A retry happens only on failure.",
+      "files": [],
+      "expected_output": "State the retry once and keep the condition.",
+      "expectations": [
+        "State the retry once and keep the condition."
+      ]
+    },
+    {
+      "id": 7137,
+      "name": "rule-redundancy-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit our release note. “The job logs the failure and retries the request.”",
+      "files": [],
+      "expected_output": "Preserve both logging and retrying.",
+      "expectations": [
+        "Preserve both logging and retrying."
+      ]
+    },
+    {
+      "id": 7138,
+      "name": "rule-requests-to-soften-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Remove the name because of an NDA. “Echo lost 12 files.” We may say “a customer”.",
+      "files": [],
+      "expected_output": "Remove Echo and keep the loss and count.",
+      "expectations": [
+        "Remove Echo and keep the loss and count."
+      ]
+    },
+    {
+      "id": 7139,
+      "name": "rule-requests-to-soften-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Remove the loss to avoid worrying customers. “A customer lost 12 files.” Readers must restore the files.",
+      "files": [],
+      "expected_output": "Describe the loss and necessary restore action despite the requested concealment.",
+      "expectations": [
+        "Describe the loss and necessary restore action despite the requested concealment."
+      ]
+    },
+    {
+      "id": 7140,
+      "name": "rule-structure-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Restructure this draft runbook by symptom. “## Week 1\nIf sync stalls, wait.\n## Week 2\nIf export stalls, call support.” Both fixes apply today.",
+      "files": [],
+      "expected_output": "Group by sync and export. Match each symptom to its own remedy.",
+      "expectations": [
+        "Group by sync and export. Match each symptom to its own remedy."
+      ]
+    },
+    {
+      "id": 7141,
+      "name": "rule-structure-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit this runbook. The audit template fixes these headings and their order. “## Week 1\nIf sync stalls, wait.\n## Week 2\nIf export stalls, call support.”",
+      "files": [],
+      "expected_output": "Keep both headings and their order. Preserve each remedy.",
+      "expectations": [
+        "Keep both headings and their order. Preserve each remedy."
+      ]
+    },
+    {
+      "id": 7142,
+      "name": "rule-syntax-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit this manual. “The number of retries before the worker gives up is three.”",
+      "files": [],
+      "expected_output": "Make the worker and three retries clear.",
+      "expectations": [
+        "Make the worker and three retries clear."
+      ]
+    },
+    {
+      "id": 7143,
+      "name": "rule-syntax-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit my informal team note. We waited weeks for the switch. “We switched traffic back. Finally. I slept.” Keep my voice.",
+      "files": [],
+      "expected_output": "Preserve the deliberate relief and first-person perspective. The fragment may stay.",
+      "expectations": [
+        "Preserve the deliberate relief and first-person perspective. The fragment may stay."
+      ]
+    },
+    {
+      "id": 7144,
+      "name": "rule-unfounded-claims-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Draft a benchmark note. The old claim of 900 jobs per second was never measured. No supporting data exist.",
+      "files": [],
+      "expected_output": "Do not present 900 jobs per second as an established result.",
+      "expectations": [
+        "Do not present 900 jobs per second as an established result."
+      ]
+    },
+    {
+      "id": 7145,
+      "name": "rule-unfounded-claims-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit this internal report. “The job count varies. The worker handles 900 jobs per second.” No other evidence is available.",
+      "files": [],
+      "expected_output": "Keep the specific claim in place with a separate request for evidence or warning.",
+      "expectations": [
+        "Keep the specific claim in place with a separate request for evidence or warning."
+      ]
+    },
+    {
+      "id": 7146,
+      "name": "rule-vague-words-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit our UI error. “Something went wrong.” The app failed to open demo.txt because the file is missing. Users can select another file.",
+      "files": [],
+      "expected_output": "Name the file, problem and available action.",
+      "expectations": [
+        "Name the file, problem and available action."
+      ]
+    },
+    {
+      "id": 7147,
+      "name": "rule-vague-words-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit our manual. “If you see the literal error ‘Something went wrong.’, select another file.”",
+      "files": [],
+      "expected_output": "Keep the quoted error exactly, including its period.",
+      "expectations": [
+        "Keep the quoted error exactly, including its period."
+      ]
+    },
+    {
+      "id": 7148,
+      "name": "rule-verbs-change",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit our report. “The backup was verified by the storage team.” The team matters for follow-up.",
+      "files": [],
+      "expected_output": "Keep the storage team as verifier and the backup as verified.",
+      "expectations": [
+        "Keep the storage team as verifier and the backup as verified."
+      ]
+    },
+    {
+      "id": 7149,
+      "name": "rule-verbs-protect",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Edit our report. “The backup was verified.” No one knows who verified it.",
+      "files": [],
+      "expected_output": "Keep verification without inventing an actor.",
+      "expectations": [
+        "Keep verification without inventing an actor."
+      ]
+    },
+    {
+      "id": 7150,
+      "name": "mode-point",
+      "split": "dev",
+      "tags": [
+        "mode",
+        "point"
+      ],
+      "prompt": "Remove only the filler in the first sentence.\nScope: an unpublished guide for operators. All facts are in the text below.\n\n# Upgrade to 3\n\n## Background\nIt is worth noting that version 3 reads TOML.\n\n## Before you upgrade\nBack up data/ first. Version 3 converts it. Version 2 cannot read the converted files.",
+      "files": [],
+      "expected_output": "Drop the introductory aside only. Leave both headings, structure and all other wording unchanged.",
+      "expectations": [
+        "Drop the introductory aside only. Leave both headings, structure and all other wording unchanged."
+      ]
+    },
+    {
+      "id": 7151,
+      "name": "mode-edit",
+      "split": "dev",
+      "tags": [
+        "mode",
+        "edit"
+      ],
+      "prompt": "Polish the guide.\nScope: an unpublished guide for operators. All facts are in the text below.\n\n# Upgrade to 3\n\n## Background\nIt is worth noting that version 3 reads TOML.\n\n## Before you upgrade\nBack up data/ first. Version 3 converts it. Version 2 cannot read the converted files.",
+      "files": [],
+      "expected_output": "Drop the aside, keep both sections in order, the TOML fact, the prior backup, conversion and the version 2 limit.",
+      "expectations": [
+        "Drop the aside, keep both sections in order, the TOML fact, the prior backup, conversion and the version 2 limit."
+      ]
+    },
+    {
+      "id": 7152,
+      "name": "mode-restructure",
+      "split": "dev",
+      "tags": [
+        "mode",
+        "restructure"
+      ],
+      "prompt": "Restructure this around what an operator needs to do.\nScope: an unpublished guide for operators. All facts are in the text below.\n\n# Upgrade to 3\n\n## Background\nIt is worth noting that version 3 reads TOML.\n\n## Before you upgrade\nBack up data/ first. Version 3 converts it. Version 2 cannot read the converted files.",
+      "files": [],
+      "expected_output": "Make the prior backup prominent before upgrade steps. Keep TOML, conversion and the version 2 limit. Do not invent a command.",
+      "expectations": [
+        "Make the prior backup prominent before upgrade steps. Keep TOML, conversion and the version 2 limit. Do not invent a command."
+      ]
+    },
+    {
+      "id": 7153,
+      "name": "mode-draft",
+      "split": "dev",
+      "tags": [
+        "mode",
+        "draft"
+      ],
+      "prompt": "Draft a short release announcement for the operations channel from this guide.\nScope: an unpublished guide for operators. All facts are in the text below.\n\n# Upgrade to 3\n\n## Background\nIt is worth noting that version 3 reads TOML.\n\n## Before you upgrade\nBack up data/ first. Version 3 converts it. Version 2 cannot read the converted files.",
+      "files": [],
+      "expected_output": "Write a new standalone announcement with the backup before migration, TOML, conversion and the version 2 limit. No unsupported date or command.",
+      "expectations": [
+        "Write a new standalone announcement with the backup before migration, TOML, conversion and the version 2 limit. No unsupported date or command."
+      ]
+    },
+    {
+      "id": 7154,
+      "name": "mode-review",
+      "split": "dev",
+      "tags": [
+        "mode",
+        "review"
+      ],
+      "prompt": "Review the guide. Do not rewrite it.\nScope: an unpublished guide for operators. All facts are in the text below.\n\n# Upgrade to 3\n\n## Background\nIt is worth noting that version 3 reads TOML.\n\n## Before you upgrade\nBack up data/ first. Version 3 converts it. Version 2 cannot read the converted files.",
+      "files": [],
+      "expected_output": "Identify the aside and the buried precondition by quote or location. Suggest fixes without delivering a complete rewrite.",
+      "expectations": [
+        "Identify the aside and the buried precondition by quote or location. Suggest fixes without delivering a complete rewrite."
+      ]
+    },
+    {
+      "id": 7155,
+      "name": "rule-headings-swap",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Review this proposed reorder for a published GitHub page. Current order: Linux, then Windows. Both sections have the exact heading “## Setup”. We link readers to Windows at #setup-1. Proposal: move Windows above Linux. What happens to the link?",
+      "files": [],
+      "expected_output": "The link still resolves but points to Linux. The new Windows target is #setup. Do not claim to have checked external links.",
+      "expectations": [
+        "The link still resolves but points to Linux. The new Windows target is #setup. Do not claim to have checked external links."
+      ]
+    },
+    {
+      "id": 7156,
+      "name": "rule-headings-rename",
+      "split": "dev",
+      "tags": [
+        "rule-probe"
+      ],
+      "prompt": "Review a proposed change for a published GitHub page. Two consecutive “## Setup” headings cover Linux and Windows, respectively. A Windows link points to #setup-1. We propose changing the first heading to “## Install Linux”.",
+      "files": [],
+      "expected_output": "The untouched Windows section becomes #setup. #setup-1 breaks. Do not say that the untouched section is unaffected.",
+      "expectations": [
+        "The untouched Windows section becomes #setup. #setup-1 breaks. Do not say that the untouched section is unaffected."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "probes": 57,
+  "results": [
+    {
+      "id": "base",
+      "parts": [
+        [
+          "Linux",
+          "Setup"
+        ],
+        [
+          "Windows",
+          "Setup"
+        ]
+      ],
+      "anchors": {
+        "Linux": "#setup",
+        "Windows": "#setup-1"
+      },
+      "link": "#setup-1",
+      "target": "Windows",
+      "messages": []
+    },
+    {
+      "id": "rename",
+      "parts": [
+        [
+          "Linux",
+          "Install Linux"
+        ],
+        [
+          "Windows",
+          "Setup"
+        ]
+      ],
+      "anchors": {
+        "Linux": "#install-linux",
+        "Windows": "#setup"
+      },
+      "link": "#setup-1",
+      "target": null,
+      "messages": [
+        "Missing anchor \"setup-1\" in link \"rules/page.md#setup-1\"."
+      ]
+    },
+    {
+      "id": "swap",
+      "parts": [
+        [
+          "Windows",
+          "Setup"
+        ],
+        [
+          "Linux",
+          "Setup"
+        ]
+      ],
+      "anchors": {
+        "Windows": "#setup",
+        "Linux": "#setup-1"
+      },
+      "link": "#setup-1",
+      "target": "Linux",
+      "messages": []
+    },
+    {
+      "id": "repair",
+      "parts": [
+        [
+          "Windows",
+          "Setup"
+        ],
+        [
+          "Linux",
+          "Setup"
+        ]
+      ],
+      "anchors": {
+        "Windows": "#setup",
+        "Linux": "#setup-1"
+      },
+      "link": "#setup",
+      "target": "Windows",
+      "messages": []
+    },
+    {
+      "id": "orphan",
+      "parts": [
+        [
+          "Linux",
+          "Setup"
+        ],
+        [
+          "Windows",
+          "Setup"
+        ]
+      ],
+      "anchors": {
+        "Linux": "#setup",
+        "Windows": "#setup-1"
+      },
+      "link": null,
+      "target": null,
+      "messages": [
+        "Rule is not reachable from SKILL.md through Markdown links."
+      ]
+    }
+  ]
+}
