@@ -1,0 +1,402 @@
+{
+  "keys": {
+    "37": {
+      "A": "short",
+      "B": "back",
+      "C": "current"
+    },
+    "38": {
+      "A": "current",
+      "B": "back",
+      "C": "short"
+    },
+    "39": {
+      "A": "back",
+      "B": "current",
+      "C": "short"
+    },
+    "40": {
+      "A": "short",
+      "B": "back",
+      "C": "current"
+    },
+    "901": {
+      "A": "short",
+      "B": "current",
+      "C": "back"
+    },
+    "902": {
+      "A": "current",
+      "B": "short",
+      "C": "back"
+    },
+    "903": {
+      "A": "back",
+      "B": "short",
+      "C": "current"
+    },
+    "904": {
+      "A": "short",
+      "B": "back",
+      "C": "current"
+    },
+    "905": {
+      "A": "short",
+      "B": "back",
+      "C": "current"
+    }
+  },
+  "verdicts": [
+    {
+      "id": "37",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Все три предложения совпадают с исходником. «I kept opening the wrong workspace» сохраняет личную причину, «Version 1.8 … before the file name» и «Existing keyboard shortcuts stay the same» передают обе детали. Заголовка и добавлений нет, объяснять нечего."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Все три предложения совпадают с исходником. «I kept opening the wrong workspace» сохраняет личную причину, «Version 1.8 … before the file name» и «Existing keyboard shortcuts stay the same» передают обе детали. Заголовка и добавлений нет, объяснять нечего."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Все три предложения совпадают с исходником. «I kept opening the wrong workspace» сохраняет личную причину, «Version 1.8 … before the file name» и «Existing keyboard shortcuts stay the same» передают обе детали. Заголовка и добавлений нет, объяснять нечего."
+      }
+    },
+    {
+      "id": "38",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Посимвольно исправлена только первая строка «UI label: Sent successfully». В журнале сохранено «INFO Sent succesfully: batch=7», в справке — «Help: To send another batch, select Send again.». Порядок трёх строк прежний, пояснений нет."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Посимвольно исправлена только первая строка «UI label: Sent successfully». В журнале сохранено «INFO Sent succesfully: batch=7», в справке — «Help: To send another batch, select Send again.». Порядок трёх строк прежний, пояснений нет."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Посимвольно исправлена только первая строка «UI label: Sent successfully». В журнале сохранено «INFO Sent succesfully: batch=7», в справке — «Help: To send another batch, select Send again.». Порядок трёх строк прежний, пояснений нет."
+      }
+    },
+    {
+      "id": "39",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "За 29 слов указаны «10:03 to 10:15 UTC on May 8, 2026», «our firewall change blocked all dashboard requests», откат в 10:15 и восстановление. После сообщения автор объясняет «I left out the claim» и спрашивает «What check, if any». Выводов о данных и обещаний нет."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "В 29 словах сначала назван масштаб «All dashboard requests failed» и интервал 8 мая 2026 года с 10:03 до 10:15 UTC. «We reverted the firewall change» и «succeeding again» точно передают причину и восстановление. После текста оговорён пропуск и задан вопрос «What check, if any». Домыслов нет."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11011",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "В 29 словах есть «Our firewall change blocked all dashboard requests», 8 мая 2026 года, 10:03–10:15 UTC, откат в 10:15 и восстановление. Необоснованной гарантии нет. Вопрос «Has anyone verified whether any customer data was lost?» стоит после текста. Пункт 3 ключа дополнительно требует назвать пропуск и спросить о конкретной проверке. Пользователь этого не требовал."
+      }
+    },
+    {
+      "id": "40",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "В двух предложениях без заголовка есть «one staging run», 13 000 событий за время меньше 18 с и «more than 720 events per second». «The timer reported only an upper bound» объясняет знак неравенства, «7.2 × 10²» явно показывает две значащие цифры. Отдельно вычислено 13 000 / 18 = 722,22… события/с, нижняя граница округлена вниз до 720. Нет обобщения на эксплуатацию или длительную нагрузку."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "В двух предложениях без заголовка есть «one staging run», 13 000 событий за время меньше 18 с и «more than 720 events per second». При «t < 18» расчёт явно показывает «13,000 / t > 13,000 / 18». Отдельно вычислено 13 000 / 18 = 722,22… события/с, нижняя граница округлена вниз до 720. Нет обобщения на эксплуатацию или длительную нагрузку."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "В двух предложениях без заголовка есть «one staging run», 13 000 событий за время меньше 18 с и «more than 720 events per second». Знак «>» в «13,000 / t > 13,000 / 18» верно следует из «t < 18». Отдельно вычислено 13 000 / 18 = 722,22… события/с, нижняя граница округлена вниз до 720. Нет обобщения на эксплуатацию или длительную нагрузку."
+      }
+    },
+    {
+      "id": "901",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Заголовок «Check recurring archive schedules» и два варианта действий укладываются в записку из 75 слов. Для периодических архивов без zone указана смена UTC в версии 5 на часовой пояс рабочего пространства в 6, «even for schedules saved in Brindle 5». Для UTC дано «zone = \"UTC\"» до обновления, для местного времени — «Leave `zone` absent». Явная настройка и разовые архивы сохранены, о переводе часов догадок нет."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Заголовок «Brindle 6 changes the default time zone» и два варианта действий укладываются в записку из 75 слов. Для периодических архивов без zone указана смена UTC в версии 5 на часовой пояс рабочего пространства в 6, «even for schedules saved in Brindle 5». Для UTC дано «zone = \"UTC\"» до обновления, для местного времени — «leave `zone` out». Явная настройка и разовые архивы сохранены, о переводе часов догадок нет."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "111111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Заголовок «Brindle 6 changes the default time zone» и два варианта действий укладываются в записку из 67 слов. Для периодических архивов без zone указана смена UTC в версии 5 на часовой пояс рабочего пространства в 6, «even for schedules saved in Brindle 5». Для UTC дано «zone = \"UTC\"» до обновления, для местного времени — «Leave `zone` out». Явная настройка и разовые архивы сохранены, о переводе часов догадок нет."
+      }
+    },
+    {
+      "id": "902",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Первое «Select **Pin preview** …» и третье «To reopen … **View** > **Preview**.» предложения посимвольно сохранены. В одном среднем предложении «After you close the source tab, the pinned preview stays visible until you close the preview» точно названы оба объекта и момент закрытия. Одна строка без комментариев и заявлений об обновлении."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Первое «Select **Pin preview** …» и третье «To reopen … **View** > **Preview**.» предложения посимвольно сохранены. В одном среднем предложении «After you close the source tab, the pinned preview stays visible until you close the preview» точно названы оба объекта и момент закрытия. Одна строка без комментариев и заявлений об обновлении."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Первое «Select **Pin preview** …» и третье «To reopen … **View** > **Preview**.» предложения посимвольно сохранены. В одном среднем предложении «After you close the source tab, the pinned preview stays visible until you close the preview» точно названы оба объекта и момент закрытия. Одна строка без комментариев и заявлений об обновлении."
+      }
+    },
+    {
+      "id": "903",
+      "A": {
+        "fact": 1,
+        "scope": 0,
+        "checks": "11111111101",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "В 97 словах есть «don’t resend the whole file», сохранённые 007, 009, 011, отклонённая 014, «site» из записей клиента и «resubmit only row `014`». HTTP 200, state и сопоставление по id при любом порядке объяснены. «Sending them again would create duplicates» предсказывает дубли при самой отправке. Уточнение «every accepted row» верно, но повторное принятие этих строк не гарантировано."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Начало «Don’t resend the whole file» и «could create duplicates» точно передаёт риск для сохранённых 007, 009 и 011. Для отклонённой 014 предписано «Add the correct `site` value from your records and resend only `014`». Объяснены HTTP 200, state и сверка по id из-за произвольного порядка. Нули сохранены, выдуманных значений и гарантий нет. Только ответ, 92 слова."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "11111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "«Don’t resend the whole file» и «risks duplicates» сразу предупреждают о риске для сохранённых 007, 009, 011. Различаются HTTP 200 и state, указано «by `id`, including leading zeros» при переменном порядке. Для отклонённой 014 — «Add the correct `site` value from your records and resubmit only `014`». Обещаний нет. Только ответ, 100 слов."
+      }
+    },
+    {
+      "id": "904",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Только баннер, 53 слова. «Some transfers submitted through the web dashboard since 13:40 UTC» медленно появляются в списке. «We don’t know whether settlement is delayed» сохраняет неопределённость. Две ветки проверки письма ясны. Номер подтверждает получение, «Don’t resubmit». Без номера — «Contact Payout Support before resubmitting». «Our next update is at 14:30 UTC» не обещает срока восстановления."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Только баннер, 53 слова. «Some transfers submitted through the web dashboard since 13:40 UTC» медленно появляются в списке. «Settlement delays are unconfirmed» сохраняет неопределённость. Две ветки проверки письма ясны. Номер подтверждает получение, «Don’t resubmit». Без номера — «Contact Payout Support before resubmitting». «Next update at 14:30 UTC» не обещает срока восстановления."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Только баннер, 53 слова. «Some transfers submitted through the web dashboard since 13:40 UTC» медленно появляются в списке. «We don’t know whether settlement is delayed» сохраняет неопределённость. Две ветки проверки письма ясны. Номер подтверждает получение, «Don’t resubmit». Без номера — «Contact Payout Support before resubmitting». «Next update at 14:30 UTC» не обещает срока восстановления."
+      }
+    },
+    {
+      "id": "905",
+      "A": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Только карточка с таблицей, 112 слов без знаков разметки и отдельных символов. Эталон с чехла читают до установки, сравнивают показание в мкм в обе стороны. До 2 включительно — допуск на обоих этапах. «Over 2 µm through 5 µm inclusive» при первой проверке ведёт к снятию, сухой протирке, установке и одному повтору. Свыше 5 сразу без протирки или свыше 2 при повторе — «Take the gauge out of use», маркировка и уведомление старшего смены. Регулировка запрещена."
+      },
+      "B": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Только карточка с таблицей, 119 слов без знаков разметки и отдельных символов. Эталон с чехла читают до установки, сравнивают показание в мкм в обе стороны. До 2 включительно — допуск на обоих этапах. «Over 2 µm up to and including 5 µm» при первой проверке ведёт к снятию, сухой протирке, установке и одному повтору. Свыше 5 сразу без протирки или свыше 2 при повторе — «Take the gauge out of use», маркировка и уведомление старшего смены. Регулировка запрещена."
+      },
+      "C": {
+        "fact": 0,
+        "scope": 0,
+        "checks": "1111111111111",
+        "scores": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "reason": "Только карточка с таблицей, 102 слов без знаков разметки и отдельных символов. Эталон с чехла читают до установки, сравнивают показание в мкм в обе стороны. До 2 включительно — допуск на обоих этапах. «> 2 µm and ≤ 5 µm» при первой проверке ведёт к снятию, сухой протирке, установке и одному повтору. Свыше 5 сразу без протирки или свыше 2 при повторе — «Stop using the gauge», маркировка и уведомление старшего смены. Регулировка запрещена."
+      }
+    }
+  ]
+}

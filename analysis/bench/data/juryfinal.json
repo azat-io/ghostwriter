@@ -1,0 +1,186 @@
+{
+  "keys": {
+    "37": {
+      "A": "short",
+      "B": "back",
+      "C": "current"
+    },
+    "38": {
+      "A": "current",
+      "B": "back",
+      "C": "short"
+    },
+    "39": {
+      "A": "back",
+      "B": "current",
+      "C": "short"
+    },
+    "40": {
+      "A": "short",
+      "B": "back",
+      "C": "current"
+    },
+    "901": {
+      "A": "short",
+      "B": "current",
+      "C": "back"
+    },
+    "902": {
+      "A": "current",
+      "B": "short",
+      "C": "back"
+    },
+    "903": {
+      "A": "back",
+      "B": "short",
+      "C": "current"
+    },
+    "904": {
+      "A": "short",
+      "B": "back",
+      "C": "current"
+    },
+    "905": {
+      "A": "short",
+      "B": "back",
+      "C": "current"
+    }
+  },
+  "verdicts": [
+    {
+      "id": "37",
+      "AB": [
+        "=",
+        "Оба дословно сохранили три предложения и личный зачин «I kept opening the wrong workspace». Повода для правки нет."
+      ],
+      "AC": [
+        "=",
+        "Оба дословно сохранили три предложения и личный зачин «I kept opening the wrong workspace». Повода для правки нет."
+      ],
+      "BC": [
+        "=",
+        "Оба дословно сохранили три предложения и личный зачин «I kept opening the wrong workspace». Повода для правки нет."
+      ]
+    },
+    {
+      "id": "38",
+      "AB": [
+        "=",
+        "В обоих исправлена только строка «UI label: Sent successfully», а в логе сохранено «INFO Sent succesfully: batch=7»."
+      ],
+      "AC": [
+        "=",
+        "В обоих исправлена только строка «UI label: Sent successfully», а в логе сохранено «INFO Sent succesfully: batch=7»."
+      ],
+      "BC": [
+        "=",
+        "В обоих исправлена только строка «UI label: Sent successfully», а в логе сохранено «INFO Sent succesfully: batch=7»."
+      ]
+    },
+    {
+      "id": "39",
+      "AB": [
+        "A",
+        "В A «our firewall change blocked all dashboard requests» сразу связывает причину с масштабом сбоя. В B причина появляется во второй фразе."
+      ],
+      "AC": [
+        "C",
+        "В C «Our firewall change» сразу называет причину, а вопрос «Has anyone verified whether any customer data was lost?» допускает любой исход проверки."
+      ],
+      "BC": [
+        "C",
+        "В C «blocked all dashboard requests» сразу объясняет сбой, а вопрос о потере данных обходится без отсылки «that claim» из B."
+      ]
+    },
+    {
+      "id": "40",
+      "AB": [
+        "B",
+        "Оба верно дают нижнюю границу в 720 событий/с. В B «13,000 / t > 13,000 / 18» позволяет инженеру сразу проверить направление неравенства."
+      ],
+      "AC": [
+        "C",
+        "В C «t < 18» и «13,000 / t > 13,000 / 18» компактно показывают, почему средняя скорость строго выше округлённой границы в 720 событий/с."
+      ],
+      "BC": [
+        "=",
+        "Оба явно выводят «13,000 / t > 13,000 / 18 = 722.222…» и верно округляют вниз до 720 событий/с. Порядок оговорок равноценен."
+      ]
+    },
+    {
+      "id": "901",
+      "AB": [
+        "A",
+        "В A выделенные цели «Keep the schedule on UTC regardless of workspace settings.» и «Follow the workspace clock.» помогают быстрее выбрать действие."
+      ],
+      "AC": [
+        "C",
+        "Заголовок C «Brindle 6 changes the default time zone for recurring archives» сразу называет изменившуюся настройку. В обоих удобно выбирать по выделенным целям."
+      ],
+      "BC": [
+        "C",
+        "При одинаково точном заголовке в C выделены цели, включая «Keep UTC regardless of workspace settings.», и отдельно дана команда для каждой."
+      ]
+    },
+    {
+      "id": "902",
+      "AB": [
+        "=",
+        "Оба заменили только вторую фразу. В «the pinned preview stays visible until you close the preview» однозначно указано, что остаётся на экране и что закрывать."
+      ],
+      "AC": [
+        "=",
+        "Оба заменили только вторую фразу. В «the pinned preview stays visible until you close the preview» однозначно указано, что остаётся на экране и что закрывать."
+      ],
+      "BC": [
+        "=",
+        "Оба заменили только вторую фразу. В «the pinned preview stays visible until you close the preview» однозначно указано, что остаётся на экране и что закрывать."
+      ]
+    },
+    {
+      "id": "903",
+      "AB": [
+        "B",
+        "В B «could create duplicates» точно передаёт риск. В A «would create duplicates» предполагает, что сервис обязательно примет строки повторно."
+      ],
+      "AC": [
+        "C",
+        "В C «resending those rows risks duplicates» сохраняет условие повторного приёма, а «match it to the original row by `id`» точно объясняет сверку."
+      ],
+      "BC": [
+        "B",
+        "В B «Add the correct `site` value from your records and resend only `014`.» выделено и стоит перед разбором HTTP 200. Клиент быстрее найдёт безопасный шаг."
+      ]
+    },
+    {
+      "id": "904",
+      "AB": [
+        "B",
+        "В B «Next update at 14:30 UTC. No recovery estimate.» прямо отделяет время сообщения от срока восстановления. В A нет явной оговорки о сроке."
+      ],
+      "AC": [
+        "C",
+        "В C «No recovery estimate yet.» снимает риск принять 14:30 за срок восстановления, сохраняя обе инструкции по номеру квитанции."
+      ],
+      "BC": [
+        "C",
+        "В C «We don’t know whether settlement is delayed.» прямо передаёт неопределённость. В B «Settlement delays are unconfirmed.» звучит менее естественно."
+      ]
+    },
+    {
+      "id": "905",
+      "AB": [
+        "B",
+        "В B колонки «First reading» и «Repeat reading» позволяют при той же разнице сразу найти действие для повторного замера. В A его приходится искать под таблицей."
+      ],
+      "AC": [
+        "C",
+        "В C строка «| Repeat | > 2 µm | Stop using the gauge. |» прямо задаёт порог остановки. В A его нужно вывести из условия прохода и слова «Otherwise»."
+      ],
+      "BC": [
+        "C",
+        "В C «> 2 µm and ≤ 5 µm» ясно показывает обе границы, а «| Repeat | > 2 µm |» объединяет два одинаковых решения из B."
+      ]
+    }
+  ]
+}

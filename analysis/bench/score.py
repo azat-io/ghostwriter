@@ -31,7 +31,7 @@ def split(i):
  return 'holdout' if 37<=i<=40 else 'reserve' if i>=901 else 'files' if 201<=i<=212 else 'dev' if i<=36 else 'contrast'
 def main(out):
  out.mkdir(exist_ok=True)
- runs={(r['id'],r['variant']):r for r in load(D/'runs.json')}
+ runs={(r['id'],r['variant']):r for r in load(D/'runs.json') if r['repeat']==1}
  for r in runs.values():assert hashlib.sha256(r['response'].encode()).hexdigest()==r['sha256']
  details={};pairs={};readers=collections.defaultdict(list)
  for r in load(D/'readers.json').values():
@@ -65,12 +65,12 @@ def main(out):
  for i,v in sorted(details):
   t=meta[i];rows.append([i,t['name'],t['genre'],language(i),split(i),v,*calc([(i,v)])])
  with (out/'tasks.csv').open('w') as f:
-  w=csv.writer(f);w.writerow(['id','task','genre','language','set','variant']+header);w.writerows(rows)
+  w=csv.writer(f,lineterminator='\n');w.writerow(['id','task','genre','language','set','variant']+header);w.writerows(rows)
  for mode in ['set','genre']:
   vals=collections.defaultdict(list)
   for i,v in sorted(details):vals[language(i),split(i) if mode=='set' else meta[i]['genre'],v].append((i,v))
   with (out/(mode+'.csv')).open('w') as f:
-   w=csv.writer(f);w.writerow(['lang',mode,'variant']+header)
+   w=csv.writer(f,lineterminator='\n');w.writerow(['lang',mode,'variant']+header)
    for k,keys in sorted(vals.items()):w.writerow([*k,*calc(keys)])
  inv={(i,frozenset([a,b])):w for i,a,b,w,_ in pairrows('2')}
  same=[inv[i,frozenset([a,b])]==w for i,a,b,w,_ in pairrows('1')]

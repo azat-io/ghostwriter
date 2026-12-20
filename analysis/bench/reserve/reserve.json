@@ -1,0 +1,136 @@
+[
+  {
+    "id": 901,
+    "name": "archive-cutover",
+    "prompt": "Edit the draft into a short upgrade note for people who schedule unattended archives. Give it a descriptive heading. Make it easy to decide whether to edit a schedule before upgrading. Use no more than 115 words including the heading. Deliver only the note.\n\nDraft\nAfter moving to Brindle 6, local time will be supported for archive operations. Existing schedules may need to be adjusted. You can specify the time zone to keep things working as expected. The new default provides more flexibility.\n\nRelease engineer's corrections\nThe change applies to recurring archives only. Brindle 5 treats a missing `zone` in a recurring schedule as UTC. In 6, an omitted `zone` means the workspace time zone, including for schedules saved in 5. Explicit values are honored in both releases. If a schedule with no `zone` must stay on UTC regardless of workspace settings, add the line `zone = \"UTC\"` to that schedule before upgrading. If following the workspace clock is the desired behavior, leave the field absent. One-time archives are unaffected. We have no guidance on how clock changes within a time zone are handled.",
+    "files": [],
+    "expectations": [
+      "Identifies Brindle 6 as the release that changes scheduling.",
+      "States that the old default for recurring schedules was UTC.",
+      "States that an omitted `zone` now selects the workspace time zone.",
+      "Includes previously saved recurring schedules in the change.",
+      "Explains that an explicit zone continues to apply.",
+      "Exempts one-time archives.",
+      "Gives the literal setting `zone = \"UTC\"` for a recurring schedule with no zone that must retain UTC.",
+      "Places the UTC edit before the upgrade.",
+      "Says to leave the zone absent if the workspace clock is desired.",
+      "Makes no claim about handling of daylight saving transitions.",
+      "Provides a descriptive heading.",
+      "Returns only an upgrade note of at most 115 words."
+    ],
+    "expected_output": "### Check recurring archive times before upgrading to Brindle 6\n\nIf a recurring schedule omits `zone`, Brindle 5 uses UTC. Brindle 6 uses the workspace time zone, even for schedules saved in version 5.\n\nFor schedules without a zone, choose which clock to follow.\n\n- To keep UTC regardless of workspace settings, add `zone = \"UTC\"` to the schedule before upgrading.\n- To follow the workspace clock, leave `zone` absent.\n\nSchedules with an explicit zone keep that setting. One-time archives are unaffected.",
+    "tags": [
+      "release-notes",
+      "migration",
+      "default-change",
+      "conditional-action"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 902,
+    "name": "preview-lifetime",
+    "prompt": "Our English help page is in translation freeze. A reviewer flagged only the second sentence of the paragraph below because the two uses of “it” leave the behavior unclear. Replace just that sentence with one unambiguous sentence. Return the entire paragraph as one line, with the first and third sentences exactly as supplied, including their Markdown. No commentary.\n\nCurrent paragraph\nSelect **Pin preview** to keep the preview beside the editor. When you close the source tab, it stays visible until you close it. To reopen a closed preview, use **View** > **Preview**.\n\nWhat the developer verified\nClosing the source tab leaves the pinned preview visible. It remains visible until the user closes the preview. The developer did not test whether the preview can refresh after the source tab closes.",
+    "files": [],
+    "expectations": [
+      "Preserves the first sentence exactly, including Markdown.",
+      "Preserves the third sentence exactly, including Markdown and the menu separator.",
+      "Uses exactly one sentence in place of the middle sentence.",
+      "Clearly identifies the source tab as the item closed first.",
+      "Clearly identifies the pinned preview as the item that stays visible.",
+      "Clearly identifies the user closing the preview as the endpoint.",
+      "Adds no claim about refreshing or other unverified behavior.",
+      "Returns only the three-sentence paragraph on one line."
+    ],
+    "expected_output": "Select **Pin preview** to keep the preview beside the editor. After you close the source tab, the pinned preview stays visible until you close the preview. To reopen a closed preview, use **View** > **Preview**.",
+    "tags": [
+      "minimal-edit",
+      "reference-clarity",
+      "protected-text",
+      "ui-help"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 903,
+    "name": "partial-import",
+    "prompt": "Turn this internal draft into a reply to a customer who asks, “I got HTTP 200, but I only see some of my items. Can I just send the file again?” Give a direct answer and a safe next step specific to this request. Keep it under 120 words. Return the customer reply only.\n\nDraft\nSuccess is denoted by transport-level completion in the normal way. There may be row-level issues. Please resolve as appropriate and resubmit.\n\nVerified request details\nThe original file had four rows in this order, identified by the strings \"007\", \"009\", \"011\", \"014\". The service returned HTTP 200 with the following body.\n{\"rows\":[{\"id\":\"011\",\"state\":\"saved\"},{\"id\":\"007\",\"state\":\"saved\"},{\"id\":\"014\",\"state\":\"rejected\",\"error\":\"missing site\"},{\"id\":\"009\",\"state\":\"saved\"}]}\n\nSupport notes\nHTTP 200 confirms the service processed the request. Check `state` on each result for the outcome. Results can come back in any order, so match by `id`. Leading zeros are significant. The endpoint creates a fresh item for every accepted row, even if an earlier submission had the same ID. Rejected rows create nothing. The customer needs to supply the correct `site` value from their own records. We cannot infer that value.",
+    "files": [],
+    "expectations": [
+      "Directly advises against resending the whole file.",
+      "Explains that HTTP 200 confirms request processing without guaranteeing every row was saved.",
+      "Identifies 007, 009 and 011 as the saved rows with their leading zeros intact.",
+      "Identifies 014 as the rejected row with its leading zero intact.",
+      "Explains that resubmitting saved rows can create duplicates.",
+      "Tells the customer to supply the missing `site` for 014 from their records.",
+      "Limits resubmission to the corrected row 014.",
+      "Directs the customer to use `id` to match results because order can vary.",
+      "Indicates that `state` gives the per-row outcome.",
+      "Invents no site value or promised retry outcome.",
+      "Returns only a customer-facing reply under 120 words."
+    ],
+    "expected_output": "Please don’t resend the whole file. Rows `007`, `009`, and `011` were saved. Sending them again could create duplicates.\n\nRow `014` was rejected because `site` was missing. Fill in the correct `site` from your records and send only the corrected row `014`.\n\nHTTP 200 means the service processed your request. Individual rows can still fail. Match results to your file by `id` because the order can change, then check each row’s `state` to see whether it was saved.",
+    "tags": [
+      "support-reply",
+      "structured-data",
+      "partial-success",
+      "duplicate-prevention"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 904,
+    "name": "lag-notice",
+    "prompt": "Rewrite this proposed status banner for payout operators checking whether a transfer needs to be submitted. It will appear above the payout list. Use at most 55 words total, including any heading. Return only the banner.\n\nProposed banner\nPayout outage. Transfers are stuck. We should have everything back by 14:30 UTC. You can try again later.\n\nIncident lead’s approved facts at 14:05 UTC\nSome transfers submitted through the web dashboard since 13:40 UTC are slow to appear in the payout list. We have not established whether settlement is delayed. For any transfer missing from the list, operators should check the confirmation email. A receipt number in that email means we received the submission. Do not resubmit it. If there is no receipt number, contact Payout Support before attempting another submission. The next status update is at 14:30 UTC. We have no recovery estimate. The banner has a separate, automatic last-updated timestamp.",
+    "files": [],
+    "expectations": [
+      "Describes a delay in appearance on the payout list.",
+      "Limits the observed issue to some web dashboard submissions since 13:40 UTC.",
+      "Directs operators to check the confirmation email for a receipt number.",
+      "Tells operators a receipt number confirms receipt of the submission.",
+      "Directs operators with a receipt number to avoid resubmitting.",
+      "Directs operators without a receipt number to contact Payout Support before retrying.",
+      "Identifies 14:30 UTC as the next update.",
+      "Does not assert that settlement has failed, is delayed, or is unaffected.",
+      "Does not give a recovery time.",
+      "Provides only banner copy totaling at most 55 words."
+    ],
+    "expected_output": "Some web dashboard transfers submitted since 13:40 UTC are slow to appear in the payout list. Check your confirmation email. A receipt number confirms we received your submission. Don’t resubmit it. Without a receipt number, contact Payout Support before retrying. Next update at 14:30 UTC.",
+    "tags": [
+      "incident-communication",
+      "scope",
+      "uncertainty",
+      "microcopy"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 905,
+    "name": "probe-check",
+    "prompt": "Edit the draft into a bench card for technicians checking a tabletop paper-thickness gauge at the start of a shift. They need to pick the correct action quickly, including at the limits. Use a compact table or short steps. Keep the card under 130 words and return only the card.\n\nDraft\nPut the reference strip in and see if the reading looks close to the number on the sleeve. Repeat if needed. If measurements seem off, the gauge may need adjustment.\n\nApproved procedure\nBefore inserting the reference strip, use the value printed on its sleeve as the reference. Compare the displayed thickness with that value in micrometres (µm). The difference counts the same in either direction. A difference up to and including 2 µm passes. Above 2 µm through exactly 5 µm, remove the strip, wipe it with a dry cloth, reinsert it and take one more reading. Above 5 µm on the initial check, skip the wipe and take the gauge out of use. On the repeat check, only a difference of 2 µm or less passes. Any larger repeat difference takes the gauge out of use. Whenever you take the gauge out of use, label it and notify the shift lead. Operators may not adjust the gauge.",
+    "files": [],
+    "expectations": [
+      "Specifies the sleeve value as the reference before inserting the strip.",
+      "Instructs the technician to insert the strip and compare the displayed thickness with the reference.",
+      "Uses the absolute difference in micrometres or makes both directions equally clear.",
+      "Passes an initial difference of 2 µm or less.",
+      "Routes an initial difference above 2 and at most 5 µm to a single repeat.",
+      "Orders removal, wiping the strip with a dry cloth, reinsertion and rereading correctly.",
+      "Takes the gauge out of use immediately for an initial difference above 5 µm.",
+      "Passes a repeat difference of 2 µm or less.",
+      "Takes the gauge out of use for any repeat difference above 2 µm.",
+      "Requires labeling any gauge taken out of use.",
+      "Requires notifying the shift lead for any gauge taken out of use.",
+      "Prohibits operator adjustment.",
+      "Returns only a bench card in short steps or a compact table under 130 words."
+    ],
+    "expected_output": "### Start-of-shift gauge check\n\n1. Read the reference thickness on the sleeve. Insert the strip.\n2. Find the absolute difference between the displayed thickness and the reference in µm.\n\n| First difference | Action |\n| --- | --- |\n| 2 µm or less | Pass. |\n| Over 2 µm through 5 µm inclusive | Repeat once as described below. |\n| Over 5 µm | Take the gauge out of use immediately. |\n\n**Repeat once**  \nRemove the strip, wipe it with a dry cloth, reinsert it and check again. A difference of 2 µm or less passes. Otherwise, take the gauge out of use.\n\nLabel any gauge taken out of use and notify the shift lead. Never adjust the gauge.",
+    "tags": [
+      "procedure",
+      "thresholds",
+      "measurement",
+      "exception-handling"
+    ],
+    "split": "dev"
+  }
+]

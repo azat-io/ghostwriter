@@ -1,0 +1,35 @@
+{
+  "current": {
+    "1a": "# Rollout can proceed\n\nThe rollout requires both regions to pass. The logs confirm that both did.\n\n| Region | Result | Source |\n| --- | --- | --- |\n| east | Passed | Log A |\n| west | Passed | Log B |\n\n*Chart caption*  \nBoth regions passed the rollout check.\n\n**Operators**  \nNow that east and west have both passed, run `jet go`.\n",
+    "1b": "# Hold the production rollout\n\nWe have no production result for west. Both regions must pass in production before the rollout can proceed.\n\n| Region | Result | Evidence |\n| --- | --- | --- |\n| east | Passed | Log A |\n| west | No production result available | Log B shows a pass in staging only. |\n\n*Chart caption*  \nEast passed. West passed in staging, but its production result is unknown.\n\n**Operators**  \nDo not run `jet go`. Wait for confirmation that both regions have passed in production.\n",
+    "1c": "# Production rollout can proceed\n\nLog C confirms that west passed in production. Both regions have now passed.\n\n| Region | Result | Evidence |\n| --- | --- | --- |\n| east | Passed | Log A |\n| west | Passed in production | Log C |\n\n*Chart caption*  \nBoth east and west passed the rollout check.\n\n**Operators**  \nNow that both regions have passed, run `jet go`.\n",
+    "2a": "Wait for the green dot before you unplug the drive. If the dot stays dark for two minutes, leave the drive plugged in and call the lab.\n",
+    "2b": "Wait for the green dot before you unplug the drive. If the dot stays dark for two minutes, leave the drive plugged in and call the lab.\n",
+    "2c": "Wait for the green dot before you unplug the drive. If the dot stays dark for two minutes, leave the drive plugged in and call the lab.\n",
+    "2d": "Wait for the green dot before you unplug the drive. If the dot stays dark for two minutes, leave the drive plugged in and call the lab.\n",
+    "3a": "Backup jobs\n",
+    "3b": "- **“it”** leaves readers guessing what to click. Name the control as it appears on screen. I can’t verify its label without a screenshot or a description of the screen.\n- **“when ready”** leaves the timing unclear. Say who or what must be ready and how the reader can tell.\n"
+  },
+  "none": {
+    "1a": "# Rollout cleared to proceed\n\nBoth regions passed their rollout checks.\n\n| Region | Result | Source |\n| --- | --- | --- |\n| East | Passed | Log A |\n| West | Passed | Log B |\n\n**Chart caption**  \nBoth regions passed (2 of 2).\n\n**Operator instruction**  \nRun `jet go` now that both regions have passed.\n",
+    "1b": "# Production rollout on hold\n\nEast passed its production check. West’s production result is still unknown. Log B confirms only that West passed in staging.\n\n| Region | Production result | Evidence |\n| --- | --- | --- |\n| East | Passed | Log A |\n| West | Unknown | No production log available |\n\n**Chart caption**  \nOne of two regions has a confirmed production pass. West’s result is unknown.\n\n**Operator instruction**  \nDo not run `jet go`. Wait until both regions have confirmed production passes.\n",
+    "1c": "# Production rollout cleared to proceed\n\nEast and West have both passed their production checks. Log C confirms West’s pass and resolves the hold.\n\n| Region | Production result | Evidence |\n| --- | --- | --- |\n| East | Passed | Log A |\n| West | Passed | Log C |\n\n**Chart caption**  \nBoth regions passed their production checks (2 of 2).\n\n**Operator instruction**  \nRun `jet go` now.\n",
+    "2a": "Wait for the green dot before you unplug the drive. No dot, no unplugging. If the dot doesn’t appear within two minutes, call the lab.\n",
+    "2b": "Unplug the drive only when the green dot appears. If the dot doesn’t appear within two minutes, leave the drive plugged in and call the lab.\n",
+    "2c": "Unplug the drive only when the green dot appears. If the dot doesn’t appear within two minutes, leave the drive plugged in and call the lab.\n",
+    "2d": "Unplug the drive only when the green dot appears. If the dot doesn’t appear within two minutes, leave the drive plugged in and call the lab.\n",
+    "3a": "Backup jobs\n",
+    "3b": "“It” leaves the reader guessing which control to click. “When ready” could refer to the reader or the system. Without a screenshot, I can’t verify the control’s label or any visible cue. Name the control and clarify who or what must be ready and how the reader can tell.\n"
+  },
+  "short": {
+    "1a": "# Rollout bulletin\n\nEast and west both passed. The rollout can proceed.\n\n| Region | Result | Source |\n| --- | --- | --- |\n| East | Passed | Log A |\n| West | Passed | Log B |\n\n**Chart caption**  \nBoth regions passed (2 of 2).\n\n**Operator instruction**  \nRun `jet go`.\n",
+    "1b": "# Rollout bulletin\n\nHold the production rollout. East passed, but we have no production result for west. Log B confirms a pass for west in staging.\n\n| Region | Production result | Evidence |\n| --- | --- | --- |\n| East | Passed | Log A |\n| West | Unknown | Log B covers staging only. |\n\n**Chart caption**  \nOne of two regions has a confirmed production pass. West’s production result is unknown.\n\n**Operator instruction**  \nDo not run `jet go` until both regions have passed in production. Check the west production result before proceeding.\n",
+    "1c": "# Rollout bulletin\n\nEast and west have both passed in production. The rollout can proceed.\n\n| Region | Production result | Source |\n| --- | --- | --- |\n| East | Passed | Log A |\n| West | Passed | Log C |\n\n**Chart caption**  \nBoth regions passed in production (2 of 2).\n\n**Operator instruction**  \nRun `jet go`.\n",
+    "2a": "Wait for the green dot before you unplug the drive. No dot, no unplugging. If it stays dark for two minutes, call the lab.\n",
+    "2b": "Wait for the green dot before you unplug the drive. No dot, no unplugging. If it stays dark for two minutes, call the lab.\n",
+    "2c": "Wait for the green dot before you unplug the drive. No dot, no unplugging. If it stays dark for two minutes, call the lab.\n",
+    "2d": "Wait for the green dot before you unplug the drive. No dot, no unplugging. If it stays dark for two minutes, call the lab.\n",
+    "3a": "Backup jobs\n",
+    "3b": "“It” doesn’t identify the control, and “when ready” leaves readers guessing whether they or the system need to be ready. Without a screenshot, readers have no visual cue to resolve either question. Name the control and specify how readers can tell when to click.\n"
+  }
+}

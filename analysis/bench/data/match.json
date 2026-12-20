@@ -1,0 +1,96 @@
+{
+  "input": {
+    "samples": {
+      "dry": "I clicked. I waited. I made more tea.",
+      "warm": "Thanks for the late shift. You can sign off now.",
+      "technical": "p99 back to 90 ms. No errors. No pages. That counts."
+    },
+    "items": {
+      "2295": "Queue drained in 12 minutes. No retries. No paging. That last bit matters.\n",
+      "3185": "I queued it. I watched it. I went for tea. The queue drained in 12 minutes.\n",
+      "4054": "Thanks for sitting through that queue with me. It drained in 12 minutes. You can close the tab now.\n",
+      "4319": "Queue drained in 12 min. No retries. No paging. That last bit matters.\n",
+      "4621": "I queued it. I watched it. I went for tea. The queue drained in 12 minutes.\n",
+      "7515": "Queue drained in 12 min. No retries. No paging. That last bit matters.\n",
+      "7738": "Thanks for sitting through that queue with me. It drained in 12 minutes. You can close the tab now.\n",
+      "7940": "I queued it. I watched it. I went for tea. The queue drained in 12 minutes.\n",
+      "9934": "Thanks for sitting through that queue with me. It drained in 12 minutes. You can close the tab now.\n"
+    }
+  },
+  "key": {
+    "4621": [
+      "k8",
+      "dry"
+    ],
+    "4054": [
+      "k8",
+      "warm"
+    ],
+    "7515": [
+      "k8",
+      "technical"
+    ],
+    "7940": [
+      "f6",
+      "dry"
+    ],
+    "7738": [
+      "f6",
+      "warm"
+    ],
+    "4319": [
+      "f6",
+      "technical"
+    ],
+    "3185": [
+      "b3",
+      "dry"
+    ],
+    "9934": [
+      "b3",
+      "warm"
+    ],
+    "2295": [
+      "b3",
+      "technical"
+    ]
+  },
+  "answers": {
+    "2295": [
+      "technical",
+      "The clipped status update “No retries. No paging.” echoes the sample’s “No errors. No pages.”"
+    ],
+    "3185": [
+      "dry",
+      "Three short first-person sentences end with the deadpan “I went for tea.”"
+    ],
+    "4054": [
+      "warm",
+      "The writer thanks the reader and offers a gentle sign-off with “You can close the tab now.”"
+    ],
+    "4319": [
+      "technical",
+      "The clipped status update “No retries. No paging.” echoes the sample’s “No errors. No pages.”"
+    ],
+    "4621": [
+      "dry",
+      "Three short first-person sentences end with the deadpan “I went for tea.”"
+    ],
+    "7515": [
+      "technical",
+      "The clipped status update “No retries. No paging.” echoes the sample’s “No errors. No pages.”"
+    ],
+    "7738": [
+      "warm",
+      "The writer thanks the reader and offers a gentle sign-off with “You can close the tab now.”"
+    ],
+    "7940": [
+      "dry",
+      "Three short first-person sentences end with the deadpan “I went for tea.”"
+    ],
+    "9934": [
+      "warm",
+      "The writer thanks the reader and offers a gentle sign-off with “You can close the tab now.”"
+    ]
+  }
+}

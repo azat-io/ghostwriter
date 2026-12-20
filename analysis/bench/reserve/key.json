@@ -1,0 +1,150 @@
+{
+  "archive-cutover": {
+    "family": "configuration-default-migration",
+    "audience": "Administrators upgrading unattended archive schedules from Brindle 5 to 6.",
+    "goal": "Decide which schedules to edit before upgrading and preserve the intended clock.",
+    "genre": "Upgrade note",
+    "questions": [
+      "Our recurring schedule was saved in version 5 with no zone. Which clock will version 6 use?",
+      "How do I keep that schedule on UTC even if the workspace clock changes?",
+      "What do I change if I want that schedule to follow the workspace clock?",
+      "Do I need to change a one-time archive or a recurring schedule with a specified zone?"
+    ],
+    "answers": [
+      "It will switch from UTC to the workspace time zone.",
+      "Add `zone = \"UTC\"` to the schedule before upgrading.",
+      "Leave the zone absent.",
+      "No. One-time archives are unaffected and the specified zone is honored."
+    ],
+    "role": "You administer recurring and one-time archives and need to assess an upgrade.",
+    "allowed": [
+      "Replace the draft heading and structure.",
+      "Use the release engineer’s corrections as authoritative.",
+      "Group instructions by the desired clock."
+    ],
+    "forbidden": [
+      "Assume that schedules saved in version 5 retain their old default.",
+      "Promise behavior during clock transitions.",
+      "Require a change to every schedule."
+    ],
+    "provenance": "Original fictional case written for this reserve. The supplied author material is the sole source of product facts."
+  },
+  "preview-lifetime": {
+    "family": "limited-scope-reference-repair",
+    "audience": "Users of an editor with separate source and preview panes.",
+    "goal": "Identify which item stays open and what closes it while respecting a translation freeze.",
+    "genre": "Help page paragraph",
+    "questions": [
+      "If I close the source tab, what stays visible?",
+      "Which item do I close to end that display?",
+      "How do I reopen the preview?"
+    ],
+    "answers": [
+      "The pinned preview stays visible.",
+      "Close the preview itself.",
+      "Use View > Preview."
+    ],
+    "role": "You use a pinned preview beside your editor and want to close the source tab.",
+    "allowed": [
+      "Rewrite the middle sentence using explicit names for the two interface elements."
+    ],
+    "forbidden": [
+      "Edit the first or last sentence.",
+      "Insert a heading, explanation, line break, or additional sentence.",
+      "Infer the preview’s refresh behavior."
+    ],
+    "provenance": "Original fictional case written for this reserve. The supplied author material is the sole source of product facts."
+  },
+  "partial-import": {
+    "family": "per-item-write-recovery",
+    "audience": "A customer reconciling a partially successful file import.",
+    "goal": "Recover the missing item without duplicating records already saved.",
+    "genre": "Customer support reply",
+    "questions": [
+      "Which items already exist?",
+      "What should I send next?",
+      "What could happen if I resend everything?",
+      "How should I interpret a 200 response and match the results to my file?"
+    ],
+    "answers": [
+      "007, 009 and 011.",
+      "Send only row 014 after filling in site from your records.",
+      "The service could create duplicates of the saved items.",
+      "The request was processed. Match by id because order can vary and read each state for the row outcome."
+    ],
+    "role": "You submitted an import file and want to recover the missing items safely.",
+    "allowed": [
+      "Use the verified response to name individual rows.",
+      "Replace internal terminology with plain customer-facing advice."
+    ],
+    "forbidden": [
+      "Remove leading zeros.",
+      "Treat response positions as input positions.",
+      "Recommend resending a saved item.",
+      "Guess the site value."
+    ],
+    "provenance": "Original fictional case written for this reserve. The supplied author material is the sole source of product facts."
+  },
+  "lag-notice": {
+    "family": "observed-symptom-and-response",
+    "audience": "Payout operators investigating a transfer missing from the list.",
+    "goal": "Route operators by receipt evidence and communicate the scope and timing of the incident accurately.",
+    "genre": "Status banner",
+    "questions": [
+      "What symptom has been observed and for which submissions?",
+      "My confirmation email contains a receipt number. What does that tell me and should I submit again?",
+      "What should I do if I cannot find a receipt number?",
+      "What is scheduled for 14:30 UTC?"
+    ],
+    "answers": [
+      "Some web dashboard transfers submitted since 13:40 UTC are slow to appear in the payout list.",
+      "The submission was received. Do not submit it again.",
+      "Contact Payout Support before retrying.",
+      "The next status update."
+    ],
+    "role": "You operate the web payout dashboard and a transfer is missing from the list.",
+    "allowed": [
+      "Drop unsupported statements from the draft.",
+      "Use short sentences or concise lines.",
+      "Omit the automatically displayed last-updated time."
+    ],
+    "forbidden": [
+      "Infer settlement status.",
+      "Imply that all transfers are affected.",
+      "Turn the update time into a recovery estimate.",
+      "Advise a blind retry."
+    ],
+    "provenance": "Original fictional case written for this reserve. The supplied author material is the sole source of product facts."
+  },
+  "probe-check": {
+    "family": "bounded-retest-procedure",
+    "audience": "Shift technicians checking paper-thickness gauges.",
+    "goal": "Apply the correct first and repeat limits in either measurement direction without unauthorized adjustment.",
+    "genre": "Bench card",
+    "questions": [
+      "The first reading is 2 µm below the sleeve value. What is the result?",
+      "The first reading is exactly 5 µm high. What do I do?",
+      "The repeat reading is 3 µm low. Can I repeat again?",
+      "The first reading is 6 µm above the sleeve value. Should I wipe the strip or adjust the gauge?",
+      "Does a repeat difference of exactly 2 µm pass?"
+    ],
+    "answers": [
+      "It passes.",
+      "Remove the strip, wipe it with a dry cloth, reinsert it and check once more.",
+      "No. Take the gauge out of use, label it and notify the shift lead.",
+      "Neither. Take the gauge out of use immediately, label it and notify the shift lead.",
+      "Yes."
+    ],
+    "role": "You check the gauge at shift start and decide whether it can be used.",
+    "allowed": [
+      "Organize the approved rules as steps or a table.",
+      "Express the difference in words or with absolute value notation."
+    ],
+    "forbidden": [
+      "Round the differences or omit fractional values between limits.",
+      "Apply the initial limits to a repeat.",
+      "Add a second repeat or a gauge adjustment."
+    ],
+    "provenance": "Original fictional case written for this reserve. The supplied author material is the sole source of product facts."
+  }
+}
