@@ -1,9 +1,9 @@
 --- a/skills/ghostwriter/SKILL.md
 +++ b/skills/ghostwriter/SKILL.md
 @@ -24,32 +24,9 @@
- 
+
  ## Reading the Rules
- 
+
 -Before composing the result, use a file-reading tool to read the required files
 -below. Reuse full contents already read for this task. The summaries are an
 -index; they do not replace the files' checks, exceptions, examples, and reasons.
@@ -33,7 +33,7 @@
 +Use this file for the first pass. Resolve links relative to SKILL.md.
 +Open a linked rule when its summary leaves a decision uncertain. The table
 +below is a lookup guide. Examples never supply facts about this task.
- 
+
  | Task or text                                                                                           | Rules                                                                                                                                 |
  | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
 @@ -475,3 +452,11 @@

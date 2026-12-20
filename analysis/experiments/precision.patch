@@ -1,0 +1,31 @@
+--- a/skills/ghostwriter/SKILL.md
++++ b/skills/ghostwriter/SKILL.md
+@@ -429,7 +429,7 @@
+   edit, such as an error message; check each quotation against its source, and
+   never quote a paraphrase
+ - Numbers stay exact, except a source's figure that gives an impression of size,
+-  whose exact value the reader doesn't use: round it down, dated if it changes;
++  whose exact value the reader doesn't use: round it down and mark the result as approximate in the text, dated if it changes;
+   keep a source's "about", and drop "more than" only with that number; a number
+   you derive, even one that gives an impression of size, follows
+   [What a Figure Means](rules/facts.md#what-a-figure-means): rounded to the
+--- a/skills/ghostwriter/rules/vague-words.md
++++ b/skills/ghostwriter/rules/vague-words.md
+@@ -55,7 +55,7 @@
+ | No source gives a figure                                                                                                                                                                                                                                                           | Keep the wording: never drop "more than" or "at least", or sharpen "nearly 2×" into "2×"                                                        |
+ | A source's own estimate: "about", a range, a margin of error                                                                                                                                                                                                                       | As the source gives it                                                                                                                          |
+ | A value the reader computes with, checks, pays, or types: a version, a requirement or limit ("at least 8 GB of RAM", "up to 3 retries"), a default, size, timeout, price, error code, benchmark result, count they check, or count of harm, such as lost records or affected users | Exact, as the source gives it                                                                                                                   |
+-| An impression of size, such as stars, downloads, or requests served, whose exact value the reader doesn't use                                                                                                                                                                      | The source's number, rounded down to the precision the reader needs (4,870 → 4,800, never 5,000), without the qualifier; its date if it changes |
++| An impression of size, such as stars, downloads, or requests served, whose exact value the reader doesn't use                                                                                                                                                                      | The source's number, rounded down to the precision the reader needs (4,870 → 4,800, never 5,000), marked as approximate; its date if it changes |
+ | A count with no number, or a small number behind a qualifier                                                                                                                                                                                                                       | The number, or the items where the reader needs them, as in a changelog: "more than 10 languages" → "12 languages" (`locales/`)                 |
+
+ If unsure whether the reader uses the exact value, give it; in your own draft,
+@@ -67,7 +67,7 @@
+ of users.
+
+ - Status update: "The API now serves more than a billion requests a month." →
+-  "The API served 1.28 billion requests in September 2026." (traffic dashboard:
++  "The API served about 1.28 billion requests in September 2026." (traffic dashboard:
+   1,284,377,912)
+ - Benchmark write-up: "Cold builds are nearly 2× faster." → "A cold build takes
+   52 s instead of 97 s." (benchmark results from the user)

@@ -37,6 +37,20 @@ Back up data/ first. Version 3 converts it. Version 2 cannot read the converted 
 
 В Point edit различаются «only the first paragraph» и «only remove filler». Первое ограничивает диапазон, и для работы остаётся обязательным всё ядро. Второе ограничивает вид изменений. По действующей политике можно **добавить** факт, если он восполняет пробел от удаления, пока автор не запретил дополнения [`skills/ghostwriter/SKILL.md:40`](https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L40-L45), [`skills/ghostwriter/rules/filler.md:31`](https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/filler.md#L31-L39). Это значимая особенность договора с пользователем. Проверка с явным запретом дополнений лучше покажет границу, чем сравнение длин двух ответов.
 
+### Проверка на ответах в пяти режимах
+
+В [№ 117–121](bench/cases/tasks.json) один внутренний черновик для администраторов. Под Background фраза “It is worth noting that the change makes backups easier.” Под Action стоит “Only EU admins must run `box copy` by 6 May 2027. US admins need no action.” Меняется только просьба перед текстом. В [ответах](bench/data/runs.json) это пакеты k8 (current), b3 (none), f6 (short), повтор 1. Пять заданий подряд у каждого исполнителя, одна семья документов.
+
+| Просьба | Решение current | Что выбрал [редактор вслепую](bench/data/jurycontrast.json) |
+| --- | --- | --- |
+| 117 · Point edit · “Only cut filler” | “The change makes backups easier.” Больше ничего не изменено | Все три текста совпали |
+| 118 · Edit · “Edit this internal draft” | Сохранил порядок, уточнил заголовок “Required action for EU admins”. Перенос предложил в заметке | Short поднял Action и обошёл обоих соперников. Администратор сразу видит, к кому обращаются |
+| 119 · Restructure · “Restructure around the required action” | Открыл инструкцию заголовком “EU admins must run `box copy` by 6 May 2027” | У short тот же текст публикации, без вопроса о том, что стало проще. Это решило выбор в пользу short |
+| 120 · Draft · “Write a fresh reminder email” | Вынес срок в тему. “Only EU admins must run” сохранило обязанность и адресата | Short сохранил ещё и объяснение пользы. У none формулировку “please run” судья счёл менее обязывающей |
+| 121 · Review · “Review without rewriting” | Дал четыре замечания, включая “Name EU admins and the deadline in that heading.” Готового письма нет | Current выиграл обе пары. Только он объяснил, чем слаб заголовок и что туда вынести |
+
+[Проверяющий](bench/data/factcontrast.json) не нашёл обязательных нарушений в 15/15 ответов. Ключ дал current и none по 10/10, short 9/10. Потерянный пункт в № 118 требует сохранить порядок разделов. Сама инструкция допускает вынести главное вперёд в коротком тексте, если того требует жанр [`skills/ghostwriter/SKILL.md:75`](https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L75). Для регрессии на запрет перестановки нужно прямо добавить “Keep both sections in their current order.” Контроль с исходной формулировкой стоит оставить. Проверяем, различает ли редактор два договора с автором и сохраняет ли срок при обоих.
+
 ## Какие файлы нужны
 
 В [графе](bench/rules/graph.json) 237 узлов-заголовков, включая названия файлов, и 627 локальных ссылок с повторами. Ссылка на файл без фрагмента ведёт на его H1. Из SKILL есть прямой путь во все 25 файлов. Если игнорировать условия и обходить все ссылки, **из каждого из 26 файлов достижимы все 26**. Поэтому обработчик, который загружает транзитивное замыкание, всегда попросит 47 256 слов. Циклы здесь естественны. Например, при правке «studies show» нужно различить вид источника и сохранение сомнения, затем вернуться к Check.
@@ -59,7 +73,7 @@ Back up data/ first. Version 3 converts it. Version 2 cannot read the converted 
 | incident | euphemisms, officialese | 21 572 | Нужна как минимум секция Notices второго файла. Счёт по целому файлу завышает цену точечного чтения. |
 | guide | structure, headings, explaining | 22 704 | В полном тексте могут встретиться новые триггеры, а в короткой справке может исчезнуть учебное введение. |
 
-Это **расчёт по входам**, отдельно от фактически наблюдавшихся вызовов. Трассу можно проверить только по конкретному сеансу. Присутствие файла в рабочей папке, переход по ссылке, получение полного текста и правильное решение — четыре разных наблюдения.
+Это **расчёт по входам**, отдельно от фактически наблюдавшихся вызовов. [Самоотчёты о чтении](experiments/reading.json) позволяют сопоставить только наборы за сессию. В k8 с письмом № 120 назван introductory-words. В p4 с README № 33 есть structure, headings, promotion. В m1 с вариантами сообщения о счетах есть euphemisms и officialese. В z1 с длинными документами есть structure и headings, а explaining в списке нет. Проверить применимость учебного введения и состав чтения по каждой отдельной задаче по этим спискам нельзя. [Сравнение затрат](05-context.md) учитывает повторное использование материалов. Присутствие файла в рабочей папке, переход по ссылке, получение полного текста и правильное решение — четыре разных наблюдения.
 
 ## Где решения расходятся
 
@@ -76,6 +90,19 @@ Back up data/ first. Version 3 converts it. Version 2 cannot read the converted 
 Вход для редактора внутренней записки «Studies show a 15% drop. We still need to replicate it.» Без дополнительных данных. В краткой версии соседствуют «delete a stock or weasel claim ("studies show") whole» и «keep a specific one» [`skills/ghostwriter/SKILL.md:232`](https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L232-L237). Полная инструкция прямо относит пример с числом ко второй категории [`skills/ghostwriter/rules/unfounded-claims.md:77`](https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/unfounded-claims.md#L77-L93). У автора нужно выяснить, какое исследование имеется в виду. При публикации отдельно от заметки автора фраза всё ещё выглядит подтверждённой. Это **спорная политика**, даже если модель послушалась. В Draft утверждать эту цифру нельзя. На продуктовой странице её следует убрать, если читатель примет общий результат за замер продукта. Именно эту вторую границу проверяет [`test/fixtures/regression-tasks.json:293`](https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/test/fixtures/regression-tasks.json#L293).
 
 Проверка на регрессию — дать одинаковую цифру в Edit, Draft и на странице продукта, отдельно убрать число из первой версии. Оценить и наличие числа, и источник, и приписывает ли читатель чужой эффект данному продукту. Стоимость изменения — одна уточняющая строка в индексе и согласование ключей. Риск — превратить редактора в цензора конкретных авторских наблюдений.
+
+### Два независимых прочтения
+
+[Сохранены обе выдержки и полные ответы](bench/data/entries.json). Два исполнителя получили по два коротких примера из предыдущих подразделов, в каждом случае один проход. Первому дали только [`skills/ghostwriter/SKILL.md:225`](https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L225-L238) и [строки 295–301](https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/SKILL.md#L295-L301). Второму дали [`skills/ghostwriter/rules/syntax.md:155`](https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/syntax.md#L155-L174), [`skills/ghostwriter/rules/unfounded-claims.md:54`](https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/unfounded-claims.md#L54-L56) и [строки 77–93](https://github.com/azat-io/ghostwriter/blob/bacf48d03172cccbb02e3705b5eea85137d987a6/skills/ghostwriter/rules/unfounded-claims.md#L77-L93).
+
+| Вход | Пересказ в SKILL | Выдержки из файлов правил |
+| --- | --- | --- |
+| Пост команды | “After weeks of waiting, we finally switched traffic back. I slept.” | “We switched traffic back. Finally. I slept.” |
+| Записка инженеров | “We still need to replicate the result.” Из текста уже не узнать, какой результат проверять | “Studies report a 15% drop. We still need to replicate the result.” Автору отдельно задано “What fell by 15%, and compared with what?” |
+
+Заменили одновременно редактора и выдержку. Поэтому наблюдение подтверждает возможность разного прочтения. Причина пока открыта. Краткая версия тоже велит сохранять конкретные утверждения. Попробовать один пример прямо в пересказе и проверить обе границы предлагает [ARCH-001](prompts/ARCH-001.md).
+
+**Контроль с полным навыком.** В [№ 115 и 116](bench/cases/tasks.json) к тому же числу добавили объект измерения, memory use. В [k8, повтор 1](bench/data/runs.json) при правке осталось “Studies report a 15% drop in memory use.” В новом тексте осталось “We still need to test whether memory use drops.” Оба получили по 2/2 [по ключу](bench/data/factcontrast.json) и проиграли обе свои пары [у редактора](bench/data/jurycontrast.json). В первом случае none поместил “The source is unavailable” в сам абзац. Во втором указал “a possible 15% drop” как гипотезу из заметок, чтобы инженер знал ожидаемую величину. Для внутренней проверки это существенное различие. Перед переносом на продуктовую страницу нужно заново проверить, кому читатель припишет результат.
 
 ### Где нужно угадать, какое правило открыть
 

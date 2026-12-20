@@ -45,7 +45,7 @@ D=$(mktemp -d)
 git fetch origin refs/heads/analysis/2026-12
 AUDIT=$(git rev-parse FETCH_HEAD)
 git show "$AUDIT:analysis/04-evaluation.md" | head -n 15
-git archive "$AUDIT" analysis/bench analysis/experiments analysis/examples | tar -x -C "$D"
+git archive "$AUDIT" analysis | tar -x -C "$D"
 A="$D/analysis"
 ```
 

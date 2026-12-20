@@ -1,6 +1,6 @@
 # TEST-001 · Проверять версию источника в задаче с файлами
 
-Работай в Ghostwriter на свежем main как отдельная сессия Claude Code. Задача — реализация. Серьёзность high, приоритет must, размер M. Читатель получает команду для другой ревизии, а все ожидания зелёные. Риск — низкий для фактов, голоса и области правки текста. Зависимости — BUG-001 EVAL-001. Сначала проверь их состояние.
+Работай в Ghostwriter на свежем main как отдельная сессия Claude Code. Задача — реализация. Серьёзность high, приоритет must, размер M. Читателю советуют флаг, подтверждённый во вложениях только для другой ревизии, а все ожидания зелёные. Риск — низкий для фактов, голоса и области правки текста. Зависимости — BUG-001 EVAL-001. Сначала проверь их состояние.
 
 ## Где искать
 
@@ -51,7 +51,7 @@ D=$(mktemp -d)
 git fetch origin refs/heads/analysis/2026-12
 AUDIT=$(git rev-parse FETCH_HEAD)
 git show "$AUDIT:analysis/03-quality.md" | head -n 15
-git archive "$AUDIT" analysis/bench analysis/experiments analysis/examples | tar -x -C "$D"
+git archive "$AUDIT" analysis | tar -x -C "$D"
 A="$D/analysis"
 ```
 

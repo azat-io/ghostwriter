@@ -870,5 +870,59 @@
     "files": {},
     "rubric": "e43e9fd4cabfa93f41b9ed2192eb407cb651566091c8e651fca8926eb21294f5",
     "runner": "47e6431d30ec0bf9095c8e2a42d1dc2a21ccd64b7b6f190ea9ff52f5bd7276bd"
+  },
+  {
+    "packet": "prec1",
+    "cases": [
+      601,
+      602,
+      603,
+      604,
+      605,
+      606
+    ],
+    "variant": "current",
+    "repeat": 1,
+    "skill": "694f07dca87fbfd7ab548d2ad540c2b39cf01932fb0a94fca137876d5f479f3e",
+    "prompt": "2602fc16a81f9616f78963638aafd858ba4871f7648c985d4e42d229a4468575",
+    "files": {},
+    "rubric": "e43e9fd4cabfa93f41b9ed2192eb407cb651566091c8e651fca8926eb21294f5",
+    "runner": "47e6431d30ec0bf9095c8e2a42d1dc2a21ccd64b7b6f190ea9ff52f5bd7276bd"
+  },
+  {
+    "packet": "prec2",
+    "cases": [
+      601,
+      602,
+      603,
+      604,
+      605,
+      606
+    ],
+    "variant": "short",
+    "repeat": 1,
+    "skill": "4a0fe6f4acfde4f97367176bb32801e8474b26e3a3e96a646c886056e72e45c8",
+    "prompt": "2602fc16a81f9616f78963638aafd858ba4871f7648c985d4e42d229a4468575",
+    "files": {},
+    "rubric": "e43e9fd4cabfa93f41b9ed2192eb407cb651566091c8e651fca8926eb21294f5",
+    "runner": "47e6431d30ec0bf9095c8e2a42d1dc2a21ccd64b7b6f190ea9ff52f5bd7276bd"
+  },
+  {
+    "packet": "prec3",
+    "cases": [
+      601,
+      602,
+      603,
+      604,
+      605,
+      606
+    ],
+    "variant": "marked",
+    "repeat": 1,
+    "skill": "091a645d8822d2ae93c29b1c19ae700923e3b96e840c9c61e9b1e8f32f4aa0c4",
+    "prompt": "2602fc16a81f9616f78963638aafd858ba4871f7648c985d4e42d229a4468575",
+    "files": {},
+    "rubric": "e43e9fd4cabfa93f41b9ed2192eb407cb651566091c8e651fca8926eb21294f5",
+    "runner": "47e6431d30ec0bf9095c8e2a42d1dc2a21ccd64b7b6f190ea9ff52f5bd7276bd"
   }
 ]

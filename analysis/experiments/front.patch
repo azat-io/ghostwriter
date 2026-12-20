@@ -3,7 +3,7 @@
 @@ -22,34 +22,19 @@
  text lacks facts, cases, or examples its reader needs, add them from a source
  within the user's scope, or name the gap.
- 
+
 +## Check the decision
 +
 +Trace each instruction back to its conditions and units. Read the title
@@ -13,7 +13,7 @@
 +Keep the original when your change fixes no concrete problem.
 +
  ## Reading the Rules
- 
+
 -Before composing the result, use a file-reading tool to read the required files
 -below. Reuse full contents already read for this task. The summaries are an
 -index; they do not replace the files' checks, exceptions, examples, and reasons.
@@ -43,6 +43,6 @@
 +Use this file for the first pass. Resolve links relative to SKILL.md.
 +Open a linked rule when its summary leaves a decision uncertain. The table
 +below is a lookup guide. Examples never supply facts about this task.
- 
+
  | Task or text                                                                                           | Rules                                                                                                                                 |
  | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |

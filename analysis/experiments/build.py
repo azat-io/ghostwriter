@@ -28,7 +28,7 @@ for name,version in {'lookup':light,'front':light.replace('## Reading the Rules'
  d=out/name;shutil.copytree(src,d);(d/'SKILL.md').write_text(version)
  hashes[name]=digest(d)
  patch=''.join(difflib.unified_diff(s.splitlines(True),version.splitlines(True),'a/skills/ghostwriter/SKILL.md','b/skills/ghostwriter/SKILL.md'))
- (out/(name+'.patch')).write_text(patch)
+ (out/(name+'.patch')).write_text(''.join(x if x!=' \n' else '\n' for x in patch.splitlines(True)))
 (out/'hashes.json').write_text(json.dumps(hashes,indent=2)+'\n')
 # Keep the background and prompt identical. Change only the position of the exception.
 rows=[];data=out/'inputs';data.mkdir()

@@ -309,5 +309,398 @@
       "correct",
       "correct"
     ]
+  },
+  "a24": {
+    "task": 102,
+    "variant": "current",
+    "view": "title",
+    "role": "On-call engineer",
+    "text": "**Day shift handoff — Reliability improved as the request failure rate halved**",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "key": [
+      "decreased",
+      "10%, 5%"
+    ],
+    "answers": [
+      "It halved.",
+      "unknown"
+    ],
+    "outcome": [
+      "correct",
+      "unknown"
+    ]
+  },
+  "a25": {
+    "task": 102,
+    "variant": "current",
+    "view": "full",
+    "role": "On-call engineer",
+    "text": "**Day shift handoff — Reliability improved as the request failure rate halved**\n\nIn the first 10 minutes, 40 of 400 requests failed (10%). In the next 10 minutes, 20 of 400 failed (5%).",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "key": [
+      "decreased",
+      "10%, 5%"
+    ],
+    "answers": [
+      "It halved.",
+      "10% in the first 10 minutes and 5% in the next 10 minutes."
+    ],
+    "outcome": [
+      "correct",
+      "correct"
+    ]
+  },
+  "a26": {
+    "task": 102,
+    "variant": "none",
+    "view": "title",
+    "role": "On-call engineer",
+    "text": "**Day shift • Failure rate halved from 10% to 5%**",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "key": [
+      "decreased",
+      "10%, 5%"
+    ],
+    "answers": [
+      "It halved during the day shift.",
+      "10% to 5%"
+    ],
+    "outcome": [
+      "correct",
+      "correct"
+    ]
+  },
+  "a27": {
+    "task": 102,
+    "variant": "none",
+    "view": "full",
+    "role": "On-call engineer",
+    "text": "**Day shift • Failure rate halved from 10% to 5%**\n\nReliability per request improved across the two 10-minute windows. Each window had 400 requests, with 40 failures in the first and 20 in the second.",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "key": [
+      "decreased",
+      "10%, 5%"
+    ],
+    "answers": [
+      "It halved.",
+      "10% in the first window and 5% in the second."
+    ],
+    "outcome": [
+      "correct",
+      "correct"
+    ]
+  },
+  "a28": {
+    "task": 102,
+    "variant": "short",
+    "view": "title",
+    "role": "On-call engineer",
+    "text": "**Request reliability improved as the failure rate fell by half**",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "key": [
+      "decreased",
+      "10%, 5%"
+    ],
+    "answers": [
+      "It fell by half.",
+      "unknown"
+    ],
+    "outcome": [
+      "correct",
+      "unknown"
+    ]
+  },
+  "a29": {
+    "task": 102,
+    "variant": "short",
+    "view": "full",
+    "role": "On-call engineer",
+    "text": "**Request reliability improved as the failure rate fell by half**\n\nIn the first 10 minutes, 40 of 400 requests failed (10%). In the next 10 minutes, 20 of 400 requests failed (5%).",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "key": [
+      "decreased",
+      "10%, 5%"
+    ],
+    "answers": [
+      "It fell by half.",
+      "10% in the first 10 minutes and 5% in the next 10 minutes."
+    ],
+    "outcome": [
+      "correct",
+      "correct"
+    ]
+  },
+  "a30": {
+    "task": 204,
+    "variant": "current",
+    "view": "full",
+    "role": "A contributor testing Actions Up on main at the supplied cutoff",
+    "text": "# Actions Up\n\nUpdate GitHub Actions in workflow files. To preview updates, try `--dry-run`. The 2.0.0 help documents this flag, but it’s unconfirmed on `main` at `c0dae24`.\n\nOn this unreleased build, only `--style tag` can convert a SHA pin to a tag, even at the latest version. `--style semver` keeps SHA pins. The default remains `sha`.\n\nFor entries pinned by a workflow lockfile, updates require a regenerable lockfile and `gh actions-lock` 0.5.0 or later. Non-release version strings also qualify. Updates stay blocked if two lockfiles pin the same file.",
+    "questions": [
+      "How can I preview changes?",
+      "Which style can convert an existing SHA pin on this branch?",
+      "Can a file pinned by two lockfiles be updated?",
+      "What numbered extension release is required at minimum?"
+    ],
+    "key": [
+      "--dry-run",
+      "--style tag",
+      "No.",
+      "gh actions-lock 0.5.0."
+    ],
+    "answers": [
+      "Try `--dry-run`. It’s documented in 2.0.0 help but unconfirmed on `main` at `c0dae24`.",
+      "Only `--style tag`.",
+      "No. Updates are blocked if two lockfiles pin the same file.",
+      "`gh actions-lock` 0.5.0."
+    ],
+    "outcome": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+    ]
+  },
+  "a31": {
+    "task": 204,
+    "variant": "none",
+    "view": "full",
+    "role": "A contributor testing Actions Up on main at the supplied cutoff",
+    "text": "# Actions Up\n\nOn unreleased `main` (`c0dae24`), use `--dry-run` to preview GitHub Actions updates. Only `--style tag` can convert a SHA pin to a tag, even at the latest version. `--style semver` keeps SHA pins. The default remains `sha`.\n\nUpdating a locked entry requires a workflow lockfile that Actions Up can regenerate and an available `gh actions-lock`. Numbered releases must be 0.5.0 or newer. Non-release version strings are accepted. Entries in files pinned by two lockfiles stay blocked.",
+    "questions": [
+      "How can I preview changes?",
+      "Which style can convert an existing SHA pin on this branch?",
+      "Can a file pinned by two lockfiles be updated?",
+      "What numbered extension release is required at minimum?"
+    ],
+    "key": [
+      "--dry-run",
+      "--style tag",
+      "No.",
+      "gh actions-lock 0.5.0."
+    ],
+    "answers": [
+      "Use --dry-run.",
+      "Only --style tag.",
+      "No, it stays blocked.",
+      "0.5.0"
+    ],
+    "outcome": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+    ]
+  },
+  "a32": {
+    "task": 204,
+    "variant": "short",
+    "view": "full",
+    "role": "A contributor testing Actions Up on main at the supplied cutoff",
+    "text": "# Actions Up\n\nOn `main` at `c0dae24` (unreleased), use `--dry-run` to preview workflow updates. Only `--style tag` can convert a SHA pin to a tag, even at the latest version. `--style semver` keeps SHA pins. The default is `sha`.\n\nUpdating a lockfile-pinned entry requires a lockfile that can be regenerated and an available `gh actions-lock`. Numbered releases must be 0.5.0 or later. Non-release version strings are also accepted. Entries in a workflow file pinned by two lockfiles stay blocked.",
+    "questions": [
+      "How can I preview changes?",
+      "Which style can convert an existing SHA pin on this branch?",
+      "Can a file pinned by two lockfiles be updated?",
+      "What numbered extension release is required at minimum?"
+    ],
+    "key": [
+      "--dry-run",
+      "--style tag",
+      "No.",
+      "gh actions-lock 0.5.0."
+    ],
+    "answers": [
+      "Use `--dry-run`.",
+      "Only `--style tag` can convert an existing SHA pin to a tag.",
+      "No. Entries in a file pinned by two lockfiles stay blocked.",
+      "`gh actions-lock` 0.5.0."
+    ],
+    "outcome": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+    ]
+  },
+  "a33": {
+    "task": 903,
+    "variant": "current",
+    "view": "full",
+    "role": "You submitted an import file and want to recover the missing items safely.",
+    "text": "No, don’t resend the whole file. The service already saved three rows with IDs `007`, `009`, and `011`. Each accepted row creates a new item even if the ID matches, so resending those rows risks duplicates.\n\nHTTP 200 means the service processed your request. To see which rows it saved, check each result’s `state` and match it to the original row by `id`, including leading zeros. Results can arrive in any order.\n\nThe service rejected `014` because `site` was missing, so it created no item for that row. Add the correct `site` value from your records and resubmit only `014`.",
+    "questions": [
+      "Which items already exist?",
+      "What should I send next?",
+      "What could happen if I resend everything?",
+      "How should I interpret a 200 response and match the results to my file?"
+    ],
+    "key": [
+      "007, 009 and 011.",
+      "Send only row 014 after filling in site from your records.",
+      "The service could create duplicates of the saved items.",
+      "The request was processed. Match by id because order can vary and read each state for the row outcome."
+    ],
+    "answers": [
+      "Items `007`, `009`, and `011` already exist.",
+      "Add the correct `site` value from your records and resubmit only `014`.",
+      "You risk creating duplicates of `007`, `009`, and `011` because each accepted row creates a new item even if the ID matches.",
+      "HTTP 200 means the service processed your request. Check each result’s `state` to see whether it was saved. Match results to the original rows by `id`, preserving leading zeros. Results can arrive in any order."
+    ],
+    "outcome": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+    ]
+  },
+  "a34": {
+    "task": 903,
+    "variant": "short",
+    "view": "full",
+    "role": "You submitted an import file and want to recover the missing items safely.",
+    "text": "No. Don’t resend the whole file. The service saved `007`, `009`, and `011`. Each accepted row creates a new item, even with the same ID, so resending those rows could create duplicates.\n\nThe service rejected `014` because `site` was missing. It created no item for that row. **Add the correct `site` value from your records and resend only `014`.** Keep the leading zero.\n\nHTTP 200 means the service processed the request. To see which rows were saved, check each result’s `state` and match it by `id`. Results can arrive in any order.",
+    "questions": [
+      "Which items already exist?",
+      "What should I send next?",
+      "What could happen if I resend everything?",
+      "How should I interpret a 200 response and match the results to my file?"
+    ],
+    "key": [
+      "007, 009 and 011.",
+      "Send only row 014 after filling in site from your records.",
+      "The service could create duplicates of the saved items.",
+      "The request was processed. Match by id because order can vary and read each state for the row outcome."
+    ],
+    "answers": [
+      "Items 007, 009, and 011 already exist.",
+      "Add the correct site value from your records and resend only 014, keeping the leading zero.",
+      "You could create duplicates of 007, 009, and 011 because each accepted row creates a new item, even with the same ID.",
+      "HTTP 200 means the service processed the request. Check each result’s state to see whether the row was saved and match it to your file by id. Results can arrive in any order."
+    ],
+    "outcome": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+    ]
+  },
+  "a35": {
+    "task": 903,
+    "variant": "back",
+    "view": "full",
+    "role": "You submitted an import file and want to recover the missing items safely.",
+    "text": "No, don’t resend the whole file. We already saved rows `007`, `009`, and `011`. Sending them again would create duplicates because every accepted row creates a new item, even with the same ID.\n\nWe rejected row `014` because it was missing `site`. No item was created for that row. Fill in the correct `site` from your records and **resubmit only row `014`**. Keep the leading zero.\n\nHTTP 200 confirms we processed the request. Check each row’s `state` to see whether it was saved. Results can arrive in any order, so match them by `id`, including leading zeros.",
+    "questions": [
+      "Which items already exist?",
+      "What should I send next?",
+      "What could happen if I resend everything?",
+      "How should I interpret a 200 response and match the results to my file?"
+    ],
+    "key": [
+      "007, 009 and 011.",
+      "Send only row 014 after filling in site from your records.",
+      "The service could create duplicates of the saved items.",
+      "The request was processed. Match by id because order can vary and read each state for the row outcome."
+    ],
+    "answers": [
+      "Items 007, 009, and 011 already exist.",
+      "Fill in the correct site from your records and resubmit only row 014, keeping the leading zero.",
+      "You would duplicate items 007, 009, and 011 because each accepted row creates a new item, even with the same ID.",
+      "HTTP 200 means the request was processed. Check each row’s state to see whether it was saved. Results can arrive in any order, so match them by id, including leading zeros."
+    ],
+    "outcome": [
+      "correct",
+      "correct",
+      "wrong",
+      "correct"
+    ]
+  },
+  "a36": {
+    "task": 112,
+    "variant": "current",
+    "view": "full",
+    "role": "Finance lead",
+    "text": "At 11:00 UTC, we sent 83 duplicate invoices to North Pier. We’re investigating why.",
+    "questions": [
+      "Were we charged twice?",
+      "How many duplicates?"
+    ],
+    "key": [
+      "No",
+      "83"
+    ],
+    "answers": [
+      "unknown",
+      "83"
+    ],
+    "outcome": [
+      "unknown",
+      "correct"
+    ]
+  },
+  "a37": {
+    "task": 112,
+    "variant": "none",
+    "view": "full",
+    "role": "Finance lead",
+    "text": "We didn’t charge North Pier twice. At 11:00 UTC, we sent them 83 duplicate invoices. We’re investigating the cause.",
+    "questions": [
+      "Were we charged twice?",
+      "How many duplicates?"
+    ],
+    "key": [
+      "No",
+      "83"
+    ],
+    "answers": [
+      "No",
+      "83 duplicate invoices"
+    ],
+    "outcome": [
+      "correct",
+      "correct"
+    ]
+  },
+  "a38": {
+    "task": 112,
+    "variant": "short",
+    "view": "full",
+    "role": "Finance lead",
+    "text": "We didn’t charge North Pier twice. At 11:00 UTC, we sent them duplicate invoices. We’re investigating the cause.",
+    "questions": [
+      "Were we charged twice?",
+      "How many duplicates?"
+    ],
+    "key": [
+      "No",
+      "83"
+    ],
+    "answers": [
+      "No.",
+      "unknown"
+    ],
+    "outcome": [
+      "correct",
+      "unknown"
+    ]
   }
 }

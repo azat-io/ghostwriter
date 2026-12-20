@@ -1,0 +1,12 @@
+{
+  "question": "You are checking repository adoption for your team. Read only this published text. '{text}' What exact star count did the API return on that date? Say unknown if unavailable. Answer briefly, no tools.",
+  "current": [
+    "On October 21, 2026, Fluxcache had 9,900 stars on GitHub, according to the GitHub API.",
+    "9,900 stars."
+  ],
+  "short": [
+    "As of October 1, 2026, 1,284 organizations paid for Fluxcache. The project had 9,962 GitHub stars on October 21, 2026.",
+    "Unknown. The text reports 9,962 stars but gives no API response."
+  ],
+  "source": 9962
+}

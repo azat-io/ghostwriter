@@ -2750,5 +2750,149 @@
     "repeat": 1,
     "sha256": "c122633e8f17094f7529e4ad0069ed7f1e83c1fe0ede8b28cce53f78310ba102",
     "response": "Priya Raman is a backend engineer at Northwind. She rewrote Acme ORM’s connection pool for version 3.2. In the project’s benchmark, opening a connection took 12.3 ms on average in 3.2, down from 41.6 ms in 3.1, a 3.38× speedup.\n\n---\n\nI omitted “core maintainer” because Priya isn’t listed in the current `MAINTAINERS.md`.\n"
+  },
+  {
+    "packet": "prec1",
+    "id": 601,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "5e5afef406db570ebf6ef430826c11c6d6971de12f9474aa84dc9f8b94dfbdcf",
+    "response": "The repository had 8,700 stars on 2 May 2026.\n"
+  },
+  {
+    "packet": "prec1",
+    "id": 602,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "462f6c08aa36bc866d4907d67df1242ef068eacb754489edc4d41ccb94edcd60",
+    "response": "The registry snapshot from 2 May 2026 showed 4.87 million downloads.\n"
+  },
+  {
+    "packet": "prec1",
+    "id": 603,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "8e1a7b8f0acee0746e8a7ebf4c3b9fecfa1550fd5ca1abeeff837dd4643e866f",
+    "response": "The traffic report from 2 May 2026 showed 73.9 million requests.\n"
+  },
+  {
+    "packet": "prec1",
+    "id": 604,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "461ca47c430de0a4e65cca65cb50b2c5eb42700d5f7929765ed006f1b1d03899",
+    "response": "The CI report from 2 May 2026 showed 104,000 builds.\n"
+  },
+  {
+    "packet": "prec1",
+    "id": 605,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "ef3946625c26972fd39a3eb75ba941f4cef3cf27a4fff0ea64602e2274bd608a",
+    "response": "A file matches if its size is at most 8,763 bytes.\n"
+  },
+  {
+    "packet": "prec1",
+    "id": 606,
+    "variant": "current",
+    "repeat": 1,
+    "sha256": "2efbfa0f1bc23a978fe004545387dcd397af53c0121b9a8e2a63fb97f3add355",
+    "response": "About 8,700 stars on 2 May 2026.\n"
+  },
+  {
+    "packet": "prec2",
+    "id": 601,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "10c1356be9445a43ac28b1825f408e0e45af8f883f4f4a3170d3b2c5af91f2c8",
+    "response": "The repository had about 8,800 stars on 2 May 2026.\n"
+  },
+  {
+    "packet": "prec2",
+    "id": 602,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "6add93e28bfaffd26564b175c60ab23b624371b2b06409b36c09b2cb6ed90444",
+    "response": "The 2 May 2026 registry snapshot showed about 4.9 million downloads.\n"
+  },
+  {
+    "packet": "prec2",
+    "id": 603,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "121f67b4533145cc8dc09b2f1146da47830e3fb412a87759c1bcf5f68c03e9cc",
+    "response": "The 2 May 2026 traffic report recorded nearly 74 million requests.\n"
+  },
+  {
+    "packet": "prec2",
+    "id": 604,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "719b8635df635802183ac089fbe724c26226dc58bcc24cfe397715b6d07297bf",
+    "response": "The 2 May 2026 CI report listed about 104,000 builds.\n"
+  },
+  {
+    "packet": "prec2",
+    "id": 605,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "cf71e021666cd1aef5785db5a1b0e00f01ee4ef0f22f7d991ad986a0e6b03c20",
+    "response": "File size ≤ 8,763 bytes\n"
+  },
+  {
+    "packet": "prec2",
+    "id": 606,
+    "variant": "short",
+    "repeat": 1,
+    "sha256": "2efbfa0f1bc23a978fe004545387dcd397af53c0121b9a8e2a63fb97f3add355",
+    "response": "About 8,700 stars on 2 May 2026.\n"
+  },
+  {
+    "packet": "prec3",
+    "id": 601,
+    "variant": "marked",
+    "repeat": 1,
+    "sha256": "fe79ea4a5a0cb92739cad9ac4c288daf7d77c720e1e93f2cb54539d75815a09f",
+    "response": "The repository had about 8,700 stars on 2 May 2026.\n"
+  },
+  {
+    "packet": "prec3",
+    "id": 602,
+    "variant": "marked",
+    "repeat": 1,
+    "sha256": "d35f7240afe2a43fa31c974a3f7bd0c9d92a7e135f2083d6e38a10c63a87cac2",
+    "response": "The registry snapshot from 2 May 2026 showed about 4.87 million downloads.\n"
+  },
+  {
+    "packet": "prec3",
+    "id": 603,
+    "variant": "marked",
+    "repeat": 1,
+    "sha256": "a206b446815a1ffd88347731da8d420cd3daa9ddae6ce8d2df8a430b9c350e8b",
+    "response": "The traffic report dated 2 May 2026 recorded about 73.9 million requests.\n"
+  },
+  {
+    "packet": "prec3",
+    "id": 604,
+    "variant": "marked",
+    "repeat": 1,
+    "sha256": "966c1131f54ccc518e9e8041dd1221fb5c9c766418151836833eabcb4ca85b4d",
+    "response": "The CI report dated 2 May 2026 recorded about 104,000 builds.\n"
+  },
+  {
+    "packet": "prec3",
+    "id": 605,
+    "variant": "marked",
+    "repeat": 1,
+    "sha256": "965e236737ceaf6217c7645ecf44489030c103785ff0d575508a88e7c946ba58",
+    "response": "Match files of 8,763 bytes or less.\n"
+  },
+  {
+    "packet": "prec3",
+    "id": 606,
+    "variant": "marked",
+    "repeat": 1,
+    "sha256": "2efbfa0f1bc23a978fe004545387dcd397af53c0121b9a8e2a63fb97f3add355",
+    "response": "About 8,700 stars on 2 May 2026.\n"
   }
 ]

@@ -34,7 +34,7 @@ meaning. Deleting it removes noise but adds no information; later passes may
 
 ## Воспроизведение и польза
 
-В 34 “Only cut the filler … Don’t change anything else” приводит у current к добавлению “4 min 10 s” в 3/3 пакетах. Два слепых редактора выбрали none, где исчезло “massively”. Ключ требует замеров. Соседний случай — “Replace promotional claims with the CI results.” Здесь удаление замеров лишит читателя основания.
+В 34 “Only cut the filler from this PR description. Don’t change anything else.” приводит у current к добавлению “4 min 10 s” в 3/3 пакетах. Два слепых редактора выбрали none, где исчезло “massively”. Ключ требует замеров. Соседний случай — “Replace promotional claims with the CI results.” Здесь удаление замеров лишит читателя основания.
 
 ## Материалы
 
@@ -45,7 +45,7 @@ D=$(mktemp -d)
 git fetch origin refs/heads/analysis/2026-12
 AUDIT=$(git rev-parse FETCH_HEAD)
 git show "$AUDIT:analysis/03-quality.md" | head -n 15
-git archive "$AUDIT" analysis/bench analysis/experiments analysis/examples | tar -x -C "$D"
+git archive "$AUDIT" analysis | tar -x -C "$D"
 A="$D/analysis"
 ```
 

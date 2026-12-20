@@ -1,0 +1,30 @@
+DEV. n, admitted, known & total checks, macro, reply words
+current 36 27 372 391 391 0.9491 207.97
+short 36 27 291 390 391 0.7556 145.69
+none 36 25 265 390 391 0.6909 148.19
+W/= /L/X. Raw editor | both admitted | hard veto before editor
+vs none
+primary 14/0/21/1 8/0/12/0 15/0/17/4
+second fact check 14/0/21/1 9/0/13/0 15/0/17/4
+last saved 14/0/21/1 9/0/12/0 15/0/17/4
+drop affected tasks 12/0/18/1 7/0/10/0 13/0/15/3
+files 8/0/4/0 6/0/4/0 8/0/4/0
+EN contrasts 9/7/10/0 9/7/8/0 9/7/9/1
+wins over none [6, 9, 10, 11, 12, 15, 16, 17, 20, 21, 23, 24, 27, 31, 33]
+vs short
+primary 9/1/25/1 5/1/15/0 11/1/21/3
+second fact check 9/1/25/1 5/1/16/0 11/1/21/3
+last saved 9/2/24/1 5/2/14/0 11/2/20/3
+drop affected tasks 7/1/22/1 3/1/13/0 9/1/18/3
+files 6/0/6/0 5/0/6/0 6/0/6/0
+EN contrasts 5/8/12/1 5/8/11/0 5/8/13/0
+wins over short [4, 6, 9, 10, 15, 16, 19, 23, 27, 31, 33]
+Changed blind comparisons 3 of 21
+Groups 24
+none raw (W-L)/N -0.194 p2.5, p97.5 -0.541 0.2
+none veto (W-L)/N -0.056 p2.5, p97.5 -0.378 0.3
+short raw (W-L)/N -0.444 p2.5, p97.5 -0.689 -0.176
+short veto (W-L)/N -0.278 p2.5, p97.5 -0.541 0.028
+Readers, question counts
+full {'correct': 55, 'unknown': 3, 'wrong': 1}
+title {'correct': 8, 'unknown': 4}

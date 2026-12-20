@@ -28,7 +28,7 @@ def language(i):
  if 125<=i<=127:return 'ru'
  return 'en'
 def split(i):
- return 'holdout' if 37<=i<=40 else 'reserve' if i>=901 else 'files' if 201<=i<=212 else 'dev' if i<=36 else 'contrast'
+ return 'holdout' if 37<=i<=40 else 'reserve' if i>=901 else 'files' if 201<=i<=212 else 'dev-late' if i<=36 and i not in (1,4,6,7,12,15,18,33,34,35) else 'dev' if i<=36 else 'contrast'
 def main(out):
  out.mkdir(exist_ok=True)
  runs={(r['id'],r['variant']):r for r in load(D/'runs.json') if r['repeat']==1}
@@ -44,7 +44,7 @@ def main(out):
    for t in load(p):meta[t['id']]={'name':t['name'],'genre':k[t['name']]['genre'],'family':k[t['name']]['family']}
  if (D/'holdout-meta.json').exists():
   for t in load(D/'holdout-meta.json'):meta[t['id']]=t
- parts=['1','maint','contrast','extra','final']
+ parts=['1','maint','contrast','extra','final','rest','rest2']
  for stem in parts:
   if not (D/('fact'+stem+'.json')).exists():continue
   for i,v,a in facts(stem):
@@ -59,8 +59,8 @@ def main(out):
   good=[a for a in xs if a['fact']==a['scope']==0]
   ck=''.join(x['checks'] for x in xs);n=len(xs)
   dec=sum([readers[k] for k in keys],[])
-  return [n,ratio([x['fact'] for x in xs]),ratio([x['scope'] for x in xs]),f'{len(good)}/{n}',f'{ck.count("1")}/{len(ck)}',ck.count('?'),mean([x['checks'].count('1')/len(x['checks']) for x in xs]),scores(xs),scores(good),f"{dec.count('wrong')}/{len(dec)}",dec.count('unknown'),*[tally([pairs[i,v,b] for i,v in keys if (i,v,b) in pairs]) for b in variants],mean([len(runs[k]['response'].split()) for k in keys])]
- header=['n','factFails','scopeFails','eligible','checks','unknown','macro','C/O/E/V','eligibleScores','readerWrong','readerUnknown',*['vs_'+x for x in variants],'replyWords']
+  return [n,ratio([x['fact'] for x in xs]),ratio([x['scope'] for x in xs]),f'{len(good)}/{n}',f'{ck.count("1")}/{len(ck)-ck.count("?")}',ck.count('?'),mean([x['checks'].count('1')/(len(x['checks'])-x['checks'].count('?')) for x in xs if x['checks'].strip('?')]),scores(xs),scores(good),f"{dec.count('wrong')}/{len(dec)}",dec.count('unknown'),*[tally([pairs[i,v,b] for i,v in keys if (i,v,b) in pairs]) for b in variants],mean([len(runs[k]['response'].split()) for k in keys]),len(ck)]
+ header=['n','factFails','scopeFails','eligible','checks','unknown','macro','C/O/E/V','eligibleScores','readerWrong','readerUnknown',*['vs_'+x for x in variants],'replyWords','plannedChecks']
  rows=[]
  for i,v in sorted(details):
   t=meta[i];rows.append([i,t['name'],t['genre'],language(i),split(i),v,*calc([(i,v)])])
@@ -76,7 +76,7 @@ def main(out):
  same=[inv[i,frozenset([a,b])]==w for i,a,b,w,_ in pairrows('1')]
  print('side check',sum(same),len(same))
  print('raw',len(rows),'answers',len(details))
- lines=['# Результаты по сериям','','Обязательные ошибки даны отдельно от предпочтений. Ясность, порядок, экономность, голос по шкале 0–2 для прошедших обе проверки. W/= /L/X — победы, ничьи, поражения и два непригодных. Для current приведён счёт с каждым простым контролем. Для остальных — с current. Все ответы и причины в [данных](data/).','','|Язык и набор|Условие|Факт|Границы|Годны|Ключ|Макро|Я/П/Э/Г годных|Соперник и счёт|Слов в ответе|','|---|---|---|---|---|---|---|---|---|---|']
+ lines=['# Результаты по сериям','','Обязательные ошибки даны отдельно от предпочтений. Ясность, порядок, экономность, голос по шкале 0–2 для прошедших обе проверки. W/= /L/X — победы, ничьи, поражения и два непригодных. Для current приведён счёт с каждым простым контролем. Для остальных — с current. Ключ и макро учитывают только известные оценки. В № 19 у none и short по одному пропуску, полные знаменатели в plannedChecks. В readerWrong знаменатель включает неизвестные ответы, они вынесены в readerUnknown. Все ответы и причины в [данных](data/).','','|Язык и набор|Условие|Факт|Границы|Годны|Ключ|Макро|Я/П/Э/Г годных|Соперник и счёт|Слов в ответе|','|---|---|---|---|---|---|---|---|---|---|']
  for r in csv.DictReader(open(out/'set.csv')):
   rec=['%s %s'%(r['lang'],r['set']),r['variant'],*[r[k] for k in header[1:5]],r['macro'],r['eligibleScores'],', '.join(v+' '+r['vs_'+v] for v in variants if r['vs_'+v]!='0/0/0/0' and ('current' in (v,r['variant']))),r['replyWords']]
   lines.append('|'+'|'.join(rec)+'|')
