@@ -1,0 +1,10 @@
+IDs with at least one variable required flag [1, 2, 3, 7, 9, 10, 11, 12, 13, 14, 15, 17, 18, 20, 25, 26, 27, 28, 29, 30, 31, 35]
+4 current 22 eligible 19 fact, scope 1 2 unknown flags 0 checks 236 241 unassessed 0 vs current, none, short - 10/0/11/1 5/0/17/0
+4 none 22 eligible 16 fact, scope 6 0 unknown flags 0 checks 158 241 unassessed 0 vs current, none, short 11/0/10/1 - 7/2/13/0
+4 short 22 eligible 15 fact, scope 7 0 unknown flags 0 checks 168 241 unassessed 0 vs current, none, short 17/0/5/0 13/2/7/0 -
+5 current 22 eligible 18 fact, scope 3 2 unknown flags 0 checks 231 241 unassessed 0 vs current, none, short - 8/0/11/3 3/0/18/1
+5 none 22 eligible 12 fact, scope 10 0 unknown flags 0 checks 145 241 unassessed 0 vs current, none, short 11/0/8/3 - 7/3/11/1
+5 short 22 eligible 17 fact, scope 5 0 unknown flags 0 checks 159 241 unassessed 0 vs current, none, short 18/0/3/1 11/3/7/1 -
+current eligible in repeats 4 and 5 {'11': 18, '00': 3, '10': 1}
+none eligible in repeats 4 and 5 {'10': 6, '01': 2, '11': 10, '00': 4}
+short eligible in repeats 4 and 5 {'10': 3, '01': 5, '11': 12, '00': 2}

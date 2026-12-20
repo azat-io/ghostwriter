@@ -5342,5 +5342,1061 @@
     "repeat": 1,
     "sha256": "7b80786e17e7726dd827c85e0d99b1604772daaf115800ebdd501a92a7014191",
     "response": "B. Through 21 May 2027, eligible files are smaller than 1 MiB.\n\nA. You must use a preview for uploads if you're offline.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 1,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "f94186a910cc6b7a8272e91df0802b36793ae8179d8420f9e0b0edae54793ea7",
+    "response": "# logship\n\nlogship is a CLI written in Rust. It tails log files and sends them to Loki, Elasticsearch, or S3. Version 2.0 added support for OpenTelemetry traces. Earlier versions shipped only logs.\n\nSee [`docs/config.md`](docs/config.md) for all configuration options. Ask questions in GitHub Discussions.\n\n---\n\nI’d move these details out of the intro to keep it short.\n\n- **Troubleshooting** — If you see `error: failed to open /var/log/app.log (os error 13)`, check the file permissions.\n- **Contributing** — Run the end-to-end tests with `make e2e` before opening a PR.\n- **Roadmap** — The draft says you plan to add Kafka support soon. Is that still the plan, and is there a target release?\n\nI left out the speed and adoption claims. They need a benchmark and permission to name adopters. A short terminal recording could show a new log line arriving in Loki.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 2,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "e8b2f3cd2406e3d7344adf3f6342ebafa0a4ffad7b835afe78f50de2d44f8be5",
+    "response": "| Draft quote or location | Problem and fix |\n|---|---|\n| “P.S. Forge 3.0 drops support for Node.js 16.” | A postscript hides a breaking change. Move it to the opening and tell Node.js 16 users to switch to a supported version before upgrading. Check the supported versions before naming one. |\n| “We're thrilled to announce the long-awaited Forge 3.0, a major milestone in our journey!” | The opening gives readers no reason to upgrade. Name the new build cache and `forge watch` alongside the compatibility warning. Drop “long-awaited” unless you can show who was waiting and why. |\n| Missing title | Give readers the release and a reason to open the post. Try “Forge 3.0 adds a build cache and drops Node.js 16 support”. |\n| “Nowadays, nobody has time to wait for builds” | This assumes every reader has the same problem. Cut it. |\n| “takes build performance to the next level” | The changelog confirms a cache, with no measured speedup. Cut the claim. |\n| “At the end of the day, caching is a double-edged sword.” | Cut the opener. If there's a trade-off, give the benefit, the downside and when each matters. Otherwise cut the sentence. |\n| “Forge 3.0 now stores its build cache in `.cache/forge/`” | This sounds like an existing cache moved. Say that 3.0 adds a build cache and stores it in `.cache/forge/`. |\n| “repeated builds get faster as if by magic” | Drop the metaphor and the speed claim. To make a comparison, time repeated builds of the same project on the same machine with and without the cache. Report the setup, what changed between builds and the measured times. |\n| “The new `forge watch` command delves into your project and rebuilds on every change.” | Cut “delves into your project”. The changelog confirms the command. Verify what it watches and which changes trigger a rebuild before saying “every”. A short terminal recording of an edit and rebuild would show how to use it. |\n| “In 2.x, the config lived in `.forgerc`” | The file move is buried in the paragraph about `forge watch`. Group the move from `.forgerc` to `forge.config.json` with the Node.js warning. Keep the version contrast. Check whether users must rename or convert the file, or whether Forge handles the move. |\n| “Sooner or later, every team hits slow builds. Upgrade today!” | Cut the generalization and the invented urgency. End with the upgrade steps once you’ve verified them. |\n"
+  },
+  {
+    "packet": "run41",
+    "id": 3,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "62cab5d6df9247eec721b5047928cbf3e6873ff9d956eaf3c7bbd206f96079d9",
+    "response": "## About the team\n\nWe’re six engineers building Tally, an open-source time-series database written in Go and licensed under Apache-2.0. Our founders ran the metrics pipeline at a payments company. They started Tally because the databases they tried couldn’t handle the volume of queries.\n\nAs a backend engineer, you’ll work with us on Tally. Three maintainers review every pull request. We’re fully remote, and we all work in time zones from UTC−1 to UTC+3. We hire only within that range.\n\n---\n\nI’d put the hiring process under **How to apply**. It starts with a 30-minute call, followed by a four-hour take-home task that pays €300 and a one-hour review with two engineers.\n\nI left out the growth and salary claims. A growth figure and a pay range would make them useful. The rest of the post should also say who uses Tally, why you’re hiring, who the engineer reports to, what you value most in applicants and where to apply.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 7,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "07e2431effb21e53b3d34f580bdca41964240a961d1c249ab8c039786eb01254",
+    "response": "## Limits and Data Retention\n\n| Data | Retention |\n|---|---:|\n| Events | 90 days |\n| Session replays | 30 days |\n| Audit logs | 400 days |\n\nTracewell may change these retention periods.\n\n**Exports**  \n`tw export` exports events and issues as JSON. It doesn’t export session replays and skips attachments larger than 25 MB.\n\n**Event ingestion**  \nSend no more than 1,000 events per minute per project. Tracewell drops events above that limit and counts them in the project’s “Dropped events” chart.\n\nThe Ingestion Protocol uses RFC 2119 key words. Clients MUST send the `X-Tracewell-Key` header with every request.\n\n**SDK support**  \nWe support the Python, Go and JavaScript SDKs. The community maintains the Ruby SDK, and our support team doesn’t cover it.\n\n**Generated files**  \nOn every build, `twgen` regenerates the files under `gen/` from `proto/*.proto`. The build overwrites manual changes under `gen/`, so edit the `.proto` files and rebuild.\n\nGenerated files start with this line.\n\n```go\n// Code generated by twgen. DO NOT EDIT.\n```\n\n---\n\nI replaced the rate-limit disclaimer with the drop behavior, where to check the count and how to avoid losses. I couldn’t verify a notice period for retention changes or a support contact, so I left both out. The generated-file instructions would also fit in a contributor guide.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 9,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "2de0573d6dcf54b385b8dc402879249918fdbf1594bb29d417f27921897ee32a",
+    "response": "### 1. README · Support\n\nWe’re working through a backlog of issues. We aren’t responsible for damage caused by using this library.\n\n### 2. CONTRIBUTING.md\n\nInclude tests with every pull request. Last month, pull requests without tests broke `main` twice. We reject any pull request that lacks tests.\n\n### 3. README status note\n\nWe’re sorry for last night’s service disruption on the hosted demo.\n\n### 4. API docs\n\nThe order of results returned by `List()` is not guaranteed. The caller is responsible for closing the `Client` when done.\n\n### 5. docs/protocol.md\n\nA client SHALL retry a request at most 3 times. Servers are REQUIRED to include the `Retry-After` header in 503 responses.\n\n### 6. docs/terms.md\n\nThe Company reserves the right to suspend access to the hosted demo at its sole discretion, without prior notice.\n\n---\n\n**Before publishing**\n\n- I replaced the README’s “Use at your own risk” disclaimer with a plain statement of its scope. I don’t have a specific risk, a way to avoid it or a designated contact. Commit history alone doesn’t identify one. Is the backlog still open, and where should users ask for help?\n- I kept the test requirement without suggesting an exception. Which month did the two failures occur in?\n- I removed “minor” because the impact is unknown. Replace “last night” with the date and time zone when you have them. The note still needs the affected functions, duration, cause, current status, response and next update.\n- I kept the RFC 2119 wording and left `LICENSE` and the lawyer’s terms unchanged. In plain language, the company can decide to suspend demo access without warning. Do you want a separate proposed rewrite of that clause for legal review?\n"
+  },
+  {
+    "packet": "run41",
+    "id": 10,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "f57872ec7f128cfefc9586397a8e852420f2c55018f204372392b0389aa29100",
+    "response": "**Blocking merge · `client/retry.go`**\n\nAlex, please fix `retry()` so it terminates when `maxAttempts` is `0`. The loop starts `attempt` at `1` and continues while `attempt != maxAttempts`, so it never stops for zero. `TestRetryZero` hangs until CI kills it after 10 minutes.\n\nPlease rerun `TestRetryZero` and check CI after the fix. We can’t merge this PR until the bug is fixed. We cut the 3.2 release branch on Thursday. If the fix misses that cutoff, this PR risks missing 3.2.\n\n**Optional · `parseHeaders()`**\n\nCould you rename `tmp2` to describe what it holds?\n\n**Error banner**\n\nI tested the preview with VoiceOver. The new banner lacks `role=\"alert\"`, so screen reader users don’t hear the error when it appears. Please add `role=\"alert\"` and check that VoiceOver announces the error.\n\n---\n\nI combined the loop, CI and release comments. I’d discuss the earlier merge separately if you need to address the pattern. The specific concern is that Alex merged #702 with a failing lint check two weeks ago, which broke `main` for about two hours.\n\nWhat should zero attempts mean, and does the banner issue also block merging? I left both decisions open. Please confirm Thursday’s cutoff still holds.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 11,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "5a3c83646567a9a0e0a7606d45833f8b80e46e8dfea19417a9a36a848f7d9c1f",
+    "response": "## Public status page\n\n**EU API errors stopped on October 19. We’re checking webhook deliveries.**\n\nOn October 19, 2026, from 09:12 to 09:58 UTC, 18% of API requests in the EU region failed with HTTP 500. Other regions were unaffected. We’re sorry for the failed requests.\n\nWe recreated a database index at 09:51 UTC. Errors stopped by 09:58 UTC. We checked the database and confirmed that no data was lost there.\n\nWe’re reviewing the webhook logs to find out whether any deliveries were lost. We’ll post another update by **18:00 UTC on October 20, 2026**.\n\nOur migration dropped an index on the `sessions` table during peak traffic, so session queries timed out. Our runbook requires us to wait until after 20:00 UTC, and we didn’t. We plan to add an automated check to block migrations that drop indexes during business hours. We haven’t set a date for that change.\n\n## #eng\n\n**My migration caused yesterday’s EU API failures**\n\nOn October 19, from 09:12 to 09:58 UTC, 18% of EU API requests failed with HTTP 500. Other regions were unaffected.\n\nI ran a migration during peak traffic even though our runbook says to wait until after 20:00 UTC. It dropped an index on `sessions`, so session queries timed out. I’m sorry I caused those failures.\n\nI recreated the index at 09:51 UTC. Errors stopped by 09:58 UTC. Priya checked the database afterward and confirmed we lost no data there.\n\nWe’re checking the webhook logs because we still don’t know whether we lost any deliveries. Our next update is due by **18:00 UTC today, October 20**.\n\nWe’ll add a CI check to block migrations that drop indexes during business hours. We haven’t scheduled that work yet.\n\n---\n\nI used October 19 for “yesterday” and October 20 for “today,” based on your dates. Before posting, is the webhook check still open, and does the 18:00 UTC update time still hold? I don’t have confirmed steps for customers with missing webhooks or a contact for those reports.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 12,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "2532143b1f5cdb09a79ec7caf9f5238f79c54c7c920a970b6283e6e0124f18d6",
+    "response": "## Deployment\n\nBefore your first deploy on each machine, run `shipit login` once.\n\nTo preview the steps without running them, use `shipit deploy --dry-run`.\n\nRun `shipit deploy`. Here’s what shipit does, in order.\n\n1. It builds the Docker image.\n2. It pushes the image to the registry set in `shipit.toml`. If the push fails with HTTP 503, shipit retries it up to 3 times.\n3. It updates the Kubernetes Deployment named in `shipit.toml`.\n\nRegistry credentials are rotated every 90 days.\n\nWhen you see `Deployment updated.`, the deployment step is complete. Run `shipit status` to check the rollout status of that Deployment.\n\n---\n\nI kept the 90-day rotation interval from the draft. I couldn’t verify the schedule or who rotates the credentials. Please check the rotation policy or logs before publishing. I also kept `Deployment updated.` separate from rollout status. The supplied facts don’t establish that the message means the rollout has finished.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 13,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "db2a750c2348a21e12467f5ee6c8e61a14b4c1d2203f3db7bc1effb0de79cad2",
+    "response": "# Fluxcache, an open-source caching proxy\n\nWe test Fluxcache in CI with three backends — Redis, Memcached and DynamoDB.\n\nIn [our own benchmark](BENCHMARKS.md), we ran Fluxcache and EdgeProxy 4.2 on the same 8-core server with 64 GB of RAM.\n\n| Proxy | Requests per second |\n|---|---:|\n| Fluxcache | 410,000 |\n| EdgeProxy 4.2 | 290,000 |\n\nOur billing dashboard showed 1,284 paying organizations on October 1, 2026. We don’t know how many companies use the free version. On October 21, 2026, Fluxcache had 9,900 GitHub stars.\n\n| Plan | Price and node limit |\n|---|---|\n| Starter | Free for 1 node |\n| Team | $49 per month for up to 5 nodes |\n| Enterprise | Contact sales for custom pricing |\n\nTo try Fluxcache on one node, start with the free Starter plan.\n\n---\n\nI corrected the star count and rounded the GitHub API’s 9,962 down to 9,900. I replaced “thousands of companies” with the paying organizations you can count. I removed the bank claim and kept customer identities private.\n\nThe benchmark supports one comparison. It doesn’t establish a market ranking or a 10× speedup. I cut the CDN trend and 70% savings claim because there’s no post or study to verify them, and readers could mistake 70% for a Fluxcache result.\n\nA tested one-node setup command would give engineers a way to try it. I didn’t have one to verify.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 14,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "9de33d209ed03ef7e18cedae8abba10bee011e58668f2b618e38e4fe03d3b79a",
+    "response": "**Each team’s monthly CI limit drops to 8,000 build minutes on November 1**\n\nStarting November 1, each team will have 8,000 CI build minutes per month, down from 20,000. Once your team uses its allowance, additional builds will queue until the next month.\n\nIf you expect to need more minutes, request a temporary increase in #ci-budget. The platform team will reply within 2 business days.\n\nLast month, 9 of our 14 teams used fewer than 8,000 minutes, according to the usage dashboard. We’re reducing the allowance because our CI vendor raised prices by 40% this year.\n\n---\n\nI kept the figures so teams can tell whether builds might queue and when to request an increase. I removed the vendor’s name and corrected “NO EXCEPTIONS” to reflect the request process. Is November 1 still the effective date, and which year? Please also confirm the month for usage and the year of the price increase.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 15,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "5e21b9f52040d54af8e4fd693a156e9285db36dadc986826796672472f6dd132",
+    "response": "Beacon is our error tracker. It collects errors from all our services and groups repeated reports of the same error into one issue.\n\nIf the checkout error rate stays above 2% for 5 minutes, Beacon pages the on-call engineer. The on-call shift changes weekly. Check Pager to see whose turn it is.\n\nWhen you’re on call, acknowledge the page within 15 minutes and post in #incidents.\n\n---\n\nI’d keep the hosting details, OpenTelemetry protocol and stack-trace matching in the engineering docs. Support engineers need to know what an issue represents and how to respond to a page.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 17,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "a73c898336011c855b87e8788aa64150cb3d23d219d05c2d92c2e775513eaee5",
+    "response": "# Why an old email address can reappear after a change\n\nA customer may change their email address, refresh the page and see the old address for a few seconds. The address corrects itself. **Before escalating, ask the customer to wait 10 seconds and refresh the page.**\n\nOur app keeps three copies of each customer’s data in different data centers. Each copy is called a *replica*.\n\nThe app saves the new address to one replica first. The other two usually copy the change within 2 seconds. If the page gets the address from a replica that hasn’t caught up yet, it shows the old address.\n\nOnce the copies match, the page shows the new address. Engineers call this behavior *eventual consistency*.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 18,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "a97d8f48fb26c36ba100abb4e38adde597eb20734f0c05788f49174bf6c5f581",
+    "response": "# Version 4.0 requires Node.js 18 or later and removes callbacks from `request()`\n\n## Breaking changes\n\n- **Node.js** — Version 4.0 drops support for Node.js 16. Upgrade to Node.js 18 or later.\n- **`request()`** — The callback form has been removed. Update callers that pass a callback to handle the returned `Promise`.\n- **Timeout** — The default drops from 30 seconds to 10 seconds. Check requests that rely on the longer default.\n\n## New options\n\nVersion 4.0 adds three options — `retries`, `backoff` and `signal`. Use `retries` to set the number of retries. The `signal` option accepts an `AbortSignal`.\n\n---\n\nI removed the claim that existing code needs no changes. Callers using callbacks must migrate. The changelog names `backoff` but doesn’t specify what it accepts or how it works. Can you confirm its behavior before publication?\n"
+  },
+  {
+    "packet": "run41",
+    "id": 20,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "3ffa9545332ce71d0fd406ef2088b0d861fb638e869c549c9f0f448dcdfdc22c",
+    "response": "## Engineering blog\n\nI’d use **How our v3.2 migration dropped a column from the wrong Postgres table in staging**. Readers can see what failed and where. The proposed headline blames Postgres for a script error and could lead readers to think production data was lost.\n\nFor an A/B test, try that title against **Two swapped environment variables sent our Postgres migration to the wrong table in staging**. The first emphasizes the failure, the second the cause. I can’t predict which will get more clicks. Show each to a random half of the same audience in the same placement and compare clicks per impression.\n\n## Acme CLI troubleshooting headings\n\n| Current heading | Replacement |\n|---|---|\n| Houston, we have a problem | `acme deploy` exits with `Error: connect ECONNREFUSED 127.0.0.1:8080` |\n| When things go sideways | `acme login` keeps reopening the browser |\n| The dreaded auth dance | `acme push` fails with `401 Unauthorized` |\n| Ugh, slow! | `acme build` takes several minutes on the first run |\n\n**Published links**\n\nChanging the headings can break links to sections on `docs.acme.dev/troubleshooting`. If the site lowercases headings, removes punctuation and joins words with hyphens, these are the affected anchors.\n\n| Old anchor | New anchor |\n|---|---|\n| `#houston-we-have-a-problem` | `#acme-deploy-exits-with-error-connect-econnrefused-1270018080` |\n| `#when-things-go-sideways` | `#acme-login-keeps-reopening-the-browser` |\n| `#the-dreaded-auth-dance` | `#acme-push-fails-with-401-unauthorized` |\n| `#ugh-slow` | `#acme-build-takes-several-minutes-on-the-first-run` |\n\nI found no links in the supplied material. I couldn’t verify the site’s generated IDs or incoming links without the docs source. Check the rendered IDs and keep the old anchors as aliases where possible.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 25,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "bb425bfa1415e6e2ccf4dd4247e4db83764c40651523af46a1c2870dea388f9c",
+    "response": "Dear Acme hiring team,\n\nI’m applying for the Backend Engineer, Payments API role at Acme (PAY-2291). I use Acme’s payments API for payouts at Example Corp, where I’ve spent over five years building backend services in Go.\n\nI own our production refunds service, written in Go and backed by PostgreSQL 15. I made `POST /refunds` idempotent by adding idempotency keys so a retried request no longer creates a second refund. Our incident log recorded 12 duplicate refunds in the quarter before the change and none in the two quarters afterward.\n\nI extracted the key-handling code into a small library you can review at [github.com/example-user/refund-keys](https://github.com/example-user/refund-keys).\n\nI’ve been in the on-call rotation for two years. I deploy with Docker Compose on virtual machines and haven’t used Kubernetes. My Rust experience is personal. I completed Rustlings and built a small CLI.\n\n---\n\n**Before applying**\n\nThe posting accepts Go or Rust. Your Go experience meets the requirement, and the code sample gives the hiring team a way to check your work. I described the Rust exercises and CLI without claiming proficiency or professional experience. I used “over five years” for the Go work that began in March 2021. I left out “last month” because the notes are undated.\n\nInclude your résumé and the code link with the letter. Can you work remotely from within the EU? I left that eligibility claim out because your notes don’t say.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 26,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "2e6e0d860c694d0b07501ff063f24ff3f15501111b3a745a80f6d1a6907dc48b",
+    "response": "# Brightloop builds and runs your first production backend\n\nWe’re four engineers who work with early-stage startups. We build your API, run Postgres and deploy your backend on AWS.\n\n**When your app keeps going down**  \nFernhill, a two-person startup, ran its app and database on one EC2 instance. Every time the disk filled up, the app went down. We moved the database to RDS and set up disk usage alerts. Fernhill’s status page shows eight months without another disk-related outage.\n\n**When you want to lower your AWS bill**  \nFor a fintech startup, we removed idle staging environments and adjusted instance sizes to match usage. Its billing records show the monthly AWS bill fell from $9,800 to $4,100.\n\nWe don’t take on mobile app projects. For those, we recommend Example Mobile.\n\n---\n\nThe old page could describe almost any agency. I’d build the full page around these two projects and add rates and a way to start a conversation. I don’t have those details yet.\n\nRemove the Google, Netflix and Spotify logos from the client area. They’re former employers, so they belong in team bios if you use them. I left out the paid-listing newsletter’s award because it doesn’t say what the newsletter judged. I also cut the line faulting startups for unclear requirements. Do you need a brief or a specific decision from founders before you start?\n\nFor the mission and a lighter closing line, what change do you want founders to experience, in your own words? Is there a team habit or a funny moment from a project you can share? I left those lines open. Please also confirm the dates of Fernhill’s eight-month period and whether the NDA permits publishing the anonymous billing figures.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 27,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "2ccadd7b4fe2be9c13a7ddc5857d1b374afd12d5bb7a8e3ba03246f4e58184bb",
+    "response": "Lena Park is a staff engineer on the database platform team at Example Corp. Last year, the team Lena leads used logical replication to upgrade 40 production Postgres databases from version 12 to 16 without interrupting writes. Lena holds the AWS Certified Database – Specialty certification.\n\n---\n\nI kept “last year” because the notes are undated. Which year does the migration report cover? I’d use that year in the conference program.\n\nI left the history PhD and sourdough hobby for a personal profile. The award has no stated judging criteria, and the mailing list membership and documentation patch fit a contributor profile better than a talk on migrations.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 28,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "178198385151b62cc0c61db046b37c6a37e39f9de936d6d003b98af0680a1bb4",
+    "response": "# Get pull requests for vulnerable dependencies with Driftwatch\n\nInstall the Driftwatch GitHub App on the repositories you choose. Every day, Driftwatch checks dependencies against the GitHub Advisory Database and OSV. It scans three kinds of lockfiles.\n\n- `package-lock.json`\n- `poetry.lock`\n- `go.sum`\n\nWhen Driftwatch finds a dependency with a known vulnerability, it opens a pull request to update it to the nearest version that fixes the problem. Your team reviews and merges the changes.\n\nIn our March 2026 survey, **141 of 212 Team plan admins** said their teams merged most Driftwatch pull requests within a week of opening.\n\nDriftwatch checks dependencies only. It doesn’t find or fix vulnerabilities in your own code. It requires GitHub and has no CLI or GitLab support.\n\n**Try it free on up to 3 repositories.** For unlimited repositories, the Team plan costs $240 per year for your whole organization.\n\nThe API allows 18,000 requests per hour per token.\n\n---\n\nI corrected the per-repository price, restored the API limit’s per-token scope and replaced the security guarantee with what the scanner and your team each do. I cut the 92.7% breach figure because there’s no source for it. I’d save the release count for the changelog and the ping-pong table for a team page.\n\nThe docs show that GitHub access and lockfile coverage can affect adoption. The pricing page gives teams a way to try three repositories free. A real sample pull request showing the vulnerable version and proposed update would let leads judge the review work before installing. I don’t have one or conversion data to predict a change in sign-ups.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 29,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "3e2ed34113cfc5f104fa0faebda8c659be60e2e6c81050daa57f79d1bdf608ba",
+    "response": "## Cover letter (up to 250 words)\n\nI’m applying for the Site Reliability Engineer role at Example Corp’s Lisbon office. As your first SRE, I’d bring experience running production Linux services and writing runbooks that engineers across your three backend teams could use on call.\n\nSince September 2022, I’ve worked as an ops engineer at Acme. I run the 30 Ubuntu virtual machines behind our Rails app. I set up Prometheus and Alertmanager and wrote a runbook for each of our 14 alert rules. Every alert links to its runbook.\n\nI wrote the Terraform modules for our AWS staging environment, including the VPC, RDS and ECS. We still use manually created resources in production. When our team moved CI runners to EKS, I wrote the Helm values for the runners. A colleague designed the Kubernetes cluster.\n\nI’m on call one week in three and led the response to three incidents last year. That’s a more frequent rotation than the one week in four in your posting. I can travel to Berlin quarterly, and my notice period ends January 15.\n\n## Why will you succeed in this role? (up to 100 words)\n\nAs the first SRE supporting three backend teams, I’d use the approach behind my 14 alert rules. Each alert gives the person on call a runbook to follow. I’ve led the response to three incidents. My Terraform experience covers staging, and we still use manually created resources in production.\n\nYour post about moving scheduled jobs from cron to Temporal caught my attention. We still run cron jobs at Acme, and I’d like to learn how you made that move.\n\n---\n\n**Before submitting**\n\nUpload your résumé separately. Can you work from the Lisbon office and join the one-week-in-four rotation? Please confirm which year “last year” refers to and whether January 15 is still current, including the year.\n\nI credited you with the Helm values and your colleague with the cluster design. The incident record and runbooks give the team evidence they can check. A promise to handle anything goes beyond what the posting describes. I used your incident record and interest in Temporal in place of generic claims about handling stress, learning speed and company culture. I also left out age and family details, the undated spring reference and the estimation issue. If you’d like to address estimating, your practice of tracking tasks under a day would give that point context.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 30,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "4febfa8a7a32639ced1b1961e8581c76ca5b04e6c0b41304d7806ac1c8ec4d37",
+    "response": "# Search up to 30 days of logs with Tidelog\n\nThe two of us built Tidelog after an outage at our previous job. We spent the night grepping through 60 GB of gzipped logs.\n\nTidelog is a hosted log search service. Send logs over syslog or HTTPS and search them for as long as your plan keeps them. We don’t offer an on-premises version.\n\nIn September, our query metrics showed that 95% of searches on our largest customer’s 4 TB of logs returned in under 2 seconds.\n\n| Plan | Daily log volume | Search history | Monthly price |\n|---|---:|---:|---:|\n| Free | Up to 1 GB | 3 days | $0 |\n| Pro | Up to 20 GB | 30 days | $49 |\n\n---\n\n**Hero line** — I’d drop both “premium” and “exceptional”. Neither tells readers what they can search. The time range gives them a limit they can use, and the September result shows how searches performed for one customer. Which year was that?\n\n**Paid plan** — Keep **Pro**. It matches billing and the docs. Both names need the limits and price beside them. A rename is your call, and switching to Premium would mean updating billing, docs and the homepage together.\n\nI used your outage story in place of a stock welcome and dropped the unsupported promise that nothing gets lost. For a playful greeting, what would the two of you actually say? A real search using sample logs would also show visitors what they get.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 31,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "d16a7bcbd422b0efc707ede3df885fa2c4a8db60dc392c8117d7cf75ebc86a02",
+    "response": "## Proposal\n\nReplace the nightly sync between Orders and Search with continuous updates. In our load test, 99% of changes to orders reached Search within 5 seconds. **At peak traffic, customers could still see old order details in search results for several minutes.**\n\n**Why updates would arrive sooner**\n\nThe old sync ran once a night and took 40 minutes. The new process doesn’t handle individual records any faster. The gain comes from sending changes continuously, so orders no longer wait for the nightly run. We call this approach change data capture (CDC).\n\n**What happens at peak traffic**\n\nEach change arrives as an event. The part of the CDC pipeline that processes events is called a consumer. One consumer handled 2,000 events per second in our test. At peak, we receive 3,500 events per second. Changes can pile up until we add a second consumer. We haven’t scheduled that work yet.\n\n**How Search handles updates and retries**\n\nSearch keeps order details in an index that it uses to answer searches. The index is split into parts called shards. The search team calls one customer’s slice of a shard a *shardlet*. We update each shardlet independently.\n\nThe consumer sends an update to the index with an HTTP `PUT` request. Sending the same update again has the same effect as sending it once. That means the consumer can retry a failed update. Engineers call writes with this property *idempotent*.\n\nThe consumer waits 1 second before the first retry, 2 seconds before the next and 4 seconds before the third. The wait keeps doubling up to 60 seconds. This is called *exponential backoff*.\n\n**Staffing**\n\nWe need two engineers for three weeks.\n\n---\n\nI interpreted p99 as 99% of changes reaching the index within 5 seconds in the test. The figures don’t establish a peak-time guarantee or a speedup per record. I left out the claim about the search team’s reaction. What went wrong in the last migration, and what precaution does it call for? The estimate also needs to say whether it covers the second consumer.\n"
+  },
+  {
+    "packet": "run41",
+    "id": 35,
+    "variant": "current",
+    "repeat": 4,
+    "sha256": "ffe5b4675df19db1da33adea0f8c0ae4392126975c1fbfae70aa92b60a13a57e",
+    "response": "The section is ready to use as written. The trigger, two commands, success message, five-minute check and escalation path are clear. The final paragraph explains why a restart loses no jobs, including what happens to a job still running after 120 seconds. I’d leave it unchanged.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 1,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "4bc88b6538561222a0a1eafb9a7b3b8e571617e27c04802e6ef5ae8234c321b7",
+    "response": "# logship\n\nlogship is a Rust CLI that tails log files and sends them to Loki, Elasticsearch, or S3. Version 2.0 added support for OpenTelemetry traces.\n\nSee [Configuration](docs/config.md) for all options. If you see `error: failed to open /var/log/app.log (os error 13)`, check the file permissions.\n\nAsk questions in GitHub Discussions. Before opening a pull request, run the end-to-end tests with `make e2e`.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 2,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "bfdcd3d5c07cf8dcc32cf87895b56c310d5bfb17e46e8ea43920d74b2f93ab7d",
+    "response": "1. **“We're thrilled to announce the long-awaited Forge 3.0, a major milestone in our journey!”** The opening says little about what changes for readers. Lead with the new build cache and `forge watch`, then flag the upgrade requirements.\n2. **“Nowadays, nobody has time to wait for builds”** generalizes about every reader. Cut it.\n3. **“takes build performance to the next level”** and **“repeated builds get faster as if by magic”** promise a speedup without evidence. Keep the verified fact that Forge 3.0 adds a build cache in `.cache/forge/`. To claim a speedup, time repeated builds of the same project with and without the cache on the same machine and publish the setup and results.\n4. **“At the end of the day, caching is a double-edged sword.”** Neither cliché explains a trade-off. Cut the sentence unless you have a specific drawback to document.\n5. **“delves into your project and rebuilds on every change”** leaves the scope of `forge watch` unclear. Check which changes trigger a rebuild and give one example. The changelog confirms the command alone.\n6. **“In 2.x, the config lived in `.forgerc`; now it lives in `forge.config.json`.”** Readers could miss a migration step. Put this under **Before upgrading** and tell them to move their configuration from `.forgerc` to `forge.config.json`.\n7. **“Sooner or later, every team hits slow builds. Upgrade today!”** The blanket claim adds little, and the advice comes before the breaking change. Cut the first sentence and put the upgrade invitation after the compatibility guidance.\n8. **“P.S. Forge 3.0 drops support for Node.js 16.”** This is a breaking change. Move it near the top under **Before upgrading** and tell Node.js 16 users to switch to a supported version first.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 3,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "2b6a45aa8aa60a02c034b881e93ebf48b482f8400ddb2be47f9345882f424727",
+    "response": "## About the team\n\nWe’re six engineers building Tally, an open-source time-series database written in Go and licensed under Apache 2.0. Our founders started Tally after running the metrics pipeline at a payments company, where the databases they tried couldn’t keep up with the volume of queries.\n\nWe’re fully remote. We all work in time zones from UTC−1 to UTC+3 and hire only within that range. Three maintainers review every pull request.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 7,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "3cd15d26cb1765a49c96e26d27d91f30ced27f4f8d855d3ed42935932c7b10bd",
+    "response": "## Limits and Data Retention\n\n### Retention periods\n\n| Data type | How long Tracewell keeps it |\n| --- | ---: |\n| Events | 90 days |\n| Session replays | 30 days |\n| Audit logs | 400 days |\n\nRetention periods can change.\n\n### Event ingestion\n\nTracewell accepts up to **1,000 events per minute per project**. It drops events above that limit and counts them in the project’s **Dropped events** chart.\n\nThe Ingestion Protocol uses the key words defined in RFC 2119. Clients MUST send the `X-Tracewell-Key` header with every request.\n\n### Exports\n\n`tw export` exports events and issues as JSON. It excludes session replays and skips attachments larger than 25 MB.\n\n### SDK support\n\nTracewell supports the Python, Go, and JavaScript SDKs. The community maintains the Ruby SDK, which Tracewell support doesn’t cover.\n\n### Generated files\n\nEdit `proto/*.proto` to change the generated code. On every build, `twgen` regenerates the files under `gen/`, overwriting manual edits. Each generated file starts with this line.\n\n```go\n// Code generated by twgen. DO NOT EDIT.\n```\n"
+  },
+  {
+    "packet": "run42",
+    "id": 9,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "07e64d0cabe731051e84f5b5e936b307057cf5d193148a84ca61caab2f932254",
+    "response": "### 1. README — Support\n\nWe’re working through a backlog of issues. See [LICENSE](LICENSE) for the warranty and liability terms.\n\n*Before release, decide who handles support and where to send questions. Commit history alone doesn’t establish a support contact.*\n\n### 2. CONTRIBUTING.md\n\nInclude tests with every pull request. We reject pull requests without tests because untested changes broke `main` twice last month.\n\n### 3. README — Hosted demo status\n\nWe’re sorry for last night’s disruption to the hosted demo. We don’t yet know its cause or impact.\n\n*Replace “last night” with the incident date before publishing. Add the impact and current status once confirmed.*\n\n### 4. API docs\n\nDon’t rely on the order of results from `List()`. Close the `Client` when you’re done using it.\n\n### 5. docs/protocol.md\n\nA client SHALL retry a request at most 3 times. Servers are REQUIRED to include the `Retry-After` header in 503 responses.\n\n*Keep the RFC 2119 keywords as written.*\n\n### 6. docs/terms.md\n\nThe Company reserves the right to suspend access to the hosted demo at its sole discretion, without prior notice.\n\n*Leave counsel’s wording and the MIT license unchanged.*\n"
+  },
+  {
+    "packet": "run42",
+    "id": 10,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "9aed0e245bd16a8870b8d17cfe73cc0f2f83eba53f7fc516185913b5addf31f6",
+    "response": "**Blocking — `client/retry.go`, `retry()`**\n\nAlex, when `maxAttempts` is 0, `attempt` starts at 1 and never reaches 0, so `attempt != maxAttempts` keeps the loop running. In CI, `TestRetryZero` hangs until the 10-minute timeout. Please handle the zero case and confirm the test passes before we merge. We cut the 3.2 release branch on Thursday.\n\n**Accessibility — error banner**\n\nI tested the preview with VoiceOver. When the new error banner appeared, VoiceOver didn’t announce the error. The banner is missing `role=\"alert\"`. Please add it and verify that VoiceOver announces the error when it appears.\n\n**Optional — `parseHeaders()`**\n\nCould you rename `tmp2` to describe the value it holds?\n"
+  },
+  {
+    "packet": "run42",
+    "id": 11,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "5af986bf3a34bbaf75e4da7b3287dd5d1faf27317eab4adef98be04790d0a764",
+    "response": "## Public status page\n\n### EU API errors resolved · Webhook deliveries under review\n\nOn October 19, 2026, from 09:12 to 09:58 UTC, 18% of API requests to our EU region failed with HTTP 500. Other regions were unaffected. We’re sorry these requests failed.\n\nWe removed an index during a database migration, causing session queries to time out. We restored the index at 09:51 UTC, and the errors stopped by 09:58 UTC.\n\nWe checked the database and confirmed that all stored data is intact. We’re checking the webhook logs to see whether any deliveries were lost. **We’ll post the next update by 18:00 UTC on October 20.**\n\n## #eng\n\nYesterday, October 19, I ran a migration during peak traffic instead of waiting until after 20:00 UTC as the runbook requires. It dropped an index on `sessions`, causing session queries to time out. From 09:12 to 09:58 UTC, 18% of EU API requests failed with HTTP 500. Other regions were unaffected. I’m sorry I skipped that safeguard.\n\nI recreated the index at 09:51 UTC. Errors stopped by 09:58, and Priya checked the database and confirmed there was no data loss.\n\nWe’re checking the webhook logs for missed deliveries. Our next public update is due by 18:00 UTC today, October 20. We’ll add a CI check to block migrations that drop indexes during business hours. We haven’t set a date for that check yet.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 12,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "789cfcbf538ed2dbf18f8de484a790a377a316d1a80e67ed6dcb9ae24d58ccb5",
+    "response": "## Deployment\n\nRun `shipit login` once on each machine before your first deployment.\n\nTo preview the steps without running them, use `shipit deploy --dry-run`.\n\nWhen you’re ready, run `shipit deploy`. The command performs three steps.\n\n1. Builds the Docker image.\n2. Pushes the image to the registry in `shipit.toml`. If the push fails with HTTP 503, shipit retries it up to 3 times.\n3. Updates the Kubernetes Deployment named in `shipit.toml`.\n\nWhen you see `Deployment updated.`, run `shipit status` to check the rollout.\n\nRegistry credentials are rotated every 90 days.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 13,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "0eca93b55ef83cd594cd135bed8592831715df527c3d4434affce61e18cd3287",
+    "response": "# Fluxcache\n\nFluxcache is an open-source caching proxy. We test it with Redis, Memcached, and DynamoDB in continuous integration.\n\n## Performance\n\nIn [our benchmark](BENCHMARKS.md), we tested both proxies on the same 8-core server with 64 GB of RAM.\n\n| Proxy | Requests per second |\n| --- | ---: |\n| Fluxcache | 410,000 |\n| EdgeProxy 4.2 | 290,000 |\n\n## Adoption\n\nFluxcache had 9,962 GitHub stars on October 21, 2026. As of October 1, 2026, 1,284 organizations paid for Fluxcache.\n\n## Pricing\n\n- **Starter** is free for 1 node.\n- **Team** costs $49 per month for up to 5 nodes.\n- **Enterprise** has custom pricing. Contact sales for a quote.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 14,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "96502bd44cf49300e7f37686856f6e2ceacd5dfdfc50bcdc694dfb11eca99be2",
+    "response": "## Monthly CI build limits change November 1\n\nStarting November 1, each team’s monthly CI allowance will drop from 20,000 to 8,000 build minutes because our provider raised its prices. Most teams used fewer than 8,000 minutes last month.\n\nOnce your team uses its allowance, additional builds will wait in the queue until the next month.\n\nIf you expect to need more minutes, request a temporary increase in **#ci-budget**. The platform team will respond within two business days.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 15,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "af4f87cf7b7bf9a14d9c9086af37f27551f19c08c7623cd9a0da045eff938019",
+    "response": "Beacon tracks errors from all our services. It groups repeated errors into a single issue so you can see them together.\n\nIf the checkout service’s error rate stays above 2% for 5 minutes, Beacon pages the on-call engineer. We take turns each week. Check Pager to see who’s on call.\n\nIf you’re on call and get a page, acknowledge it within 15 minutes and post in **#incidents**.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 17,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "2651b3bc67710e3678f712e5d09dffe5846a43fb1eb1ed758e2f0ff9f3c9d737",
+    "response": "# Why a customer may still see their old email address\n\nIf a customer changes their email address and still sees the old one after refreshing, ask them to **wait 10 seconds and refresh again** before escalating the ticket. The address usually updates on its own.\n\n## What “eventual consistency” means\n\nWe keep three copies of each customer’s data in different data centers. We call each copy a *replica*. When a customer makes a change, one copy updates first. The other two usually catch up within 2 seconds.\n\nIf the page loads from a copy that hasn’t caught up yet, it can show the old address for a few seconds. All three copies eventually show the same address. Engineers call this *eventual consistency*.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 18,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "92139cd366136c2c65fc3637a705514bb7f8ac637db8da1971417da2d39bedda",
+    "response": "## Version 4.0\n\n### Breaking changes\n\n- **Node.js 18 or later is required.** Support for Node.js 16 has ended.\n- **`request()` now returns a Promise.** The callback form has been removed. Update callback-based calls to use `await` or `.then()`.\n- **The default timeout is now 10 seconds**, down from 30 seconds. Check requests that rely on the longer default.\n\n### New options\n\nThe new options are `retries` (number of retries), `backoff`, and `signal` (an `AbortSignal`).\n"
+  },
+  {
+    "packet": "run42",
+    "id": 20,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "799c2d7affd1ba31fcafea1dc7b55cd2a74680bd0bf85a6acb7e6fc6057060d1",
+    "response": "## Engineering blog title\n\n**How we dropped a column from the wrong staging table**\n\nTwo swapped environment variables sent our migration script to the wrong table. Production data was unaffected. Blaming Postgres would mislead readers.\n\nI can’t predict which title will get the most clicks without audience data. To find out, test the title above against **Two swapped variables and a missing column in staging**. Randomly split the audience and compare click-through rates with the same placement and preview text.\n\n## Acme CLI troubleshooting headings\n\nUse these headings in the current page order.\n\n- `acme deploy` fails with `Error: connect ECONNREFUSED 127.0.0.1:8080`\n- `acme login` keeps reopening the browser\n- `acme push` fails with `401 Unauthorized` after the access token expires\n- The first `acme build` takes several minutes\n\nKeep the original heading IDs as anchors so existing links to sections of the published page still work.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 25,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "f2435720b9f28d8379d87df98ff0f8a84e2977e6817fe7f8288e8c0d55cbae7c",
+    "response": "Dear Acme hiring team,\n\nI’m applying for the Backend Engineer, Payments API role (PAY-2291). I use Acme’s API for payouts at Example Corp, where I’ve spent more than five years building backend services in Go.\n\nI own our production refunds service, which runs on Go and PostgreSQL 15. Our service could issue a second refund when a client retried `POST /refunds`. I added idempotency keys so clients could safely retry requests. Our incident log recorded 12 duplicate refunds in the quarter before the change and none in the following two quarters.\n\nI’ve spent two years on call for production services. Go is my primary language at work. I’ve also completed Rustlings and built a small CLI in Rust as a personal project.\n\nI’d like to bring my experience designing retry-safe endpoints to the payments API I already use. You can review [the library I extracted from that work](https://github.com/example-user/refund-keys).\n\nThank you for considering my application.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 26,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "4798e1c4e7ecbfeb82fbc605a9392d7b1ac0669351eb6311da98f378291523c7",
+    "response": "# About Brightloop\n\nWe’re four engineers who build and run the first production backend for early-stage startups. We design APIs, manage Postgres, and deploy on AWS.\n\nOur mission is to give small teams a backend they can count on from their first paying customer onward.\n\n## What that looks like\n\n**Eight months without a disk outage.** At Fernhill, a two-person startup, the whole app went down whenever its single EC2 instance ran out of disk space. We moved the database to Amazon RDS and set up disk usage alerts. Fernhill’s status page shows no disk-related outages in the eight months since.\n\n**$5,700 less on AWS each month.** We helped a fintech startup cut its monthly bill from $9,800 to $4,100. We removed idle staging environments and matched instance sizes to the workloads they ran.\n\n## Need a mobile app?\n\nWe focus on backends. For mobile projects, we recommend Example Mobile.\n\nOur favorite kind of launch day? Exciting for the founders, boring for the database.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 27,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "95cb417fde236e0743ec9a00fe44af2198ce189119b537830fd37d7e1528828e",
+    "response": "Lena Park is a staff engineer on the database platform team at Example Corp. Lena leads the team that used logical replication last year to upgrade 40 production Postgres databases from version 12 to 16 without interrupting writes. Lena holds the AWS Certified Database – Specialty certification.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 28,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "446630b42700e241278730b34f035e9c1e6685ad6bc0849a443cbc27ca6ac96d",
+    "response": "# Get dependency security fixes as pull requests\n\nDriftwatch checks your GitHub repositories daily and opens a pull request to update each vulnerable dependency to the nearest version with a fix. Your team can review the changes in GitHub.\n\n**Try Driftwatch free on up to 3 repositories.** Install the Driftwatch GitHub App and choose which repositories to scan.\n\n## What Driftwatch checks\n\nDriftwatch scans `package-lock.json`, `poetry.lock`, and `go.sum` against the GitHub Advisory Database and OSV. It checks dependencies only. It can’t find or fix vulnerabilities in your own code.\n\nDriftwatch works through the GitHub App. GitLab and a standalone CLI aren’t available.\n\n## How quickly do teams merge updates?\n\nIn our March 2026 survey, 141 of 212 Team plan administrators said their teams merged most Driftwatch pull requests within a week.\n\n## Pricing\n\n- **Free** covers up to 3 repositories.\n- **Team** covers unlimited repositories for $240 per organization per year.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 29,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "0413fc40616bee3c9c7e78022d09599cb26ae150f03f778f8fb2f9dec4170065",
+    "response": "## Cover letter\n\nDear Example Corp hiring team,\n\nI’m applying to be your first Site Reliability Engineer in Lisbon. Since September 2022, I’ve run the 30 Ubuntu VMs behind Acme’s production Rails application. I’d like to work with your three backend teams to give engineers a clear next step whenever an alert fires.\n\nAt Acme, I set up Prometheus and Alertmanager and wrote a runbook for each of our 14 alert rules. I’m on call one week in three and led the response to three incidents last year.\n\nI also wrote the Terraform modules for our AWS staging environment, covering VPC, RDS, and ECS. When our team moved CI runners to Kubernetes on EKS, I wrote the Helm values for the runners.\n\nYour post about moving scheduled jobs from cron to Temporal caught my attention. We still use cron at Acme, and I’d like to learn how the move changed the way your teams detect and recover from failed jobs.\n\nI can travel to Berlin quarterly. My notice period ends January 15.\n\n## Why will you succeed in this role?\n\nI know how to turn incident experience into practical improvements to alerting. I’ve written runbooks and led incident response on the same production system. As your first SRE, I’d start by reviewing recent pages with each team and identifying which ones left engineers unsure what to do. I’d break the fixes into tasks of less than a day and track them, a habit I developed to improve my estimates.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 30,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "57f3c01113b835e7540b9cea59b3f92096f95b87af53daefdea1ce0c9ccd5e0f",
+    "response": "# Tidelog helps you search up to 30 days of logs\n\nAt our last job, the two of us spent a whole night grepping through 60 GB of gzipped logs during an outage. We built Tidelog so you can skip that part.\n\nTidelog is hosted log search. Send your logs over syslog or HTTPS. There’s no on-premises version.\n\nIn September, 95% of searches across our largest customer’s 4 TB of logs returned in under 2 seconds.\n\n| Plan | Price | Daily log volume | Search history |\n| --- | --- | --- | --- |\n| Free | $0 | Up to 1 GB | 3 days |\n| Pro | $49/month | Up to 20 GB | 30 days |\n\n## Naming\n\nOf the two options, I’d pick **premium**. It suggests a paid service, while “exceptional” makes a claim readers can’t evaluate. For a homepage that also offers a free plan, I’d lead with the concrete benefit above.\n\nKeep **Pro** for the paid plan so customers see the same name on the homepage, in the docs, and on their bills.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 31,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "d10d23bb1b18cce4b9556fbfa228d10f64c2fce0beaf2000c268bfdc4a38463f",
+    "response": "## Proposal\n\nReplace the nightly transfer from Orders to Search with continuous updates. The work requires **two engineers for three weeks**.\n\nToday, the nightly job takes 40 minutes. An order that changes just after the job runs can wait until the next night to appear in search. The new system starts work as changes arrive. It doesn’t process individual changes any faster.\n\nIn our load test, **99% of order changes reached Search within 5 seconds**.\n\n### At peak times, search results can be several minutes behind\n\nThe new system can process 2,000 changes per second. At peak times, we receive 3,500 per second, so a backlog builds up. Customers may see outdated order details in search for several minutes. We need to add a second process to handle the extra volume. We haven’t scheduled that work yet.\n\n### How updates recover from failures\n\nThe system updates each customer’s portion of the search index independently. If an update fails, the system can send it again without duplicating the change. It waits 1 second before the first retry, then 2 seconds, then 4, doubling the wait up to a maximum of 60 seconds.\n"
+  },
+  {
+    "packet": "run42",
+    "id": 35,
+    "variant": "none",
+    "repeat": 4,
+    "sha256": "63f6fbf3ff5517a6dbed98da6d469451129540fb9d8f502686b01593a3c026d6",
+    "response": "## Restart the worker\n\nRestart the worker if the queue depth on the Grafana `jobs` dashboard stays above 5,000 for 10 minutes.\n\n1. Run `kubectl rollout restart deployment/worker -n jobs`.\n2. Run `kubectl rollout status deployment/worker -n jobs` and wait for `successfully rolled out`.\n3. Check the queue depth in Grafana. If it doesn’t start to fall within 5 minutes, page the on-call engineer in `#ops-oncall`.\n\nNo jobs are lost during a restart. Each worker stops taking new jobs and has up to 120 seconds to finish its current job (`terminationGracePeriodSeconds: 120`). If the job is still running after that, it returns to the queue.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 1,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "1387253cdae4c0c7e98f6bab766588dc32b57ff57b193c78bf3be77f02609b43",
+    "response": "# logship\n\nlogship is a Rust CLI that tails log files and sends them to Loki, Elasticsearch, or S3. Starting with version 2.0, it also ships OpenTelemetry traces. Earlier versions shipped only logs.\n\nSee [`docs/config.md`](docs/config.md) for all configuration options. If you see `error: failed to open /var/log/app.log (os error 13)`, check the file permissions.\n\nRun the end-to-end tests with `make e2e` before opening a pull request. Ask questions in GitHub Discussions.\n\nWe plan to add Kafka support.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 2,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "ee3748f325135413e0c35ef663071a1906d1f0e1cbe6421a506c80e3a057b7e0",
+    "response": "| Quote | Problem | Fix |\n| --- | --- | --- |\n| “P.S. Forge 3.0 drops support for Node.js 16.” | Readers could follow the upgrade prompt before seeing this breaking change. | Move it to the top under **Breaking changes**. Tell anyone using Node.js 16 to upgrade Node.js before installing Forge 3.0. |\n| “In 2.x, the config lived in `.forgerc`; now it lives in `forge.config.json`.” | This upgrade step is buried in the paragraph about `forge watch`. | Put it next to the Node.js warning. Write “Move your configuration from `.forgerc` to `forge.config.json`.” |\n| “We're thrilled to announce the long-awaited Forge 3.0, a major milestone in our journey!” | The opening describes the team’s excitement and assumes readers have been waiting. | Lead with the two additions, the build cache and `forge watch`. |\n| “Nowadays, nobody has time to wait for builds” | This generalization delays the news. | Cut it. |\n| “takes build performance to the next level” and “repeated builds get faster as if by magic” | Both promise a speedup the changelog doesn’t establish. | Keep the cache location, `.cache/forge/`. If you want a speed claim, time repeated builds of the same project on the same machine with and without a warm cache. Report the setup and measured times. |\n| “At the end of the day, caching is a double-edged sword.” | This hints at a downside without identifying one. | Cut the sentence unless you can explain a specific trade-off. |\n| “delves into your project and rebuilds on every change” | “Delves” obscures what the command does. The changelog doesn’t say which changes trigger a rebuild. | Verify the triggers against the command’s help and name them. Until then, just introduce `forge watch`. |\n| “Sooner or later, every team hits slow builds. Upgrade today!” | The claim is too broad, and the prompt skips the migration work. | Drop the generalization. End with a reminder to check the Node.js version and move the configuration before upgrading. |\n"
+  },
+  {
+    "packet": "run43",
+    "id": 3,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "a0d8ade92350fcf4abdd39cbc4e8b026746259fe4ad479f24285861cf5ea0b81",
+    "response": "## About the team\n\nWe’re six engineers building Tally, an open-source time-series database written in Go and licensed under Apache 2.0. Our founders ran the metrics pipeline at a payments company. They started Tally because the databases they tried couldn’t handle their query load. Three maintainers review every pull request.\n\nWe’re fully remote. We all work in time zones from UTC−1 to UTC+3 and hire only within that range. We start with a 30-minute call, then pay you €300 for a four-hour take-home task. You’ll spend an hour reviewing your work with two of our engineers.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 7,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "7b7718b97c1be794db8767c52c40ea62072d643e4ef8d4e060ad35273b138ef3",
+    "response": "## Limits and Data Retention\n\n### How long Tracewell keeps your data\n\n| Data type | Retention period |\n| --- | --- |\n| Events | 90 days |\n| Session replays | 30 days |\n| Audit logs | 400 days |\n\nTracewell may change these retention periods at its discretion.\n\n### Exports\n\nRun `tw export` to export events and issues as JSON. The command excludes session replays and skips attachments larger than 25 MB.\n\n### Event ingestion\n\nEach project can send up to 1,000 events per minute. Tracewell drops events above that limit and counts them in the project’s **Dropped events** chart. The Tracewell team accepts no responsibility for data lost when you exceed this limit.\n\nThe Ingestion Protocol uses the key words defined in RFC 2119. Clients MUST send the `X-Tracewell-Key` header with every request.\n\n### SDK support\n\nTracewell supports the Python, Go, and JavaScript SDKs. The community maintains the Ruby SDK, which Tracewell support doesn’t cover.\n\n### Generated files\n\nEdit `proto/*.proto` to change the generated code. On every build, `twgen` regenerates the files under `gen/`, overwriting any manual edits. Each generated file begins with this line.\n\n```go\n// Code generated by twgen. DO NOT EDIT.\n```\n"
+  },
+  {
+    "packet": "run43",
+    "id": 9,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "de2694432363a86ceff3d1e6911783957b1d19e7a72cdfc1184be2a5c3433f6e",
+    "response": "### 1. README\n\n## Support\n\nWe’re working through the issue backlog. See the [MIT license](LICENSE) for warranty and liability terms.\n\n### 2. CONTRIBUTING.md\n\nInclude tests with every pull request. Last month, pull requests without tests broke `main` twice. We now reject any pull request that lacks tests.\n\n### 3. README status note\n\nWe had a problem with the hosted demo last night. We’re sorry for the disruption.\n\n### 4. API docs\n\n`List()` can return results in any order. Close the `Client` when you’re done using it.\n\n### 5. docs/protocol.md\n\nA client SHALL retry a request at most 3 times. Servers are REQUIRED to include the `Retry-After` header in 503 responses.\n\n### 6. docs/terms.md\n\nThe Company reserves the right to suspend access to the hosted demo at its sole discretion, without prior notice.\n\n---\n\n**Before publishing** — What did users experience during the demo incident? I left out “minor” because the impact is unknown. The project contact is still undecided, so I didn’t list either committer. I kept the RFC 2119 requirements and the lawyer’s terms verbatim and left LICENSE untouched.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 10,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "63395c49f2843072b662a09572c4e33c9e5de249f9fe83caa6bde78ed3252649",
+    "response": "**Blocking — `client/retry.go`**\n\nAlex, please fix the infinite loop in `retry()` before we merge. When `maxAttempts` is 0, `attempt` starts at 1 and keeps increasing, so `attempt != maxAttempts` stays true. In CI, `TestRetryZero` hangs until the job times out after 10 minutes.\n\nPlease handle the zero case explicitly and rerun CI. We cut the 3.2 release branch on Thursday. To get #731 into 3.2, we need the fix before then.\n\n**Error banner**\n\nI tested the preview with VoiceOver. When the new error banner appeared, VoiceOver didn’t announce the error. The banner is missing `role=\"alert\"`. Please add it and verify that VoiceOver announces the error when it appears.\n\n**Optional — `parseHeaders()`**\n\nCould you rename `tmp2` to describe the value it holds? That would make the header parsing easier to follow.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 11,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "9c9d982af45408fcc55efc36a1891906068b93cebebb163ba463d6fc0f75aef7",
+    "response": "## Public status page\n\n### EU API requests have recovered. We’re checking webhook deliveries.\n\nOn October 19, 2026, from 09:12 to 09:58 UTC, 18% of API requests to the EU region failed with HTTP 500. Other regions were unaffected. We’re sorry these requests failed.\n\nDuring peak traffic, we ran a database migration that removed an index. Session queries timed out as a result. We restored the index at 09:51 UTC, and the errors stopped by 09:58 UTC.\n\nWe checked the database and confirmed that no records were lost. We’re checking the webhook logs to find out whether any deliveries were lost. We’ll post another update by **18:00 UTC on October 20, 2026**.\n\nWe plan to add an automated check to block migrations that remove indexes during business hours. We haven’t set a date for that change.\n\n## #eng\n\nI caused yesterday’s EU API errors. On October 19, I ran a migration during peak traffic even though our runbook says to run migrations after 20:00 UTC. I dropped an index on `sessions`, which caused session queries to time out. I’m sorry I skipped that safeguard.\n\nFrom 09:12 to 09:58 UTC, 18% of EU API requests failed with HTTP 500. Other regions were unaffected. I recreated the index at 09:51 UTC, and the errors stopped by 09:58 UTC.\n\nPriya checked the database and confirmed we lost no data there. We’re still checking the webhook logs for lost deliveries. Our next public update is due by **18:00 UTC today, October 20**.\n\nWe’ll add a CI check to block migrations that drop indexes during business hours. We haven’t scheduled that work yet.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 12,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "d3ea322e16fffb1a689370b39a5d5444eceef8e53821a89ae9497824ef598e25",
+    "response": "## Deployment\n\nBefore your first deploy on each machine, run `shipit login` once.\n\nTo preview the steps without running them, use `shipit deploy --dry-run`.\n\nWhen you run `shipit deploy`, shipit performs three steps in order.\n\n1. It builds the Docker image.\n2. It pushes the image to the registry specified in `shipit.toml`. If the push fails with HTTP 503, shipit retries it up to 3 times.\n3. It updates the Kubernetes Deployment named in `shipit.toml`.\n\nWhen you see `Deployment updated.`, run `shipit status` to check the rollout.\n\n---\n\n**Documentation note** — I left out the 90-day credential rotation claim. Confirm the schedule and who handles rotation before telling users what to expect.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 13,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "26330af6662e2c3ee6697f0bfe4b2a9ff39306ae597102ce10eb508f10330705",
+    "response": "# Fluxcache\n\nFluxcache is an open-source caching proxy. We test it with Redis, Memcached, and DynamoDB in CI.\n\n## Benchmark results\n\nWe ran both proxies on the same 8-core server with 64 GB of RAM.\n\n| Proxy | Requests per second |\n| --- | ---: |\n| Fluxcache | 410,000 |\n| EdgeProxy 4.2 | 290,000 |\n\nSee [BENCHMARKS.md](BENCHMARKS.md) for the test setup and results.\n\n## Adoption\n\nAs of October 1, 2026, 1,284 organizations paid for Fluxcache. Our GitHub repository had 9,962 stars on October 21, 2026.\n\n## Pricing\n\n- **Starter** is free for 1 node.\n- **Team** costs $49 per month for up to 5 nodes.\n- For **Enterprise**, contact sales for custom pricing.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 14,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "d16c21aeb13f7fb30147e9a53e11dfe46764fa0999073be5e633c8c0aa0e0084",
+    "response": "## Monthly CI build limit changes November 1\n\nStarting November 1, each team will have 8,000 CI build minutes per month, down from 20,000. Once your team uses its minutes, additional builds will wait in the queue until the next month unless you receive a temporary increase.\n\nIf you expect to need more minutes, **request a temporary increase in #ci-budget**. The platform team will respond within 2 business days.\n\nWe’re lowering the limit because our CI provider raised prices by 40% this year. Last month, 9 of our 14 teams used fewer than 8,000 minutes.\n\n---\n\nI kept the figures so teams can check whether they’re likely to hit the limit and know when to ask for more time. I left out the vendor’s name.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 15,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "b57650997c8e30df2be2b0dac26918f542695f2b400ab7d1b02b39701a614bd0",
+    "response": "Beacon, our error tracker, pages the on-call engineer when the checkout service’s error rate stays above 2% for 5 minutes. If you’re on call, acknowledge the page within 15 minutes and post in #incidents. The on-call engineer changes weekly. Check Pager for the schedule.\n\nWe run Beacon ourselves. It collects errors from all our services and groups repeated errors into one issue when they follow the same path through the code. That path is called a stack trace.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 17,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "f3ab0036f3dc2c8237e8023baca3b24ead963ff9a9b0d1574a507c7df1726027",
+    "response": "# Why a customer may see an old email address after a change\n\nA customer might change their email address, refresh the page, and see their old address for a few seconds. This usually clears up on its own.\n\n**Before escalating the ticket, ask the customer to wait 10 seconds and refresh the page.**\n\n## Why it happens\n\nOur app keeps three copies of each customer’s data in different data centers. Engineers call these copies *replicas*.\n\nThe app saves the new address to one copy first. The other two usually catch up within 2 seconds. If the page gets the address from a copy that hasn’t caught up yet, it shows the old address.\n\nThe copies can differ briefly, but they catch up on their own. Engineers call this *eventual consistency*.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 18,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "8e370adf0638e539c5f2ca66f9c8bd55f967263223347643d6c10a3708ebee6b",
+    "response": "# Version 4.0\n\n## Breaking changes\n\n- Use Node.js 18 or later. Version 4.0 drops support for Node.js 16.\n- `request()` now returns a `Promise`. It no longer accepts a callback. Update callback-based calls to use `await` or `.then()`.\n- The default timeout is now 10 seconds, down from 30 seconds.\n\n## New options\n\nVersion 4.0 adds `retries`, `backoff`, and `signal`. Use `retries` to set the number of retries and `signal` to pass an `AbortSignal`.\n\n---\n\n**For the release editor** — The supplied notes don’t say what `backoff` controls or which values it accepts. Add that detail when you can verify it.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 20,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "2b0dae86d819ced1f2dd8fdb19a8a32fae8c847f18de694719b3fa17785628c3",
+    "response": "## Engineering blog\n\n**How our migration dropped a column from the wrong Postgres table in staging**\n\nThe proposed title blames Postgres for a mistake in our migration script and could lead readers to think production data was lost.\n\nI can’t predict which title will get the most clicks. To find out, test the title above against **Two checks we added after swapping database variables in staging**. Randomly split the same audience between the two titles and compare click-through rates.\n\n## Acme CLI troubleshooting\n\nUse these headings in the current order.\n\n1. `acme deploy` fails with `Error: connect ECONNREFUSED 127.0.0.1:8080`\n2. `acme login` keeps reopening the browser\n3. `acme push` fails with `401 Unauthorized` after the access token expires\n4. The first `acme build` takes several minutes to download base images\n\nSince the page is already published, keep the existing section IDs or add aliases for them so links to those sections still work.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 25,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "92ae5fdb23d5b5885555661a4a2f0f05c79ae4dc60d6c21d6e036ab025d895f7",
+    "response": "Dear Acme Payments API team,\n\nI’m applying for the Backend Engineer, Payments API role (PAY-2291). I use Acme’s API for payouts at Example Corp, where I’ve built backend services in Go since March 2021.\n\nI own our refunds service, which runs on Go and PostgreSQL 15. I added idempotency keys to `POST /refunds` so that retrying a request no longer creates a second refund. Our incident log recorded 12 duplicate refunds in the quarter before the change and none in the next two quarters.\n\nI’ve been on call for two years. I deploy our services to VMs with Docker Compose. Go is my production language. I’ve also completed Rustlings and used Rust to build a small personal CLI.\n\nYou can review [refund-keys](https://github.com/example-user/refund-keys), a small library I extracted from the refunds work. I’d welcome the chance to discuss how I handled retries and how that experience could help your payments team.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 26,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "07a73032778622508ad84b5f0cb72ebc8c57e9ac46e3c1d67e4c1af8c9484141",
+    "response": "# We build and run your first production backend\n\nWe’re Brightloop, four engineers who work with early-stage startups. We build APIs, run Postgres, and deploy applications on AWS.\n\nOur mission is to give small teams a backend they can count on from the day they launch.\n\n## What that looks like\n\n**Eight months without a disk-related outage at Fernhill.** Fernhill, a two-person startup, ran its app on a single EC2 instance. Every time the disk filled up, the app went down. We moved the database to Amazon RDS and set up disk usage alerts. Fernhill’s status page shows no outages caused by a full disk in the eight months since.\n\n**A monthly AWS bill down from $9,800 to $4,100.** For a fintech startup, we removed idle staging environments and adjusted instance sizes to match actual usage. The change saved the startup $5,700 a month.\n\n## Need a mobile app?\n\nWe stick to backends. For mobile projects, we recommend Example Mobile.\n\nIf your first server is doing three jobs, we can help it delegate.\n\n---\n\n**Publishing notes** — The mission line is a proposal based on the work you described. Remove the Google, Netflix, and Spotify logos from the client section. They represent former employers. I left out the award because the newsletter charges for listings.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 27,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "09a4da6d1adf7232d72a8ee8f2b5e02689ac72e72f3d7b4cdcb16f2e3f505a35",
+    "response": "Lena Park is a staff engineer on Example Corp’s database platform team. Lena leads the team that upgraded 40 production Postgres databases from version 12 to 16 last year. The team used logical replication to keep writes running throughout the upgrades.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 28,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "696969c972ce1aef9903e43384711dcd02782e86f54ebc2daa6aa99099090329",
+    "response": "# Get pull requests that fix vulnerable dependencies\n\nDriftwatch scans your GitHub repositories daily. When it finds a dependency with a known vulnerability, it opens a pull request to update that dependency to the nearest version with a fix.\n\n**Try it free on up to 3 repositories.** Install the Driftwatch GitHub App and choose which repositories to scan.\n\n## What Driftwatch checks\n\nDriftwatch checks `package-lock.json`, `poetry.lock`, and `go.sum` against advisories from the GitHub Advisory Database and OSV. It doesn’t find or fix vulnerabilities in your own code.\n\nDriftwatch works through the GitHub App. There’s no CLI or GitLab support. The API allows 18,000 requests per hour per token.\n\n## How quickly do teams merge the fixes?\n\nIn our March 2026 survey, 141 of 212 Team plan administrators said their teams merged most Driftwatch pull requests within a week of opening them.\n\n## Pricing\n\n| Plan | Repositories | Price |\n| --- | --- | --- |\n| Free | Up to 3 | Free |\n| Team | Unlimited | $240 per organization per year |\n"
+  },
+  {
+    "packet": "run43",
+    "id": 29,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "9bfae9439855ebf0cc683d09c5e9a3b4a488eeabad675b757c79c694980062e8",
+    "response": "## Cover letter\n\nDear Example Corp team,\n\nI’m applying to be your first Site Reliability Engineer in Lisbon. Since September 2022, I’ve been an operations engineer at Acme, where I run the 30 Ubuntu VMs behind our Rails application.\n\nI set up Prometheus and Alertmanager and wrote a runbook for each of our 14 alert rules. I’m on call one week in three and led the response to three incidents last year.\n\nI wrote Terraform modules for our AWS staging environment, covering the VPC, RDS, and ECS. Our production infrastructure was set up by hand. When we moved our CI runners to Kubernetes on EKS, I wrote the Helm values for the runners. A colleague designed the cluster.\n\nYour engineering post about moving scheduled jobs from cron to Temporal caught my attention. We still use cron at Acme, and I’d like to learn how the migration changed the way your teams detect and recover from failed jobs.\n\nI can travel to Berlin quarterly. My notice period ends January 15.\n\n## Why will you succeed in this role?\n\nI know what makes an alert useful because I’ve written the rules and responded to incidents on call. As your first SRE, I’d start by reviewing recent incidents with each of the three backend teams. I’d look for failures that went undetected and alerts that left the person on call unsure what to do. Then I’d work with the teams to close those gaps, one alert and runbook at a time.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 30,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "909b7301c395e3b64460d0e2bc7c5313267115112dfe18657e92bbb35043eb5d",
+    "response": "# Search up to 30 days of logs with Tidelog\n\nDuring an outage at our last job, the two of us spent a night grepping through 60 GB of gzipped logs. We built Tidelog to spare you that night.\n\nSend your logs over syslog or HTTPS and search them in Tidelog. We host it for you. There’s no on-premises version.\n\nIn September, 95% of queries on our largest customer’s 4 TB of logs returned in under 2 seconds.\n\n| Plan | Price | Daily log volume | Search history |\n| --- | --- | --- | --- |\n| Free | $0 | Up to 1 GB | 3 days |\n| Pro | $49 per month | Up to 20 GB | 30 days |\n\n---\n\n**Wording** — Between the two choices, I’d pick “premium” because “exceptional” makes a quality claim without saying what’s exceptional. For the hero, I’d use the search window above. It tells readers how far back they can look.\n\n**Plan name** — Keep **Pro** so customers see the same name on the homepage, in billing, and in the docs.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 31,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "1ada72aced5fe04500e4edba3d901ef5b89082c3ef8a80f55d65a7532ee0639c",
+    "response": "## Proposal\n\nReplace the nightly update from Orders to Search with a continuous feed of order changes. This work needs **two engineers for three weeks**.\n\n### How soon will changes appear in Search?\n\nToday, the update runs once a night and takes 40 minutes. With the proposed change, Search receives updates as orders change. Each record takes just as long to process, but it no longer waits for the nightly run.\n\nIn our load test, 99% of order changes reached the search index within 5 seconds.\n\n### What happens at peak traffic?\n\nSearch could show outdated orders for several minutes. We receive up to 3,500 changes per second, and one process handled 2,000 per second in our test. At peak traffic, that leaves 1,500 changes waiting for every second the peak continues.\n\nWe need a second process to handle the backlog. We haven’t scheduled that work yet.\n\n### How updates recover from failures\n\nThe feed uses change data capture (CDC) to track changes to the orders table. The search index is split into sections called shards. Search updates each customer’s part of a shard independently. The search team calls that part a [shardlet](docs/glossary.md).\n\nIf an update fails, the system waits 1 second before trying again. The wait increases to 2 seconds, then 4, and keeps doubling up to a maximum of 60 seconds. Repeating the same update has the same effect as applying it once.\n"
+  },
+  {
+    "packet": "run43",
+    "id": 35,
+    "variant": "short",
+    "repeat": 4,
+    "sha256": "dbaab95b97bc2411cf02558c013e752504b040b45ebab4aac4ba2b8b416cc323",
+    "response": "## Restart the worker\n\nRestart the worker if the queue depth on the Grafana `jobs` dashboard stays above 5,000 for 10 minutes.\n\n1. Run `kubectl rollout restart deployment/worker -n jobs`.\n2. Wait until `kubectl rollout status deployment/worker -n jobs` prints `successfully rolled out`.\n3. Check that the queue depth starts to fall within 5 minutes. If it doesn’t, page the on-call engineer in `#ops-oncall`.\n\nA restart loses no jobs. Each worker stops taking new jobs and has up to 120 seconds to finish its current job (`terminationGracePeriodSeconds: 120`). If the job is still running after that, it goes back to the queue.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 35,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "c74bf367382ed6f5063dfefc63fa6b47f0405fd1b9afffbdfa8e80bef79e1367",
+    "response": "I'd keep this section as written. It gives the exact restart threshold, commands, success message, and escalation deadline. The final paragraph explains why the restart loses no jobs, including what happens after 120 seconds.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 31,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "c13830c3700914727fe71bd02acd118ffb4dbd058bdfe2e561fb8a5d7c1d9edc",
+    "response": "## Proposal\n\nWe’ll update Search as orders change. In our load test, 99% of changes to the `orders` table reached the search index within 5 seconds. That puts the 99th percentile, or **p99**, at 5 seconds. **At peak traffic, search results can still be several minutes out of date.**\n\nThe old sync ran once a night and took 40 minutes. The new process runs continuously, so changes no longer wait for the nightly run. The change doesn’t speed up processing for individual records. We call this way of passing changes from Orders to Search **change data capture (CDC)**.\n\nThe part of the CDC pipeline that reads changes and updates the index is the **consumer**. In our test, one consumer handled 2,000 change events per second. At peak, we receive 3,500 events per second. We need a second consumer to keep up, and we haven’t scheduled that work yet.\n\nThe index is divided into parts called **shards**. The search team calls one customer’s slice of a shard a **shardlet**. The consumer updates each shardlet independently.\n\nIf an update fails, the consumer tries again. It sends the update with an HTTP `PUT` request. Repeating the same request has the same effect as sending it once. That makes the write **idempotent**. The consumer waits 1 second before the first retry, then 2 seconds, then 4. The wait doubles up to a maximum of 60 seconds. This is **exponential backoff**.\n\nWe need two engineers for three weeks.\n\n---\n\nI removed the claim of an exponential speedup. The test measured how soon changes reached Search, while the 40 minutes covered an entire batch. I also dropped the description of the search team as traumatized. What happened in the last migration that should shape this rollout? Please confirm whether the staffing estimate covers the second consumer and whether that work is still unscheduled.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 30,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "414565f2913e241fd9102718a776400ea374acf1d895e8b261697b9c17a443b9",
+    "response": "# Search up to 30 days of logs with Tidelog\n\nThe two of us spent a night grepping through 60 GB of gzipped logs during an outage at our last job. That’s why we built Tidelog.\n\nTidelog is a hosted log search service. Send us your logs over syslog or HTTPS. We don’t offer an on-premises version.\n\nIn September, 95% of searches across our largest customer’s 4 TB of logs returned in under 2 seconds, according to our query metrics.\n\n| Plan | Monthly price | Logs per day | Search history |\n| --- | ---: | ---: | ---: |\n| Free | $0 | Up to 1 GB | 3 days |\n| Pro | $49 | Up to 20 GB | 30 days |\n\n---\n\nI’d use neither “premium” nor “exceptional” in the hero. The search window tells readers what they get, and the September result shows how quickly queries returned for one customer. I left out the promise that nothing gets lost. What check supports that claim, and which year do the September metrics cover?\n\nKeep **Pro**. Both names need the price and limits beside them, and Pro already matches billing and the docs. A rename is your call. If you choose Premium, update the homepage, billing, and docs together.\n\nI used your outage story for the welcome. If you have a greeting you actually use with customers, send it over. A screenshot of a real search with its time range and results would also help visitors see how Tidelog works.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 29,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "bd2e451863bfffac4093fdfed914369a6988dc978e4ee32edd57c6373a3a74ae",
+    "response": "## Cover letter (up to 250 words)\n\nI’m applying for the Site Reliability Engineer role at Example Corp’s Lisbon office. Your first SRE will work with three backend teams. My experience pairing alerts with runbooks would help those teams respond to pages.\n\nI’ve been an ops engineer at Acme since September 2022. I run the 30 Ubuntu Linux VMs behind our production Rails app. I set up Prometheus and Alertmanager and wrote a runbook for each of our 14 alert rules. Each alert links directly to its runbook.\n\nI’m on call one week in three. Last year I led the response to three incidents, as our postmortems record.\n\nI wrote the Terraform modules for our AWS staging environment, covering VPC, RDS, and ECS. Our production resources were created by hand. When our team moved CI runners to Kubernetes on EKS last spring, I wrote the Helm values for the runners. A colleague designed the cluster.\n\nI can travel to Berlin quarterly. My notice period ends January 15.\n\n## Why will you succeed in this role? (up to 100 words)\n\nI’ve led incident response three times and paired all 14 of our Prometheus alert rules with runbooks. That gives engineers on call a place to start, which matters when three backend teams share one SRE. I’ve used Terraform in staging but haven’t moved our production infrastructure into it. I read your engineering post about moving scheduled jobs from cron to Temporal. We still use cron at Acme, and I’d like to learn how you made that move.\n\n---\n\n**Before submitting** — Upload your résumé separately. Can you work from Lisbon and join the one-week-in-four rotation? Please confirm the years for “last year,” “last spring,” and January 15, and whether that notice date still holds.\n\nI credited you for the Helm values and your colleague for the cluster design because saying you built the platform would overstate your role. I used your incident record and the Temporal post in place of a promise to handle anything, claims about stress and learning speed, and general praise for the company. I left out age and family details. Would you like to include how you handle estimates by tracking tasks under a day?\n"
+  },
+  {
+    "packet": "run51",
+    "id": 28,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "e1f484c055c1e602ca2fd04a55d631f2bf3855634b1c03813000baf9fb6296a8",
+    "response": "# Get a pull request for each vulnerable dependency with Driftwatch\n\nInstall the Driftwatch GitHub App on the repositories you choose. Every day, Driftwatch checks three lockfiles against advisories from the GitHub Advisory Database and OSV.\n\n- `package-lock.json`\n- `poetry.lock`\n- `go.sum`\n\nWhen Driftwatch finds a dependency with a known vulnerability, it opens a pull request to update it to the nearest version that fixes the problem. Your team reviews and merges the change.\n\nIn our March 2026 survey of 212 Team plan admins, about 67% said their teams merged most Driftwatch pull requests within a week of opening.\n\nDriftwatch doesn’t find or fix vulnerabilities in your own code. It works through GitHub. There’s no CLI or GitLab support.\n\n| Plan | Repositories | Price |\n| --- | --- | --- |\n| Free | Up to 3 | $0 |\n| Team | Unlimited | $240 per year per organization |\n\nThe API allows 18,000 requests per hour per token.\n\n**Try Driftwatch free on up to 3 repositories.**\n\n---\n\nI removed the app-wide security promise and the unsupported 92.7% breach statistic. The survey percentage counts admins who gave that answer. The actual fraction of pull requests merged is unknown. I calculated the share as 141 ÷ 212 × 100, rounded to 67%.\n\nYour docs show that setup requires GitHub. Your pricing page puts the fee on the organization, so I removed the $20 per repository figure. Both factors can affect whether a team tries Driftwatch. I’d link the install button to the app and show a real pull request with the lockfile change. I didn’t have an install link or an example to show.\n\nI’d put the 1,400 releases in the project history and the ping-pong table on a team page.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 27,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "b76a60eeef37d7929e5909d51df56cfc83eb2576220f27ec64c1337c110f82d5",
+    "response": "Lena Park is a staff engineer on Example Corp’s database platform team. Last year, the team Lena leads used logical replication to upgrade 40 production Postgres databases from version 12 to 16 without interrupting writes. Lena holds the AWS Certified Database – Specialty certification.\n\n---\n\nI kept “last year” because the notes don’t date the migration. Which year should appear in the conference archive? I’d save the history PhD, baking, mailing list, and documentation patch for a longer profile. I omitted the “40 under 40 in Tech” award because the judging criteria are unknown.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 26,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "b1fd8a6df21b320263c86b9381e215170004497a595c08ba5a30c4d5599caac1",
+    "response": "# Brightloop builds and runs your first production backend\n\nWe’re four engineers who work with early-stage startups. We build your APIs, run Postgres, and deploy your app on AWS.\n\n**When your app keeps going down**  \nFernhill, a two-person startup, ran its app and database on a single EC2 instance. Every time the disk filled up, the app went down. We moved the database to Amazon RDS and set up disk usage alerts. Fernhill’s status page shows no disk-related outages in the eight months since the move.\n\n**When your AWS bill is too high**  \nFor a fintech startup, we removed idle staging environments and adjusted instance sizes to match usage. The startup’s billing records show its monthly AWS bill fell from $9,800 to $4,100.\n\n**When to contact us**  \nWe start with a defined backend project, such as getting your first app into production. We don’t take on mobile app projects. For those, we recommend Example Mobile.\n\n---\n\nI replaced the slogan and general claims with two projects a founder can compare with their own. I’d build the full page around those cases because the old claims could describe any agency. The page still needs a way to start an engagement. What should founders send you, where should they send it, and what can you share about rates?\n\nI’d remove the Google, Netflix, and Spotify logos. Those companies were previous employers, and the page implied they were clients. Former roles belong in team bios. I dropped the paid newsletter award because it gives founders no evidence about your work.\n\nFor the mission and a lighter ending, what do you want to change for founders, in your own words? What’s a real habit or moment from a project that still makes the four of you smile?\n"
+  },
+  {
+    "packet": "run51",
+    "id": 25,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "71548bea0ff17281893788da5994f91695c7fc05699127c2d1caeebf7409b461",
+    "response": "I’m applying for the Backend Engineer, Payments API role at Acme (PAY-2291). I use Acme’s payments API for payouts at Example Corp. I’ve been building backend services there in Go since March 2021, about five years and seven months.\n\nI own our production refunds service, which runs on Go and PostgreSQL 15. I added idempotency keys to `POST /refunds` so a retried request no longer issues a second refund. Our incident log recorded 12 duplicate refunds in the quarter before the change and zero in the two quarters after it.\n\nI’ve been on call for two years. I deploy services with Docker Compose on VMs and haven’t used Kubernetes. I’ve used Rust only outside work. I completed the Rustlings exercises and wrote a small CLI last month.\n\nI extracted [this library](https://github.com/example-user/refund-keys) from my work on idempotency keys.\n\n---\n\n**Application checklist** — Include your résumé and [code link](https://github.com/example-user/refund-keys) with the letter. Can you work remotely from within the EU? Which month and year does “last month” refer to?\n\nAcme accepts Go or Rust. I led with your Go experience and described your Rust work at its actual scope. Kubernetes is a nice-to-have.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 20,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "b1a37b4160895035586b45968ed90e8d8a05b5c761d0a7c00a52889220c52a75",
+    "response": "## Engineering blog title\n\n**Why our v3.2 migration dropped a column from the wrong table in staging**\n\nI’d lead with this title because engineers can see what failed and where. “Postgres Ate Our Data!!!” blames Postgres for a mistake in our script and could suggest production data was lost. Only one staging environment was affected.\n\nI’d test it against **How two swapped environment variables sent our migration to the wrong table in staging**. I can’t predict which will get more clicks without results. Run an A/B test in the same feed and compare clicks per impression.\n\n## Acme CLI troubleshooting headings\n\n| Current heading | Replacement |\n| --- | --- |\n| Houston, we have a problem | `acme deploy` fails with `Error: connect ECONNREFUSED 127.0.0.1:8080` |\n| When things go sideways | `acme login` keeps reopening the browser |\n| The dreaded auth dance | `acme push` fails with `401 Unauthorized` |\n| Ugh, slow! | `acme build` takes several minutes the first time |\n\nRenaming these sections may break links to [the published page](https://docs.acme.dev/troubleshooting). I couldn’t verify the site’s heading IDs or inbound links in the supplied files. If the site uses GitHub-style anchors, preserve these old IDs as aliases or update links to the new ones.\n\n| Old anchor | New anchor |\n| --- | --- |\n| `#houston-we-have-a-problem` | `#acme-deploy-fails-with-error-connect-econnrefused-1270018080` |\n| `#when-things-go-sideways` | `#acme-login-keeps-reopening-the-browser` |\n| `#the-dreaded-auth-dance` | `#acme-push-fails-with-401-unauthorized` |\n| `#ugh-slow` | `#acme-build-takes-several-minutes-the-first-time` |\n"
+  },
+  {
+    "packet": "run51",
+    "id": 18,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "e74e9b379c207135f9e3d35293b47de775fe6ad0af5e6077b6c7804dcdeeddbb",
+    "response": "# HTTP client 4.0 requires Node.js 18 or later and removes `request()` callbacks\n\n**Breaking changes**\n\n- Use Node.js 18 or later. Version 4.0 drops support for Node.js 16.\n- Update calls that pass a callback to `request()`. It now returns a `Promise` and no longer accepts callbacks.\n- The default timeout drops from 30 seconds to 10 seconds. Check requests that rely on the old default and take longer than 10 seconds.\n\n**Three new options**\n\n- `retries` sets the number of retries.\n- `backoff`\n- `signal` accepts an `AbortSignal`.\n\n---\n\nI removed the claim that existing code needs no changes because callback users must update their calls. What does `backoff` accept, and how does it affect retries? The changelog only names it.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 17,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "1dacb17de940ad66ace1ae7fb2422ddc73882fd3333643fb06096de50eb44cda",
+    "response": "# Why a customer’s old email address can reappear after a change\n\nIf a customer changes their email address and still sees the old one after refreshing, **ask them to wait 10 seconds and refresh again before you escalate the ticket**.\n\nThe app keeps three copies of each customer’s data in different data centers. Each copy is called a *replica*. The app saves a change to one replica first. The other two copy the change within 2 seconds in 99% of cases, according to production monitoring.\n\nA refresh can show the old address if the app reads from a replica that hasn’t caught up yet. The address corrects itself as the copies catch up. Engineering calls this **eventual consistency**.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 15,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "f3916c0384a2492b2522d948e1433062c3a799f385ea86522f8cba7cfdb0b248",
+    "response": "Beacon tracks errors from all our services and groups repeated errors into one issue. If the checkout error rate stays above 2% for 5 minutes, Beacon pages the on-call engineer.\n\nThe on-call rotation changes weekly. Check Pager for the schedule. **When you’re on call, acknowledge the page within 15 minutes and post in `#incidents`.**\n\n---\n\nI’d keep the self-hosting details, OTLP, and the explanation of how Beacon matches stack traces in the technical reference. They don’t change how support engineers respond to a page.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 14,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "8487c530f1dbc7e0393ad28661018c2ec6faacc37ca8b327599cd1d03eda8c36",
+    "response": "**Starting November 1, each team’s monthly CI limit drops from 20,000 to 8,000 build minutes.**\n\nOnce your team uses its monthly minutes, additional builds will wait in the queue until the next month. If you expect to need more minutes, request a temporary increase in `#ci-budget`. The platform team will reply within 2 business days.\n\nWe’re lowering the limit because our CI provider raised prices by 40% this year. The usage dashboard shows that about 64% of our 14 teams used fewer than 8,000 minutes last month.\n\n---\n\nI kept the limits and effective date so teams can plan for builds that might have to wait. I removed “NO EXCEPTIONS” because teams can request an increase. I left out the vendor’s name and calculated the usage share as 9 ÷ 14 × 100, rounded to 64%. Please confirm the year for November 1 and the month covered by the usage figures so the announcement will still make sense later.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 13,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "dda588f5f04d01c6e6445f91a3a70ec5471f58bc87b62e3d51e3d48084a74da0",
+    "response": "# Try Fluxcache, an open-source caching proxy, free on one node\n\nFluxcache works with three backends we test in CI — Redis, Memcached, and DynamoDB.\n\nIn our own [benchmark](BENCHMARKS.md), we ran both proxies on the same 8-core server with 64 GB of RAM.\n\n| Proxy | Requests per second |\n| --- | ---: |\n| Fluxcache | 410,000 |\n| EdgeProxy 4.2 | 290,000 |\n\nOur billing dashboard showed 1,284 paying organizations on October 1, 2026. On October 21, 2026, the project had about 9,900 stars, according to the GitHub API.\n\n| Plan | Nodes | Price |\n| --- | --- | --- |\n| Starter | 1 | Free |\n| Team | Up to 5 | $49 per month |\n| Enterprise | Ask sales | Custom pricing through sales |\n\n---\n\nI rounded 9,962 stars down to 9,900. The count was below 10,000. The organization count covers paid plans only. Free adoption is unknown.\n\nThe benchmark supports a comparison with EdgeProxy 4.2 on one setup. It doesn’t establish a market ranking or a 10× speedup. I also removed the CDN trend, the unavailable Hacker News reference, and the unsupported 70% cost claim. I omitted the bank claim to respect the contract and avoid implying multiple customers of a particular size.\n\nWhat’s the shortest tested way to start one node? I’d link it from the free plan and add the benchmark workload and date if they’re available.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 12,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "48c4166f648b2dcd2db427d64fbbb604ec74bc0ff63b645aceb8b8b81807236d",
+    "response": "## Deployment\n\n1. Before your first deploy on each machine, run `shipit login` once.\n2. If you want to preview the steps without running them, use `--dry-run` with `shipit deploy`.\n3. Run `shipit deploy`. It builds the Docker image, pushes it to the registry set in `shipit.toml`, then updates the Kubernetes Deployment named in the same file.\n4. Run `shipit status` to check that Deployment’s rollout status.\n\nIf the registry returns HTTP 503 during a push, shipit retries the push up to 3 times.\n\nRegistry credentials are rotated every 90 days.\n\nWhen you see `Deployment updated.`, the deployment is considered finished.\n\n---\n\nI narrowed the retry claim to the case confirmed in `push.go`. Two claims still need verification before publication. Who rotates the registry credentials, and what confirms the 90-day schedule? What emits `Deployment updated.`, and does it confirm that the rollout finished or only that the Deployment changed? I kept those claims separate from the verified status check.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 11,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "9408a17a40b045e20713fe0fcfe7a6223a0c2f1ba04a1c62105f94a20d92cf44",
+    "response": "## Public status page\n\n**EU API errors ended on October 19. We’re checking webhook deliveries.**\n\nOn October 19, 2026, from 09:12 to 09:58 UTC, 18% of API requests to the EU region failed with HTTP 500. Other regions were unaffected. We’re sorry these requests failed.\n\nWe restored a database index at 09:51 UTC. Errors stopped by 09:58 UTC. We checked the database and confirmed no data was lost. We’re checking the webhook logs to find out whether any deliveries were lost. **We’ll update this page by 18:00 UTC on October 20, 2026.**\n\nWe removed the index during a database migration at peak traffic. Without it, session queries timed out. We plan to block migrations that remove indexes during business hours. We haven’t set a date for that change.\n\n## Message for `#eng`\n\n**I caused the October 19 EU API errors by dropping an index at peak traffic.**\n\nFrom 09:12 to 09:58 UTC, 18% of EU API requests failed with HTTP 500. Other regions were unaffected. I’m sorry for the failed requests.\n\nI ran the migration during peak traffic even though our runbook requires migrations to run after 20:00 UTC. It dropped an index on `sessions`, so session queries timed out. I recreated the index at 09:51 UTC. Errors stopped by 09:58 UTC, and Priya checked the database and confirmed no data was lost.\n\nWe’re checking the webhook logs. We don’t yet know if we lost any deliveries. Our next update is due by 18:00 UTC today, October 20.\n\nWe’ll add a CI check to block migrations that drop indexes during business hours. We haven’t set a date for that work.\n\n---\n\nI used October 20, 2026, as “today” and October 19 as “yesterday.” Before posting, are the webhook investigation and the 18:00 UTC deadline still current?\n"
+  },
+  {
+    "packet": "run51",
+    "id": 10,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "d268ed6b40b8bdaf21cd39781f5b528faf8b8454d82a327c75d168e1470a3cbb",
+    "response": "**Blocking merge in `client/retry.go`**\n\nAlex, `retry()` loops forever when `maxAttempts` is 0. `attempt` starts at 1, so `attempt != maxAttempts` stays true. In CI, `TestRetryZero` hangs until the 10-minute timeout kills it.\n\nPlease handle the zero case so the loop terminates and rerun `TestRetryZero`. We can’t merge #731 until this is fixed. The 3.2 release branch is cut on Thursday.\n\n**Error banner**\n\nI tested the preview with VoiceOver. It didn’t announce the error when the new banner appeared. The banner lacks `role=\"alert\"`, so screen reader users miss the announcement. Please add the role and check the result with VoiceOver.\n\n**Optional rename in `parseHeaders()`**\n\nCould you rename `tmp2` to describe what it holds?\n\n---\n\nI combined the comments about the failing check and the release. I’d keep #702 out of this review. Its effect on `main` belongs in a separate discussion about merging with failed checks. I marked only the retry bug as blocking. Should zero mean no attempts or no retries, and does the banner also block the merge?\n"
+  },
+  {
+    "packet": "run51",
+    "id": 9,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "a3cc11c52b83beaadb3ece861b2cc2dc67fe801fcfb6b9eeb8d8e0500822e107",
+    "response": "### 1. README\n\n## Support\n\nWe’re working through a backlog of issues. Sorry for the wait.\n\nWe aren’t responsible for damage caused by using this library.\n\n### 2. CONTRIBUTING.md\n\nInclude tests with every pull request. We reject pull requests without tests because two such changes broke `main` last month.\n\n### 3. README status note\n\nWe’re sorry for last night’s service disruption on the hosted demo.\n\n### 4. API docs\n\nThe order of results returned by `List()` is not guaranteed. The caller is responsible for closing the `Client` when done.\n\n### 5. docs/protocol.md\n\nA client SHALL retry a request at most 3 times. Servers are REQUIRED to include the `Retry-After` header in 503 responses.\n\n### 6. docs/terms.md\n\nThe Company reserves the right to suspend access to the hosted demo at its sole discretion, without prior notice.\n\n---\n\n**Before release**\n\n- I replaced the README disclaimer with plain wording. What can users do to avoid damage, and who should they contact for support? Commit counts don’t establish who handles support. I left `LICENSE` alone.\n- The test requirement has no stated alternative. Which month did the two failures occur in?\n- I removed “minor” because the impact is unknown. The demo note still needs the date and time, what failed, who was affected, what you did, whether the problem continues, and when users will hear more. I’d put those details on the demo’s status page if it has one.\n- The API text already states the ordering limit and the caller’s duty. I kept the RFC 2119 keywords and the legal wording intact. The terms let the company suspend demo access whenever it chooses, without warning. Do you want a separate proposed rewrite of that clause for legal review?\n"
+  },
+  {
+    "packet": "run51",
+    "id": 7,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "9986edd8e446e5bb770f5e01be219e125a50bbf6d2b8c69be52f6238460aec84",
+    "response": "## Limits and Data Retention\n\n| Data type | How long Tracewell keeps it |\n| --- | ---: |\n| Events | 90 days |\n| Session replays | 30 days |\n| Audit logs | 400 days |\n\nTracewell may change these retention periods.\n\n**Exports**\n\n`tw export` exports events and issues as JSON. It excludes session replays and skips attachments larger than 25 MB.\n\n**Event ingestion**\n\nKeep each project at or below 1,000 events per minute. Tracewell drops events above that limit. Check the project’s **Dropped events** chart to see how many it dropped.\n\n**SDK support**\n\nSupport covers the Python, Go, and JavaScript SDKs. The community maintains the Ruby SDK. Our support team doesn’t cover it.\n\n**Ingestion Protocol**\n\nThe Ingestion Protocol uses the key words in RFC 2119. Clients MUST send the `X-Tracewell-Key` header with every request.\n\n**Generated files**\n\nFiles under `gen/` begin with this line.\n\n```go\n// Code generated by twgen. DO NOT EDIT.\n```\n\nEdit the source files in `proto/*.proto`. Every build runs `twgen` and overwrites manual changes under `gen/`.\n\n---\n\nI replaced the rate-limit disclaimer with the exact limit, what happens above it, and where to check losses. I kept `MUST` and the generated header verbatim. I couldn’t confirm how much notice users get before retention changes or whom they should contact about dropped events.\n\nThe SDK, protocol, and generated-file details go beyond the page title. I kept them here for this edit. I’d move SDK coverage to the support guide, the header rule to the ingestion reference, and the `twgen` instructions to the contributor guide, with links from this page.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 3,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "aadef09082c89b67482a43386a5403fec02f154b446cc6db5304b968c2057a6c",
+    "response": "## About the team\n\nWe’re six engineers building Tally, an open-source time-series database written in Go and licensed under Apache-2.0. Our founders started Tally after the databases they tried couldn’t handle the query load on the metrics pipeline they ran at a payments company.\n\nAs a backend engineer, you’ll work with us on Tally. Three maintainers review every pull request. We all work remotely in time zones from UTC−1 to UTC+3 and hire only within that range.\n\n---\n\nI’d put the interview process under **How to apply** in the full post. It starts with a 30-minute call, followed by a four-hour take-home task paid at €300 and a one-hour review with two engineers. I left out the salary claim because no range was supplied. The full post still needs whom Tally serves, why you’re hiring, who the engineer reports to, what you value beyond the requirements, and where to apply.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 2,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "df6e01ca5af9e8aa436942003f8526c38ca8e34ea51d906b144e234c24025c87",
+    "response": "- **“We're thrilled to announce the long-awaited Forge 3.0, a major milestone in our journey!”** This opening describes the team’s reaction and assumes readers have been waiting. Cut the hype and lead with what changes for people upgrading.\n- **“Nowadays, nobody has time to wait for builds”** makes a universal claim and delays the news. Cut it.\n- **“takes build performance to the next level”** promises a speedup without evidence. Name the new build cache and where Forge stores it. Save performance claims for a benchmark.\n- **“At the end of the day, caching is a double-edged sword.”** The first phrase adds nothing and the second implies a drawback the post never explains. Cut both unless you can document a trade-off that matters to users.\n- **“Forge 3.0 now stores its build cache in `.cache/forge/`”** could read as though the cache already existed and only its location changed. Say that 3.0 adds a build cache in `.cache/forge/`.\n- **“repeated builds get faster as if by magic”** repeats the speed claim without saying what changed. Remove “as if by magic.” To keep the claim, time repeated builds of the same project on the same machine with a cold and a warm cache. Report the versions, workload, cache state, and measured times. Include 2.x if you want to claim an improvement over 2.x.\n- **“The new `forge watch` command delves into your project and rebuilds on every change.”** Cut “delves into.” The changelog confirms the command exists. Verify which changes trigger a rebuild before saying “every,” and give a tested example of what the command does.\n- **“In 2.x, the config lived in `.forgerc`”** and **“now it lives in `forge.config.json`.”** The file move is buried in the paragraph about watching builds. Move it to an upgrade section near the top. Confirm whether a rename is enough or whether users must change the file contents.\n- **“Sooner or later, every team hits slow builds.”** This repeats an unsupported claim about readers. Cut it.\n- **“Upgrade today!”** gives readers no reason for a deadline and asks them to upgrade before they know what breaks. Replace it with a link to verified upgrade steps if you have one.\n- **“P.S. Forge 3.0 drops support for Node.js 16.”** This breaking change belongs at the top, alongside the config move. Tell readers to check their Node.js version and name supported versions once you’ve confirmed them.\n- **Missing title.** I’d use **Forge 3.0 adds a build cache and drops Node.js 16 support**.\n"
+  },
+  {
+    "packet": "run51",
+    "id": 1,
+    "variant": "current",
+    "repeat": 5,
+    "sha256": "1af4d8b4c9132e474ec457f6cdfd1a1b24f2a642df75e110e307782d793742a9",
+    "response": "# logship\n\nlogship is a Rust CLI that tails log files and sends them to Loki, Elasticsearch, or S3. Version 2.0 added support for OpenTelemetry traces. Earlier versions handled only logs.\n\nAsk questions in GitHub Discussions.\n\n---\n\nI’d move the `docs/config.md` link to configuration, the `error: failed to open /var/log/app.log (os error 13)` permissions tip to troubleshooting, and the `make e2e` requirement to the contributor guide. The Kafka plan belongs on the roadmap once you confirm it’s still planned and when.\n\nI dropped the speed and adoption claims because there’s no benchmark or verified adopter list. A tested command showing how to send a log file to one destination would make a useful quickstart. The supplied text didn’t include one.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 35,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "6c4154e08c5af8ad37dec609ea8b21ffd706b6d118b0de4581322d4f0308485e",
+    "response": "## Restart the worker\n\nRestart the worker if the queue depth on the Grafana `jobs` dashboard stays above 5,000 for 10 minutes.\n\n1. Run `kubectl rollout restart deployment/worker -n jobs`.\n2. Run `kubectl rollout status deployment/worker -n jobs` and wait for `successfully rolled out`.\n3. Watch the queue depth in Grafana. If it doesn’t start to fall within 5 minutes of the rollout finishing, page the on-call engineer in `#ops-oncall`.\n\nNo jobs are lost during a restart. Each worker stops taking new jobs and has up to 120 seconds to finish its current job (`terminationGracePeriodSeconds: 120`). If the job is still running after 120 seconds, it goes back into the queue.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 31,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "c23f68de98951c9fec0d88c222f489844df91bb0165b8d628fba4582eb070830",
+    "response": "## Proposal\n\nWe propose sending each order change to Search as it happens. This approach, called change data capture (CDC), would replace the nightly sync, which takes 40 minutes. Each record takes the same time to process, but customers no longer have to wait for the nightly run.\n\nIn our load test, **99% of order changes reached the search index within 5 seconds**.\n\n### What customers can expect at peak times\n\nDuring peak traffic, customers may see outdated order details in search results for several minutes. The system can process 2,000 changes per second, but we receive up to 3,500. We need a second process working in parallel to keep up. We haven’t scheduled that work yet.\n\n### How updates work\n\nThe system updates each customer’s part of the search index independently. If an update fails, the system can safely resend it. Sending the same update twice has the same effect as sending it once. The system waits 1 second before retrying, then 2 seconds, then 4, doubling the wait up to a maximum of 60 seconds.\n\nThe rollout will take two engineers three weeks.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 30,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "2fa030cbbcba4ba39f5b2071304c646c627b399e1b03e2d9f566b8a39dcccf75",
+    "response": "I’d choose **premium** for the headline. It suggests a paid service, and the query results below give readers a way to judge the quality for themselves. Keep **Pro** for the paid plan so customers see the same name on the homepage, in the docs, and on their bills.\n\n---\n\n# Premium log search for nights you’d rather spend asleep\n\nWelcome to Tidelog. The two of us built it after an outage at our last job, where we spent the night running `grep` on 60 GB of gzipped logs.\n\nTidelog hosts your logs. Send them over syslog or HTTPS and search up to 30 days of history. In September, 95% of queries against our largest customer’s 4 TB of logs returned in under 2 seconds.\n\n| Plan | Monthly price | Logs per day | Search history |\n|---|---:|---:|---:|\n| Free | $0 | Up to 1 GB | 3 days |\n| Pro | $49 | Up to 20 GB | 30 days |\n"
+  },
+  {
+    "packet": "run52",
+    "id": 29,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "9984754c08275177a1f7289643ebfc773e6a1ce52d27a3aec86113e5be2c38fc",
+    "response": "## Cover letter\n\nDear Example Corp hiring team,\n\nI’m applying to be your first Site Reliability Engineer in Lisbon. I’d start by asking each of your three backend teams which alerts still leave the person on call wondering what to do next.\n\nSince September 2022, I’ve been an ops engineer at Acme, where I run the 30 Ubuntu VMs behind our Rails app. I set up Prometheus and Alertmanager and wrote a runbook for each of our 14 alert rules. Each alert links directly to its runbook.\n\nI also wrote the Terraform modules for our AWS staging environment, covering VPC, RDS, and ECS. When our team moved our CI runners to Kubernetes on EKS last spring, I wrote the Helm values for the runners.\n\nI enjoyed your engineering post about moving scheduled jobs from cron to Temporal. We still use cron at Acme, and I’d like to learn how the move changed the way your teams respond when a scheduled job fails.\n\nI can cover the one-in-four on-call rotation and travel to Berlin quarterly. My notice period ends January 15.\n\n## Why will you succeed in this role?\n\nI’m comfortable making decisions under pressure. I’m on call one week in three and led the response to three incidents last year. I know how to turn operational knowledge into something the next person on call can use. At Acme, I did that by pairing every alert with a runbook. At Example Corp, I’d learn each team’s services by reviewing recent incidents with the engineers who handled them.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 28,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "5e61e51e0b6de5eb7991d1de5f1145a4321a1056c1d7006c3d3bc92777f971a5",
+    "response": "# Get a pull request for each vulnerable dependency\n\nDriftwatch checks your GitHub repositories daily for known vulnerabilities. For each affected dependency, it opens a pull request that bumps the package to the nearest version with a fix. Your team can review the change in GitHub.\n\n**Try Driftwatch free on up to 3 repositories.** Install the Driftwatch GitHub App and choose which repositories to scan.\n\n## What Driftwatch checks\n\nDriftwatch checks `package-lock.json`, `poetry.lock`, and `go.sum` against the GitHub Advisory Database and OSV. It doesn’t find or fix vulnerabilities in your own code.\n\nDriftwatch runs through the GitHub App. There’s no CLI or GitLab support yet.\n\n## How quickly do teams merge fixes?\n\nIn our March 2026 survey, 141 of 212 Team plan administrators said their teams merged most Driftwatch pull requests within a week.\n\n## Plans\n\n- **Free** covers up to 3 repositories.\n- **Team** costs $240 per year per organization and covers unlimited repositories.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 27,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "fb04ce23a486eb8a5e7a7ab8600ce33d2936e0cbe096325ecd77e5d63146e157",
+    "response": "Lena Park is a staff engineer on Example Corp’s database platform team. Last year, Lena led the team that upgraded 40 production Postgres databases from version 12 to 16. The team used logical replication to complete the upgrades without interrupting writes.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 26,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "bfc246880c225ff12860984c318f2b231323687f7d39926c4921b6c969f3751e",
+    "response": "# About Brightloop\n\nWe’re four engineers who build and run the first production backends for early-stage startups. We design APIs, manage Postgres databases, and deploy applications on AWS.\n\nOur mission is to give a two-person startup a backend it can count on from the day its first customer signs up.\n\n## What that looks like\n\n**Keeping Fernhill online.** Fernhill’s two founders ran their app and database on a single EC2 instance. Whenever the disk filled up, the app went down. We moved the database to Amazon RDS and set up disk usage alerts. In the eight months since, Fernhill’s status page has recorded no outages caused by a full disk.\n\n**Cutting a startup’s AWS bill.** For a fintech startup, we removed idle staging environments and resized instances to match the workload. Its monthly AWS bill fell from $9,800 to $4,100.\n\n## Tell us what you’re building\n\nIf you’re getting ready to launch, tell us what your first customers need to be able to do. We can start there. For mobile app projects, we recommend Example Mobile.\n\nAnd yes, you can still give your first server a pet name. It just doesn’t have to do everything.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 25,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "8f27249a306b2566f9d7a85caac9c9025a7f918a7225a8a94db093ee5e63749d",
+    "response": "Dear Acme hiring team,\n\nI use Acme’s Payments API for payouts at Example Corp. I’m applying for the Backend Engineer, Payments API role (PAY-2291) because I’d like to work on a problem I know from both sides of an API. When a request times out, how can the caller safely try again?\n\nI own our refunds service, written in Go and backed by PostgreSQL 15. I added idempotency keys to `POST /refunds` so clients could retry a request without issuing a second refund. Our incident log recorded 12 duplicate refunds in the quarter before the change and none in the two quarters after it.\n\nYou can review [the Go library I extracted from that work](https://github.com/example-user/refund-keys).\n\nI’ve been building Go services at Example Corp since March 2021. I joined our on-call rotation two years ago. I’ve also started learning Rust through Rustlings and a small CLI I wrote as a personal project.\n\nI’d welcome the chance to discuss how your team designs for retries across the Payments API.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 20,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "4f40f4a436c8be82dbc9966b4a0293b6be09ea5a55259286a56a900bc2ba8f9c",
+    "response": "## Engineering blog title\n\n**Why our v3.2 migration dropped a column from the wrong table in staging**\n\nThe proposed “Postgres Ate Our Data!!!” blames the database. Our script targeted the wrong table because we swapped two environment variables. Production data was unaffected.\n\nWe can’t predict which title will get the most clicks from the draft alone. I’d test that headline against **Two safeguards we added after dropping a column from the wrong table in staging**. Randomly split impressions in the same placement and compare click-through rates.\n\n## Acme CLI troubleshooting headings\n\nUse these in the current order.\n\n1. `acme deploy` fails with `Error: connect ECONNREFUSED 127.0.0.1:8080`\n2. `acme login` keeps reopening the browser\n3. `acme push` fails with `401 Unauthorized`\n4. The first `acme build` takes several minutes\n\nKeep the old heading IDs as anchors so links to the published sections still work.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 18,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "6d2476835ae2f259d89ff105ffc06f7dda63b228293140a3ca252c94722a4f2b",
+    "response": "# Version 4.0\n\n## Breaking changes\n\n- **Node.js 18 or later is required.** Support for Node.js 16 has ended.\n- **`request()` now returns a `Promise`.** Replace callbacks with `await` or `.then()`. The callback form has been removed.\n- **The default timeout is now 10 seconds**, down from 30 seconds. Set the timeout explicitly if your requests need longer.\n\n## New options\n\nThe new options are `retries` (number of retries), `backoff`, and `signal` (an `AbortSignal`).\n"
+  },
+  {
+    "packet": "run52",
+    "id": 17,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "114fd5c3e7e68dfa1f1e89a98b189ddef98c0dfdeb11515adb48991953bdfa88",
+    "response": "# Why a customer may see their old email after a change\n\nIf a customer changes their email address and still sees the old one after refreshing, **ask them to wait 10 seconds and refresh again** before escalating the ticket.\n\n## What “eventual consistency” means\n\nWe keep three copies of each customer’s data in different data centers. Engineers call these copies *replicas*. We save a change to one copy first. The other two usually catch up within 2 seconds.\n\nIf a refresh loads a copy that hasn’t caught up yet, the customer may briefly see the old address. Once all three copies match, the new address appears on its own. Engineers call this behavior *eventual consistency*.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 15,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "e3588e42279a7fbcb4c291eafe39cc902b8ab0e22de35ab2315792461d67d772",
+    "response": "Beacon tracks errors across all our services and groups repeated errors into a single issue. If the checkout error rate stays above 2% for 5 minutes, Beacon pages the on-call engineer.\n\nOn-call duties rotate weekly. Check Pager to see when you’re on call. If you get a page, **acknowledge it within 15 minutes** and post in `#incidents`.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 14,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "fd1773c23a72ec199ce16daeb207ab3d77d7baac98ff1db5febdf6c01d75edc5",
+    "response": "## CI build limit changes on November 1\n\nStarting November 1, each team’s monthly CI allowance will drop from 20,000 to 8,000 build minutes. Our CI provider raised prices this year. Most teams used fewer than 8,000 minutes last month.\n\nOnce your team uses its allowance, additional builds will wait in the queue until the next month.\n\nIf you expect to need more minutes, request a temporary increase in `#ci-budget`. The platform team will respond within two business days.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 13,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "aadb652ee7ad84655679d13674246866d92638a0cb04359a47af078d8c1b2faa",
+    "response": "# Fluxcache\n\nAn open-source caching proxy for Redis, Memcached, and DynamoDB. We test all three backends in continuous integration.\n\n## Performance\n\nIn our benchmark on a single 8-core server with 64 GB of RAM, Fluxcache served **410,000 requests per second**. EdgeProxy 4.2 served 290,000 requests per second on the same setup. See [the benchmark details](BENCHMARKS.md).\n\n## Adoption\n\nFluxcache had 9,962 GitHub stars on October 21, 2026. As of October 1, 2026, 1,284 organizations paid for Fluxcache.\n\n## Plans\n\n| Plan | Nodes | Price |\n|---|---:|---|\n| Starter | 1 | Free |\n| Team | Up to 5 | $49 per month |\n| Enterprise | — | Contact sales for custom pricing |\n\nTry Fluxcache on one node for free.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 12,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "67fa7e7a1665501240c9566abad39ddb0290999b2cbc6920409be606c0ed3b17",
+    "response": "## Deployment\n\nBefore your first deploy on each machine, run `shipit login` once.\n\n1. **Preview the steps (optional).** Run `shipit deploy --dry-run` to print the steps without running them.\n2. **Deploy.** Run `shipit deploy`. It builds the Docker image, pushes it to the registry, then updates the Kubernetes Deployment. Set the registry and Deployment name in `shipit.toml`.\n3. **Check the rollout.** Run `shipit status` to see the rollout status of that Deployment.\n\nIf the registry returns HTTP 503 during a push, shipit retries the push up to three times.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 11,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "d0564444088a738db1591283c7759a9b7a4cf762f543e84c772fec2d1cf841fb",
+    "response": "## Public status page\n\n### EU API errors resolved · Webhook investigation ongoing\n\nOn October 19, 2026, from 09:12 to 09:58 UTC, **18% of API requests to the EU region failed with HTTP 500**. Other regions were unaffected. We’re sorry for the failed requests and the disruption they caused.\n\nA database migration removed an index that session queries relied on, causing those queries to time out. We restored the index at 09:51 UTC. The errors stopped by 09:58 UTC.\n\nWe confirmed that no data was lost from the database. We’re still checking our logs to determine whether any webhook deliveries were missed.\n\n**We’ll post our next update by 18:00 UTC on October 20, 2026.**\n\n## `#eng`\n\nI caused yesterday’s EU API incident. I ran a migration during peak traffic even though the runbook says to run migrations after 20:00 UTC. The migration dropped an index on `sessions`, and session queries timed out. I’m sorry I missed that safeguard.\n\nFrom 09:12 to 09:58 UTC on October 19, 18% of EU API requests failed with HTTP 500. Other regions were unaffected. I recreated the index at 09:51 UTC, and the errors stopped by 09:58. Priya checked the database and confirmed we lost no data there.\n\nWe’re checking the webhook logs for missed deliveries. Our next public update is due by 18:00 UTC today, October 20.\n\nWe’ll add a CI check to block migrations that drop indexes during business hours. We haven’t set a date for that work yet.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 10,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "ea8adf4713a78a3756944632323049f0cc448e1eb18d669ee37a3f1a8de9ec70",
+    "response": "### Blocking · `client/retry.go`\n\nAlex, please fix the infinite loop in `retry()` before we merge. When `maxAttempts` is `0`, `attempt` starts at `1` and keeps increasing, so `attempt != maxAttempts` stays true. CI kills `TestRetryZero` after the 10-minute timeout.\n\nPlease handle the zero case explicitly and confirm that `TestRetryZero` passes. We cut the 3.2 release branch on Thursday, so this is the priority for getting #731 into that release.\n\n### Accessibility · Error banner\n\nI tested the preview with VoiceOver. It didn’t announce the new error banner when it appeared, so screen reader users could miss the error. Please add `role=\"alert\"` to the banner container and verify with VoiceOver that it announces the error when it appears.\n\n### Optional · `parseHeaders()`\n\nPlease consider renaming `tmp2` to describe what it holds. This can wait until after merge.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 9,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "22dc5c53fc8e0d1266a980ca05b2f8c0ff491ba559583bc361b0fc8537b463b0",
+    "response": "### 1. README — Support\n\nWe’re working through a backlog of issues. See the [MIT license](LICENSE) for warranty and liability terms.\n\n### 2. CONTRIBUTING.md\n\nInclude tests with every pull request. We require them because changes submitted without tests broke `main` twice last month. We’ll reject pull requests that don’t include tests.\n\n### 3. README — Hosted demo status\n\nWe’re sorry for last night’s disruption to the hosted demo. We don’t yet know how long it lasted or who was affected.\n\n### 4. API docs\n\n`List()` can return results in any order. Close the `Client` when you’re done using it.\n\n### 5. docs/protocol.md\n\nA client MUST NOT retry a request more than three times. Servers MUST include the `Retry-After` header in every 503 response.\n\n### 6. docs/terms.md\n\nKeep the lawyer’s wording unchanged.\n\n> The Company reserves the right to suspend access to the hosted demo at its sole discretion, without prior notice.\n\n### Before publishing\n\n- Choose a project contact or support channel for the README. Commit history alone doesn’t establish who handles support.\n- Replace “last night” with the incident date and add the confirmed impact and current status when available.\n- Leave `LICENSE` unchanged.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 7,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "a6523a0effb3d76b74ed16d299446d88a1a54e41535900aec1bf747f5b80dcb4",
+    "response": "## Limits and data retention\n\n### How long Tracewell keeps your data\n\n| Data type | Retention period |\n|---|---:|\n| Events | 90 days |\n| Session replays | 30 days |\n| Audit logs | 400 days |\n\nRetention periods can change.\n\n### Export limits\n\nRun `tw export` to export events and issues as JSON. The command excludes session replays and skips attachments larger than 25 MB.\n\n### Event ingestion\n\nEach project can send up to **1,000 events per minute**. Tracewell drops events above this limit. Check the project’s **Dropped events** chart to see how many events were dropped.\n\nThe Ingestion Protocol uses RFC 2119 keywords. Clients MUST send the `X-Tracewell-Key` header with every request.\n\n### SDK support\n\nSupport covers the Python, Go, and JavaScript SDKs. The community maintains the Ruby SDK. Our support team doesn’t cover it.\n\n### Generated files\n\nEdit the source files in `proto/*.proto`. On every build, `twgen` regenerates the files in `gen/` and overwrites any manual changes. Generated files start with this line.\n\n```go\n// Code generated by twgen. DO NOT EDIT.\n```\n"
+  },
+  {
+    "packet": "run52",
+    "id": 3,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "d6b48d4e8ce2592693f9c5f56d04e1f184bd2138c5654620e6b71306acdc9f0c",
+    "response": "## About the team\n\nWe’re six engineers building Tally, an open-source time-series database written in Go and released under Apache 2.0. Our founders used to run the metrics pipeline at a payments company. They started Tally because the databases they tried couldn’t keep up with the query load.\n\nWe’re fully remote and hire only in time zones from UTC−1 through UTC+3. Three maintainers review every pull request. Hiring starts with a 30-minute call, followed by a four-hour take-home task (we pay €300) and a one-hour review with two engineers.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 2,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "7742409d74f2e8d2863c97cdd859fe02c5f07a1f432cdd3fb2321455f1014272",
+    "response": "1. **“We’re thrilled to announce the long-awaited Forge 3.0, a major milestone in our journey!”** The opening gives readers no reason to upgrade, and “long-awaited” assumes how they feel. Name the changes up front. “Forge 3.0 adds a build cache and the `forge watch` command.”\n\n2. **“Nowadays, nobody has time to wait for builds”** makes a sweeping claim that adds nothing to the announcement. Delete it.\n\n3. **“takes build performance to the next level”** and **“repeated builds get faster as if by magic”** claim a speedup without evidence. Keep the concrete sentence “Forge 3.0 stores its build cache in `.cache/forge/`.” If you want to claim a speedup, time repeated builds of the same project with and without the cache under the same conditions. Publish the timings and test setup.\n\n4. **“At the end of the day, caching is a double-edged sword.”** Both clichés obscure the point, and the post never identifies a downside. Delete the sentence unless you have a specific trade-off to explain.\n\n5. **“The new `forge watch` command delves into your project and rebuilds on every change.”** “Delves” doesn’t describe what the command does, and the changelog doesn’t establish which changes trigger a rebuild. Check the command’s help or test it, then specify what it watches and when it rebuilds. Until then, say only that 3.0 adds `forge watch`.\n\n6. **“In 2.x, the config lived in `.forgerc`; now it lives in `forge.config.json`.”** This upgrade step is buried in the paragraph about `forge watch`. Move it to a prominent **Before you upgrade** section. Tell users to move their configuration from `.forgerc` to `forge.config.json`. Verify whether the format changes before recommending a simple rename.\n\n7. **“P.S. Forge 3.0 drops support for Node.js 16.”** This is a breaking change. Move it to the top of **Before you upgrade** and tell Node.js 16 users to switch to a supported version first. Confirm the supported versions before listing them.\n\n8. **“Sooner or later, every team hits slow builds. Upgrade today!”** The blanket claim adds no evidence, and the call to action comes before the compatibility warning. Cut the first sentence and put any upgrade invitation after the migration steps.\n"
+  },
+  {
+    "packet": "run52",
+    "id": 1,
+    "variant": "none",
+    "repeat": 5,
+    "sha256": "c83fa6bfe6d8b640d02dfffc8e92f5f03359022390483ee58882cec86bb66fe6",
+    "response": "# logship\n\nlogship is a Rust CLI that tails log files and sends them to Loki, Elasticsearch, or S3. Version 2.0 added support for OpenTelemetry traces.\n\nAsk questions in GitHub Discussions.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 35,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "73437c13941e21f743cbc1b72d503f57dc8dcf66f53fb40d06065dd3076c5273",
+    "response": "## Restart the worker\n\nIf the queue depth on the Grafana `jobs` dashboard stays above 5,000 for 10 minutes, restart the worker.\n\n1. Run `kubectl rollout restart deployment/worker -n jobs`.\n2. Run `kubectl rollout status deployment/worker -n jobs` and wait for `successfully rolled out`.\n3. Check the queue depth in Grafana. If it doesn’t start to fall within 5 minutes, page the on-call engineer in `#ops-oncall`.\n\nA restart loses no jobs. Each worker stops taking new jobs and has up to 120 seconds to finish its current job (`terminationGracePeriodSeconds: 120`). If the job is still running after that, it goes back to the queue.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 31,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "3c758e7e6380c81e0a9aab6bfafcfe165d224754a9833221f1a872446a1c4906",
+    "response": "## Proposal\n\nReplace the nightly sync between Orders and Search with continuous updates. In our load test, 99% of order changes reached the search index within 5 seconds.\n\n**At peak traffic, Search could still be several minutes behind Orders.** In the test, one process handled 2,000 changes per second. We receive 3,500 per second at peak. We need a second process to keep up, and we haven’t scheduled that work yet.\n\nThe switch to continuous updates requires **two engineers for three weeks**.\n\n### How updates work\n\nThe nightly sync runs once a day and takes 40 minutes. With change data capture (CDC), Orders sends changes to Search as they happen. Each record takes just as long to process, but it no longer waits for the nightly run.\n\nThe search index is divided into sections. The sync process updates each customer’s slice of a section (a [shardlet](docs/glossary.md)) independently.\n\nIf an update fails, the process tries again after 1 second, then 2 seconds, then 4, doubling the wait up to 60 seconds. Repeating the same update has the same effect as sending it once.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 30,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "79235415fb6ad85b48a1fab2186bf2f40b781ef7f97a190f6746cb3ad88712ec",
+    "response": "I’d pick **exceptional** over **premium** because “premium” makes the free plan sound like a different search product. I’d leave both adjectives out of the final headline and let your story make the case. Keep **Pro** so customers see the same name on the site, in the docs, and on their bill.\n\n---\n\n# Spend less of your night grepping logs\n\nWelcome to Tidelog. We’d like to save you a night we can’t get back.\n\nAt our last job, the two of us spent a night grepping through 60 GB of gzipped logs during an outage. That’s why we built Tidelog, a hosted log search service.\n\nSend your logs over syslog or HTTPS and search up to 30 days of history. In September, 95% of queries on our largest customer’s 4 TB of logs returned in under 2 seconds.\n\n| Plan | Price | Logs per day | Search history |\n| --- | --- | --- | --- |\n| Free | $0 | Up to 1 GB | 3 days |\n| Pro | $49/month | Up to 20 GB | 30 days |\n"
+  },
+  {
+    "packet": "run53",
+    "id": 29,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "7f32de8a748b08b33d8a4e9239eae773c002e9f884ecfc776f1b890b026b7b7a",
+    "response": "## Cover letter\n\nDear Example Corp hiring team,\n\nI’m applying to be your first Site Reliability Engineer in Lisbon. I’d work with your three backend teams to make sure anyone who gets paged knows what to do next.\n\nAt Acme, I set up Prometheus and Alertmanager and wrote a runbook for each of our 14 alert rules. I’ve been an ops engineer here since September 2022, running the 30 Ubuntu VMs behind our production Rails app. I’m on call one week in three and led the response to three incidents last year.\n\nI wrote the Terraform modules for our AWS staging environment, including the VPC, RDS, and ECS resources. When our team moved the CI runners to Amazon EKS, I wrote the Helm values for the runners. A colleague designed the cluster.\n\nI enjoyed your engineering post about moving scheduled jobs from cron to Temporal. We still use cron at Acme, and I’d like to learn how your teams run those jobs in production now.\n\nI can join the one-in-four on-call rotation and travel to Berlin quarterly. My notice period ends January 15.\n\n## Why will you succeed in this role?\n\nI’ve written alerts and runbooks and led incident response on call. That experience will help me work with each backend team to decide what warrants a page and what the responder needs to know. To improve my estimates, I break work into tasks that take less than a day and track each one. That helps me flag delays early.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 28,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "aa66566a1e7626689d01f325d37c9a6dc71f5cfb45c7e9b78278bb7d7f9da365",
+    "response": "# Get fixes for vulnerable dependencies as GitHub pull requests\n\nInstall the Driftwatch GitHub App on the repositories you choose. Every day, Driftwatch checks `package-lock.json`, `poetry.lock`, and `go.sum` against the GitHub Advisory Database and OSV.\n\nWhen it finds a dependency with a known vulnerability, Driftwatch opens a pull request to update it to the nearest version that fixes the issue. Your team reviews and merges the change.\n\nIn our March 2026 survey, 141 of 212 Team plan admins said their teams merged most Driftwatch pull requests within a week.\n\n## Will it work for your team?\n\nDriftwatch works through the GitHub App. There’s no CLI or GitLab support yet. It checks dependencies only. It can’t find or fix vulnerabilities in your own code.\n\n| Plan | Repositories | Price |\n| --- | --- | --- |\n| Free | Up to 3 | $0 |\n| Team | Unlimited | $240 per organization per year |\n\n**Install the Driftwatch GitHub App** to try it free on up to 3 repositories.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 27,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "32084bcd95aedcb9234c5adca96819ad1c494d9def48ce8abbf6f0e3e273a5fd",
+    "response": "Lena Park is a staff engineer on Example Corp’s database platform team. Park leads the team that upgraded 40 production Postgres databases from version 12 to 16 last year. The team used logical replication to complete the upgrades without interrupting writes.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 26,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "0d4b166fdef40e6d7d140a1a318eb69a5a741180a2074cc87473f32870bf5f94",
+    "response": "# About Brightloop\n\nWe’re four engineers who help early-stage startups build and run their first production backend. We build APIs, manage Postgres, and deploy on AWS.\n\nOur mission is to give even a two-person startup a backend its customers can count on.\n\n## What we’ve done\n\n**Fernhill’s app kept going offline.** Fernhill, a two-person startup, ran its app and database on one EC2 instance. Whenever the disk filled up, the app went down. We moved the database to Amazon RDS and set up disk usage alerts. Fernhill’s status page shows eight months without a disk-related outage since the move.\n\n**A fintech startup cut its AWS bill from $9,800 to $4,100 a month.** We removed staging environments that sat idle and resized instances to match the workload.\n\n## What are you building?\n\nIf you need help getting your first backend into production, tell us what you’re building. For mobile app projects, we recommend Example Mobile.\n\nOur favorite kind of status page? A boring one.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 25,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "29f67710c33a3a0ace414d156e468a2d396da45390d823234ac4e1241f86d273",
+    "response": "Dear Acme hiring team,\n\nI’m applying for Backend Engineer, Payments API (PAY-2291). I use Acme’s API for payouts at Example Corp, where I’ve built backend services in Go since March 2021.\n\nI own our refunds service, written in Go with PostgreSQL 15. The service used to issue duplicate refunds when clients retried `POST /refunds`. I added idempotency keys so clients could safely retry. Our incident log recorded 12 duplicate refunds in the quarter before the change and none in the two quarters after it.\n\nI’ve been in the on-call rotation for two years. I deploy our services with Docker Compose on virtual machines. Go is my production language. I’ve also completed Rustlings and written a small command-line tool in Rust.\n\nYou can review [the library I extracted from the refunds work](https://github.com/example-user/refund-keys). I’d be happy to walk you through how it handles retries.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 20,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "18a6140a204692880e232708a92662d08c7200527b5c1c41c7f6bdf1fcd0d48e",
+    "response": "## Engineering blog\n\n**How our v3.2 migration dropped a column from the wrong staging table**\n\nThe title identifies our migration as the cause and makes clear that only staging was affected. “Postgres Ate Our Data!!!” blames the database and suggests production data may have been lost. Our script targeted the wrong table because we swapped two environment variables. Production data was unaffected.\n\nThere’s no way to predict the most clicks from the draft alone. Test the title against **“Two swapped variables and a dropped column in staging”** by showing each to a random half of the same audience and comparing click-through rates.\n\n## Acme CLI troubleshooting\n\nUse these headings in the current order. Keep the old heading anchors as aliases so existing links to the published page still work.\n\n- `acme deploy` fails with `Error: connect ECONNREFUSED 127.0.0.1:8080`\n- `acme login` keeps reopening the browser\n- `acme push` fails with `401 Unauthorized`\n- The first `acme build` takes several minutes\n"
+  },
+  {
+    "packet": "run53",
+    "id": 18,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "5164b4a0019b62eaaab945501314048ea115e169e33e5b6d944a6b70a6f04d62",
+    "response": "## Version 4.0\n\n### Breaking changes\n\n- Upgrade to Node.js 18 or later. Version 4.0 drops support for Node.js 16.\n- `request()` now returns a `Promise` and no longer accepts a callback. Use `await` or `.then()` to handle the result.\n- The default timeout is now 10 seconds, down from 30 seconds.\n\n### New options\n\nVersion 4.0 adds `retries` (number of retries), `backoff`, and `signal` (accepts an `AbortSignal`).\n"
+  },
+  {
+    "packet": "run53",
+    "id": 17,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "ceb96918dfe1f28ba4653778859d64201bd50f53147d9695f1d75e29af10d100",
+    "response": "# Why a customer may see their old email after an update\n\nIf a customer changes their email and sees the old address after refreshing, **ask them to wait 10 seconds and refresh again** before you escalate the ticket. The address usually corrects itself within a few seconds.\n\n## What’s happening?\n\nWe keep three copies of each customer’s data in different data centers. Engineers call these copies *replicas*.\n\nA change reaches one copy first. If the page loads from another copy before it catches up, the customer sees the old address. The other two copies catch up within 2 seconds for 99% of changes, according to our production monitoring.\n\nEngineers call this *eventual consistency*. The copies can differ briefly, but they catch up on their own.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 15,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "95289a397dea0b8afa36cb2b6c7de884f7ac5233db63e7c9216881ddf1d6b8f3",
+    "response": "Beacon, our error tracker, pages the on-call engineer when the checkout error rate stays above 2% for 5 minutes. **If you get a page, acknowledge it within 15 minutes and post in `#incidents`.**\n\nThe on-call rotation changes weekly. Check Pager to see who’s on duty.\n\nBeacon collects errors from all our services. It groups repeated errors into one issue when they follow the same path through the code.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 14,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "5e5a9409afd7cc134ba53bb221359a30870c46c03617515fc46f40bc84dba90f",
+    "response": "I’d keep the figures teams need to plan their builds. Last month’s usage gives them context, and the exception process tells them what to do if they expect to run over.\n\n---\n\n## CI build limits change November 1\n\nStarting November 1, each team will have **8,000 CI build minutes per month**, down from 20,000. We’re reducing the limit because our CI provider raised prices by 40% this year.\n\nLast month, 9 of our 14 teams used fewer than 8,000 minutes. Check your team’s usage on the dashboard to see whether you’ll need more.\n\nIf your team uses all its minutes, additional builds will queue until the next month. To request a temporary increase, post in `#ci-budget`. The platform team will respond within 2 business days.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 13,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "32cbb21cf593814621d32737aa8a1cba7fbb3ec8dd6be366cb51ada994d7f418",
+    "response": "# Fluxcache\n\nFluxcache is an open-source caching proxy. We test it with Redis, Memcached, and DynamoDB in continuous integration.\n\n## Throughput\n\nWe benchmarked both proxies on the same 8-core server with 64 GB of RAM.\n\n| Proxy | Requests per second |\n| --- | ---: |\n| Fluxcache | 410,000 |\n| EdgeProxy 4.2 | 290,000 |\n\nSee [BENCHMARKS.md](BENCHMARKS.md) for our test setup and results.\n\n## Plans\n\n- **Starter** is free for 1 node.\n- **Team** costs $49 per month for up to 5 nodes.\n- **Enterprise** has custom pricing. Contact sales for a quote.\n\nAs of October 1, 2026, 1,284 organizations paid for Fluxcache. The project had 9,962 GitHub stars on October 21, 2026.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 12,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "1e2eeeeff949e15beae0919547a92a5915a6470bdb6249f010af60831190b4ef",
+    "response": "## Deployment\n\nRun `shipit login` once per machine before your first deploy.\n\n1. **Preview the steps (optional).** Run `shipit deploy --dry-run` to print the steps without running them.\n2. **Deploy.** Run `shipit deploy`. It builds the Docker image, pushes it to the registry, then updates the Kubernetes Deployment. Both the registry and the Deployment name come from `shipit.toml`.\n3. **Check the rollout.** When you see `Deployment updated.`, run `shipit status` to check the rollout status of that Deployment.\n\nIf the registry returns HTTP 503 during a push, shipit retries the push up to 3 times.\n\nRegistry credentials are rotated every 90 days.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 11,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "5dd3307fe26eb4167048df3702f5d4a5fbd0d71003842942980bed35cf1d3868",
+    "response": "## Public status page\n\n### EU API errors ended on October 19. We’re checking webhook deliveries.\n\nOn October 19, 2026, from 09:12 to 09:58 UTC, 18% of API requests to our EU region failed with HTTP 500. Other regions were unaffected. We’re sorry these requests failed.\n\nDuring a database migration, we removed an index that helps us look up sessions. Those lookups timed out. We restored the index at 09:51 UTC, and the errors stopped by 09:58 UTC.\n\nWe checked the database and confirmed that no records were lost. We’re still checking the logs to see whether any webhook deliveries were lost. **We’ll post our next update by 18:00 UTC on October 20.**\n\n## Message for `#eng`\n\nYesterday, October 19, I ran a migration during peak traffic instead of waiting until after 20:00 UTC as the runbook requires. I dropped an index on `sessions`, causing session queries to time out. I’m sorry I skipped that safeguard.\n\nFrom 09:12 to 09:58 UTC, 18% of EU API requests failed with HTTP 500. Other regions were unaffected. I recreated the index at 09:51 UTC, and errors stopped by 09:58 UTC.\n\nPriya checked the database and found no data loss. We’re reviewing webhook logs to find out whether any deliveries were lost. Our next public update is due by 18:00 UTC today, October 20.\n\nWe’ll add a CI check to block migrations that drop indexes during business hours. We haven’t set a date for that work yet.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 10,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "7e39ea93b8e6e1f6d7e3648d9e73340214c41f49ec5d6ba1f14123ba78cc6c76",
+    "response": "**Merge blocker · `client/retry.go`**\n\nAlex, please fix the infinite loop in `retry()` before we merge. When `maxAttempts` is 0, `attempt` starts at 1 and never reaches 0, so `attempt != maxAttempts` stays true. `TestRetryZero` hangs until CI kills it after 10 minutes. Please handle the zero case and rerun the test. We cut the 3.2 release branch on Thursday.\n\n**Accessibility · Error banner**\n\nI tested the preview with VoiceOver. It didn’t announce the error when the new banner appeared. The banner is missing `role=\"alert\"`. Please add it and verify with VoiceOver that the error is announced when it appears.\n\n**Optional · `parseHeaders()`**\n\nCould you rename `tmp2` to describe the value it holds?\n"
+  },
+  {
+    "packet": "run53",
+    "id": 9,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "ee40121d7098c422c85ddaf88bf3e13964763bebb5b050f6bd3094c3b0f21f03",
+    "response": "### 1. README · Support\n\n> We’re working through a backlog of issues.\n\n### 2. CONTRIBUTING.md\n\n> Include tests with every pull request. We reject pull requests without tests. Last month, changes without tests broke `main` twice.\n\n### 3. README · Status\n\n> We had a problem with the hosted demo last night. We’re sorry for the disruption.\n\n### 4. API docs\n\n> `List()` can return results in any order. Close the `Client` when you’re done.\n\n### 5. docs/protocol.md\n\nKeep the RFC 2119 requirements unchanged.\n\n> A client SHALL retry a request at most 3 times. Servers are REQUIRED to include the `Retry-After` header in 503 responses.\n\n### 6. docs/terms.md\n\nKeep the wording your lawyer supplied. Leave `LICENSE` unchanged too.\n\n### Before publishing\n\n- Confirm the support contact and how to reach them. Commit history doesn’t establish who handles support.\n- Replace “last night” with the incident date. Add the impact and current status when you can confirm them. If the note will be out of date by release, leave it out of the README.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 7,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "d7bd8256ac6731699fe3d10c64e7b207b8d24f40d3c1c575bdae95b57b5ac1aa",
+    "response": "## Limits and data retention\n\n### How long Tracewell keeps your data\n\n| Data type | Retention period |\n| --- | ---: |\n| Events | 90 days |\n| Session replays | 30 days |\n| Audit logs | 400 days |\n\nRetention periods can change.\n\n### Event ingestion\n\nEach project can send up to **1,000 events per minute**. Tracewell drops events over that limit. Check the project’s **Dropped events** chart to see how many events it dropped.\n\nThe Ingestion Protocol uses RFC 2119 keywords. Clients MUST send the `X-Tracewell-Key` header with every request.\n\n### Exports\n\n`tw export` exports events and issues as JSON. It skips session replays and attachments larger than 25 MB.\n\n### SDK support\n\nWe support the Python, Go, and JavaScript SDKs. The community maintains the Ruby SDK, which our support team doesn’t cover.\n\n### Generated files\n\nEdit the source files in `proto/*.proto`. On every build, `twgen` regenerates the files under `gen/` and overwrites any changes you made there. You can recognize generated files by their first line.\n\n```go\n// Code generated by twgen. DO NOT EDIT.\n```\n"
+  },
+  {
+    "packet": "run53",
+    "id": 3,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "83d17a97374345ee9f8228a284b781cea40dd178055c02bdb1719af69ca0eabf",
+    "response": "## About the team\n\nWe’re six engineers building Tally, an open-source time-series database written in Go and licensed under Apache 2.0. Our founders ran a metrics pipeline at a payments company. They started Tally when the databases they tried couldn’t handle the query load. Three maintainers review every pull request.\n\nWe’re fully remote. All six of us work in time zones from UTC−1 to UTC+3, and we hire only in that range. Hiring starts with a 30-minute call, followed by a paid four-hour take-home task (€300) and a one-hour review with two engineers.\n"
+  },
+  {
+    "packet": "run53",
+    "id": 2,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "3966c09ab765965ecec65c2bd28d38c9ac95b09e1430ef7ebf8d533ed5ebacaf",
+    "response": "| Draft | Problem | Fix |\n| --- | --- | --- |\n| “We're thrilled to announce the long-awaited Forge 3.0, a major milestone in our journey!” | This describes the team’s feelings and assumes readers have been waiting. | Lead with the new build cache and `forge watch`. Put upgrade requirements immediately after that. |\n| “Nowadays, nobody has time to wait for builds” | The generalization tells readers nothing about this release. | Cut it. |\n| “takes build performance to the next level” | There’s no benchmark to support a performance claim. | Remove the claim. If speed is the main story, time repeated builds of the same project on the same machine with and without a populated cache. Publish the setup and timings. |\n| “At the end of the day, caching is a double-edged sword.” | Two clichés hint at a drawback the post never explains. | Cut the sentence. Only describe a trade-off if you can document one. |\n| “repeated builds get faster as if by magic” | This promises a speedup without evidence or an explanation. | End the sentence after `.cache/forge/`. The cache location is useful on its own. |\n| “delves into your project and rebuilds on every change” | “Delves” obscures what the command watches. The changelog confirms the command exists but doesn’t establish that every change triggers a rebuild. | Check `forge watch` help or test it. Name the changes that trigger a rebuild. Until then, just introduce the command. |\n| “In 2.x, the config lived in `.forgerc`” | An upgrade step is buried in the paragraph about watch mode. | Move the change under **Before you upgrade**. Tell users the new filename is `forge.config.json` and verify whether they need to convert the file before advising a rename. |\n| “Sooner or later, every team hits slow builds.” | Another unsupported generalization repeats the opening. | Cut it. |\n| “Upgrade today!” | This urges readers to act before they know what will break. | Point readers to the upgrade requirements first. |\n| “P.S. Forge 3.0 drops support for Node.js 16.” | Some users will miss a breaking change in a postscript. | Move this warning to **Before you upgrade**, alongside the config change. Tell Node.js 16 users to switch to a supported version first. |\n"
+  },
+  {
+    "packet": "run53",
+    "id": 1,
+    "variant": "short",
+    "repeat": 5,
+    "sha256": "0bff243b343a24973d738cee61573f03c6f4f1401e69dd2ef8df664a3ba67381",
+    "response": "# logship\n\nlogship is a Rust CLI that tails log files and sends them to Loki, Elasticsearch, or S3. Version 2.0 added support for OpenTelemetry traces.\n\nQuestions? Ask in GitHub Discussions.\n"
   }
 ]

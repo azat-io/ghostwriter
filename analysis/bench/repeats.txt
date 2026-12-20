@@ -14,3 +14,11 @@ none editor {'LLL': [4, 5, 7, 13, 19, 22, 25, 31, 32, 34, 35, 36], 'LLW': [3, 16
 none veto {'LLL': [4, 5, 13, 19, 22, 25, 28, 32, 34, 35, 36], 'LLW': [3, 30], 'LWL': [2, 8], 'LWW': [1, 18], 'WLL': [15, 21, 31], 'WLW': [6, 9], 'WW=': [33], 'WWL': [24], 'WWW': [11, 12, 16, 17, 20, 23, 27], 'WWX': [10], 'XLW': [26], 'XWL': [14], 'XWW': [29], 'XXX': [7]}
 short editor {'=LL': [21], 'L=L': [8], 'LL=': [35], 'LLL': [3, 5, 7, 13, 20, 22, 28, 30, 32, 34, 36], 'LLW': [11, 18], 'LWL': [2, 9, 12, 14, 17, 24, 31], 'LWW': [16, 25], 'LXL': [26], 'WLL': [4, 6, 19], 'WLW': [1], 'WW=': [27], 'WWL': [33], 'WWW': [10, 15, 23], 'XLW': [29]}
 short veto {'=LL': [21], 'L=L': [8], 'LL=': [35], 'LLL': [3, 5, 13, 20, 22, 28, 30, 32, 34, 36], 'LLW': [1, 11, 18], 'LWL': [2, 12, 17, 24], 'LWW': [25], 'LXX': [7], 'WLL': [4, 6, 19], 'WW=': [27], 'WWL': [9, 31, 33], 'WWW': [15, 16, 23], 'WWX': [10], 'XLW': [29], 'XWL': [14], 'XXW': [26]}
+none editor difference, p2.5, p97.5 -0.185 -0.439 0.088
+none veto difference, p2.5, p97.5 -0.074 -0.348 0.213
+none admission difference, p2.5, p97.5 0.157 0.029 0.292
+none checks difference, p2.5, p97.5 0.266 0.193 0.332
+short editor difference, p2.5, p97.5 -0.352 -0.568 -0.118
+short veto difference, p2.5, p97.5 -0.269 -0.505 0.0
+short admission difference, p2.5, p97.5 0.083 -0.053 0.225
+short checks difference, p2.5, p97.5 0.222 0.145 0.287

@@ -9,8 +9,12 @@ D=$(mktemp -d)
 git archive "$REF" analysis | tar -x -C "$D"
 A="$D/analysis"
 python3 -B "$A/tools/check.py"
+python3 -B "$A/tools/inventory.py"
 python3 -B "$A/bench/score.py" "$D/rebuilt"
-for name in results.md tasks.csv genre.csv set.csv; do
+python3 -B "$A/bench/sensitivity.py" > "$D/rebuilt/sensitivity.txt"
+python3 -B "$A/bench/repeats.py" "$D/rebuilt" > "$D/rebuilt/repeats.txt"
+python3 -B "$A/bench/unstable.py" "$D/rebuilt" > "$D/rebuilt/unstable.txt"
+for name in results.md tasks.csv genre.csv set.csv sensitivity.txt repeats.csv repeats.txt unstable.csv unstable.txt; do
   git diff --no-index --exit-code --ignore-cr-at-eol "$A/bench/$name" "$D/rebuilt/$name"
 done
 for patch in "$A"/experiments/*.patch "$A/bench/simulator/mutant.patch"; do
@@ -19,6 +23,8 @@ done
 ```
 
 Запуск только читает Git и содержимое распакованного отчёта. Таблицы создаются в отдельной папке. Код 0 означает, что проверки прошли. Разница LF и CRLF разрешена только при сравнении таблиц из-за нормализации Git. Флаг `-B` исключает служебный кеш Python внутри проверяемых материалов. Повтор одной серии с имитатором описан в [разделе о раннере](../bench/simulator/README.md). Демонстрационный патч намеренно нарушает поведение при восстановлении.
+
+[Инвентаризация](inventory.py) сверяет хеши всех ответов, уникальность ключей и наличие публикаций читателя в оригиналах. Она считает сессии и слова, не оценивает смысл и стоимость API.
 
 ## Что проверяет check.py
 

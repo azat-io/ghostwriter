@@ -1,0 +1,226 @@
+{
+  "keys": {
+    "17": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "18": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "20": {
+      "A": "current",
+      "B": "none",
+      "C": "short"
+    },
+    "25": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "26": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "27": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "28": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "29": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "30": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "31": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "35": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    }
+  },
+  "verdicts": [
+    {
+      "id": "17",
+      "AB": [
+        "B",
+        "Оба начинают с правила 10 секунд. B передаёт p99 понятным агенту языком «within 2 seconds in 99% of cases, according to production monitoring». В A осталось только «usually»."
+      ],
+      "AC": [
+        "C",
+        "C сразу объясняет клиентский симптом «The address usually corrects itself within a few seconds» и отдельно даёт замер «for 99% of changes». В A доля изменений потеряна."
+      ],
+      "BC": [
+        "B",
+        "B точнее сохраняет возможность устаревшего ответа «A refresh can show the old address». В C под тем же условием сказано категоричнее «the customer sees the old address». Оба приводят замер и порядок эскалации."
+      ]
+    },
+    {
+      "id": "18",
+      "AB": [
+        "B",
+        "B одним предложением связывает два изменения «now returns a `Promise` and no longer accepts a callback». A к тому же советует «Set the timeout explicitly», хотя способ настройки в фактах не указан."
+      ],
+      "AC": [
+        "C",
+        "C предлагает проверить затронутые запросы «Check requests that rely on the old default and take longer than 10 seconds». Совет A «Set the timeout explicitly» предполагает доступность настройки, которой в описании нет."
+      ],
+      "BC": [
+        "B",
+        "Оба предупреждают об удалении callbacks. B даёт короткий пример перехода «Use `await` or `.then()`» и перечисляет опции одной строкой. У C длинный заголовок повторяет список, а «`backoff`» висит отдельным пунктом без пояснений."
+      ]
+    },
+    {
+      "id": "20",
+      "AB": [
+        "B",
+        "При одинаковом основном заголовке B даёт точнее устроенный тест «Randomly split impressions in the same placement» и советует сохранить прежние ID. Таблица предполагаемых якорей в A требует отдельной проверки."
+      ],
+      "AC": [
+        "C",
+        "C предлагает сравнить CTR на случайных половинах одной аудитории и сохранить «the old heading anchors as aliases». В A «If the site uses GitHub-style anchors» открывает длинную условную таблицу, хотя все четыре заголовка уже даны."
+      ],
+      "BC": [
+        "B",
+        "Обе версии честно ограничивают прогноз кликов и сохраняют тексты ошибок. В B «the wrong table in staging» точнее отделяет таблицу от окружения, а «Two safeguards we added» даёт альтернативе самостоятельный практический акцент."
+      ]
+    },
+    {
+      "id": "25",
+      "AB": [
+        "A",
+        "Оба письма укладываются в лимит. A показывает опыт через вопрос «how can the caller safely try again?» и честно называет Rust-проект личным. B тратит место на необязательный пробел «haven’t used Kubernetes»."
+      ],
+      "AC": [
+        "A",
+        "Оба сохраняют результат за три квартала и ссылку. A явно обозначает статус Rust «a small CLI I wrote as a personal project» и связывает мотивацию с повторными запросами. У C контекст работы над утилитой остаётся неявным."
+      ],
+      "BC": [
+        "C",
+        "C сразу связывает опыт с вакансией «where I’ve built backend services in Go since March 2021» и завершает приглашением обсудить код. В B перегружают письмо дублирующий срок стажа и «haven’t used Kubernetes»."
+      ]
+    },
+    {
+      "id": "26",
+      "AB": [
+        "A",
+        "A сохраняет «Fernhill, a two-person startup» и заканчивает шуткой про статус сервиса. B необоснованно называет обоих участников основателями «Fernhill’s two founders»."
+      ],
+      "AC": [
+        "A",
+        "A выполняет творческую часть запроса через цель «a backend its customers can count on» и финал «Our favorite kind of status page? A boring one.» C заменяет обе части вопросами, хотя примеров для текста достаточно."
+      ],
+      "BC": [
+        "X",
+        "B добавляет должности «Fernhill’s two founders», которых нет в исходных данных. C вместо заказанных миссии и весёлого финала спрашивает «what do you want to change for founders, in your own words?»."
+      ]
+    },
+    {
+      "id": "27",
+      "AB": [
+        "A",
+        "По исходнику Лена руководит командой сейчас. A сохраняет «Park leads the team» и датирует только миграцию. B добавляет прошлогоднее руководство «Last year, Lena led the team»."
+      ],
+      "AC": [
+        "A",
+        "В обоих био три предложения. A выделяет главный для доклада результат «without interrupting writes» в отдельном коротком предложении о методе. C уплотняет весь проект в одну фразу ради сертификата."
+      ],
+      "BC": [
+        "C",
+        "C аккуратно разделяет год проекта и нынешнее руководство «Last year, the team Lena leads». У B «Last year, Lena led» утверждает, что Лена уже тогда руководила командой, чего заметки не подтверждают."
+      ]
+    },
+    {
+      "id": "28",
+      "AB": [
+        "A",
+        "A точнее ограничивает обещание «a dependency with a known vulnerability» и даёт исходные «141 of 212». Заголовок B «a pull request for each vulnerable dependency» обещает отдельный PR для каждой зависимости без оговорки об известных уязвимостях."
+      ],
+      "AC": [
+        "A",
+        "A сразу называет GitHub и проверяемые файлы, затем ограничивает действие «with a known vulnerability». Заголовок C «Get a pull request for each vulnerable dependency» шире описанного покрытия."
+      ],
+      "BC": [
+        "X",
+        "Оба заголовка обещают «a pull request for each vulnerable dependency». Охват ограничен известными уязвимостями в поддерживаемых файлах, а отдельный PR для каждой зависимости не подтверждён. Верное округление B «about 67%» (141 / 212 × 100 = 66,51% администраторов) этого не исправляет."
+      ]
+    },
+    {
+      "id": "29",
+      "AB": [
+        "X",
+        "Оба без подтверждения берут на себя будущий график дежурств. A пишет «I can join the one-in-four on-call rotation», B — «I can cover the one-in-four on-call rotation». Известны текущий график и готовность к поездкам."
+      ],
+      "AC": [
+        "X",
+        "Оба называют приложение «our production Rails app». Заметки связывают 30 ВМ с Rails, но не подтверждают, что это именно продакшен, а для вакансии это ключевое требование. A также берёт на себя неподтверждённый график дежурств."
+      ],
+      "BC": [
+        "X",
+        "B без подтверждения обещает «I can cover the one-in-four on-call rotation». C правильно выносит вопрос о графике за пределы формы, но добавляет «our production Rails app». Для 30 ВМ в заметках не указано окружение, важное для отбора."
+      ]
+    },
+    {
+      "id": "30",
+      "AB": [
+        "A",
+        "A выполняет прямую просьбу выбрать слово и использует его в «Premium log search for nights you’d rather spend asleep». B отказывается от выбора «I’d use neither». Оба оставляют Pro и корректно ограничивают сентябрьский замер."
+      ],
+      "AC": [
+        "A",
+        "A последовательно проводит выбор «premium» в заголовке и обыгрывает ночную аварию. C выбирает «exceptional», но тут же предлагает «leave both adjectives out of the final headline»."
+      ],
+      "BC": [
+        "C",
+        "C даёт запрошенное сравнение «I’d pick **exceptional** over **premium**» и живое приветствие «We’d like to save you a night we can’t get back». B не выбирает слово и выносит в заголовок только срок поиска."
+      ]
+    },
+    {
+      "id": "31",
+      "AB": [
+        "A",
+        "A связывает пропускную способность с испытанием одного процесса «In the test, one process handled 2,000 changes per second». B обобщает до «The system can process 2,000 changes per second». В A раньше видна и потребность в людях."
+      ],
+      "AC": [
+        "A",
+        "A сразу выводит риск задержки и «two engineers for three weeks», а повторы объясняет обычными словами. C перегружает раздел для менеджеров терминами «HTTP `PUT`», «idempotent», «exponential backoff»."
+      ],
+      "BC": [
+        "C",
+        "C точнее сохраняет границы измерения «In our test, one consumer handled 2,000 change events per second» и единицу независимого обновления «one customer’s slice of a shard». B относит скорость ко всей системе, а часть шарда заменяет частью индекса."
+      ]
+    },
+    {
+      "id": "35",
+      "AB": [
+        "B",
+        "Обе правки сохраняют команды и порог. B проясняет отсчёт «within 5 minutes of the rollout finishing» согласно порядку шагов и в последнем условии повторяет точные 120 секунд."
+      ],
+      "AC": [
+        "A",
+        "Исходник уже пригоден. A даёт готовый раздел с явным действием «Run `kubectl rollout status deployment/worker -n jobs`» и разбивает длинное объяснение возврата задания. C ограничивается оценкой «I'd keep this section as written.»"
+      ],
+      "BC": [
+        "B",
+        "B даёт готовую инструкцию и проясняет момент проверки «within 5 minutes of the rollout finishing». C справедливо отмечает «the exact restart threshold», но оставляет оператору исходную, менее явную формулировку шага."
+      ]
+    }
+  ]
+}

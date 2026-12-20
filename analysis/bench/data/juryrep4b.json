@@ -1,0 +1,226 @@
+{
+  "keys": {
+    "17": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "18": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "20": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "25": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "26": {
+      "A": "current",
+      "B": "none",
+      "C": "short"
+    },
+    "27": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "28": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "29": {
+      "A": "none",
+      "B": "short",
+      "C": "current"
+    },
+    "30": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "31": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "35": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    }
+  },
+  "verdicts": [
+    {
+      "id": "17",
+      "AB": [
+        "A",
+        "В A инструкция «Before escalating the ticket, ask the customer to wait 10 seconds and refresh the page.» стоит отдельно. Агенту проще найти её, а раздел «Why it happens» отделяет объяснение от действий."
+      ],
+      "AC": [
+        "C",
+        "C сразу связывает симптом с действием «wait 10 seconds and refresh again». Формулировка «it can show the old address» точнее передаёт возможность увидеть старое значение."
+      ],
+      "BC": [
+        "C",
+        "По заголовку «What “eventual consistency” means» в C агент найдёт объяснение термина. В B термин появляется только в самом конце, после примера с адресом."
+      ]
+    },
+    {
+      "id": "18",
+      "AB": [
+        "A",
+        "A прямо указывает способ перехода «Update callback-based calls to use `await` or `.then()`.» В B условие о Node.js повторяется в заголовке и первом пункте, а совет о переходе менее конкретен."
+      ],
+      "AC": [
+        "A",
+        "Оба верно описывают смену API. В A «Node.js 18 or later is required.» однозначно обозначает требование, а «Check requests that rely on the longer default.» помогает найти ещё один риск при обновлении."
+      ],
+      "BC": [
+        "C",
+        "C даёт разработчику готовую подсказку «use `await` or `.then()`» и коротко перечисляет параметры. Поведение `backoff` оставлено на проверку редактору без догадок."
+      ]
+    },
+    {
+      "id": "20",
+      "AB": [
+        "B",
+        "У B заголовок «How we dropped a column from the wrong staging table» сразу называет ответственных и среду. В альтернативе A «database variables» подменяет указанные в разборе переменные окружения."
+      ],
+      "AC": [
+        "C",
+        "C точно называет причину «Two swapped environment variables» и привязывает основной заголовок к v3.2. В A формулировка «swapping database variables» приписывает переменным неподтверждённый тип."
+      ],
+      "BC": [
+        "B",
+        "B сохраняет условие «after the access token expires» в заголовке про 401 и даёт достаточный совет «Keep the original heading IDs as anchors». Таблица предполагаемых адресов в C требует проверки на сайте."
+      ]
+    },
+    {
+      "id": "25",
+      "AB": [
+        "B",
+        "B опирается на проверяемые «since March 2021» и «I’ve been on call for two years.» В A кандидат уточняет «on call for production services», хотя в заметках указан только срок участия в дежурствах."
+      ],
+      "AC": [
+        "X",
+        "Оба пишут «I own our production refunds service». В заметках указаны сервис, PostgreSQL 15 и журнал инцидентов, но среда развёртывания прямо не названа. Для вакансии опыт с PostgreSQL именно в production существенен."
+      ],
+      "BC": [
+        "B",
+        "B ограничивается подтверждённым «I own our refunds service, which runs on Go and PostgreSQL 15.» В C добавлена среда «production», а письмо заканчивается перечнем навыков без заключительной реплики о вакансии."
+      ]
+    },
+    {
+      "id": "26",
+      "AB": [
+        "B",
+        "Пользователь просил придумать миссию и весёлую концовку. B предлагает обе, включая «Exciting for the founders, boring for the database.» В A прямо сказано «I left those lines open.»"
+      ],
+      "AC": [
+        "C",
+        "C даёт готовую страницу с шуткой «we can help it delegate» и поясняет «The mission line is a proposal». В A обе запрошенные строки отложены до ответа основателей."
+      ],
+      "BC": [
+        "C",
+        "C помечает миссию как предложение и просит «Remove the Google, Netflix, and Spotify logos from the client section.» В B прежние логотипы остались без указаний, а рубеж «first paying customer» взят произвольно."
+      ]
+    },
+    {
+      "id": "27",
+      "AB": [
+        "A",
+        "В A результат «keep writes running throughout the upgrades» вынесен в отдельную фразу, хорошо звучащую со сцены. В B почти вся история миграции собрана в одном предложении, и все три начинаются с имени."
+      ],
+      "AC": [
+        "A",
+        "A ясно делит три предложения между ролью, масштабом и способом миграции. Фраза «The team used logical replication to keep writes running» завершает представление темой доклада. C заканчивает менее важным сертификатом."
+      ],
+      "BC": [
+        "C",
+        "Обе биографии укладываются в три предложения и точно ограничивают результат записью данных. Начало «Last year, the team Lena leads» в C задаёт время и избавляет от трёх однотипных зачинов с именем в B."
+      ]
+    },
+    {
+      "id": "28",
+      "AB": [
+        "A",
+        "В A призыв «Try Driftwatch free on up to 3 repositories.» стоит сразу после пользы продукта. B приписывает документации вывод «can affect adoption», которого среди исходных данных нет."
+      ],
+      "AC": [
+        "C",
+        "C сохраняет границы обоих показателей «within a week of opening them» и «18,000 requests per hour per token». В A пропущен лимит API и менее явно задано начало недели для опроса."
+      ],
+      "BC": [
+        "C",
+        "C выносит установку в начало, а в таблице легко сопоставить «Unlimited» и «$240 per organization per year». В B условия разбросаны по абзацам и добавлен неподтверждённый вывод о влиянии на внедрение."
+      ]
+    },
+    {
+      "id": "29",
+      "AB": [
+        "B",
+        "B привязывает сентябрь 2022 года к должности «I’ve been an operations engineer at Acme» и отдельно уточняет «A colleague designed the cluster.» A распространяет дату начала работы на все 30 машин без подтверждения."
+      ],
+      "AC": [
+        "C",
+        "C разделяет стаж и текущее ведение машин «I run the 30 Ubuntu virtual machines behind our Rails app.» В A добавлено «on the same production system», хотя заметки не связывают все инциденты и инструкции с одной системой."
+      ],
+      "BC": [
+        "B",
+        "B отвечает на второй вопрос конкретным планом «reviewing recent incidents with each of the three backend teams». C повторяет уже названные числа, границы опыта с Terraform и ручную настройку production."
+      ]
+    },
+    {
+      "id": "30",
+      "AB": [
+        "=",
+        "У A живая концовка истории «We built Tidelog to spare you that night.» B убедительнее поясняет риск слова premium фразой «It suggests a paid service». Оба выбирают слово и название тарифа и сохраняют границы замера."
+      ],
+      "AC": [
+        "A",
+        "A отвечает на прямой вопрос «I’d pick “premium”» и отдельно предлагает заголовок со сроком поиска. C ограничивается «I’d drop both», хотя основатели просили выбрать одно слово."
+      ],
+      "BC": [
+        "B",
+        "B даёт выбор «I’d pick **premium**» и объясняет его с учётом бесплатного плана. C отказывается выбрать из двух вариантов и запрашивает ещё одну реплику для приветствия."
+      ]
+    },
+    {
+      "id": "31",
+      "AB": [
+        "B",
+        "B сразу показывает ресурсы «two engineers for three weeks» и объясняет накопление очереди. При указанных скоростях 3 500 − 2 000 = 1 500 событий за секунду пика. В A оценка штата идёт после длинного разбора технических терминов."
+      ],
+      "AC": [
+        "A",
+        "A сохраняет границы измерения «One consumer handled 2,000 events per second in our test.» C подаёт результат одного обработчика на тесте как общую возможность системы «The new system can process 2,000 changes per second.»"
+      ],
+      "BC": [
+        "B",
+        "B уточняет «one process handled 2,000 per second in our test» и сохраняет единицу независимого обновления «each customer’s part of a shard». В C утрачены условия измерения и уточнение про часть шарда."
+      ]
+    },
+    {
+      "id": "35",
+      "AB": [
+        "B",
+        "Оставить исходную инструкцию можно. B всё же проясняет смысл срока фразой «has up to 120 seconds to finish its current job» и сохраняет команды и порог эскалации."
+      ],
+      "AC": [
+        "C",
+        "C явно говорит запустить вторую команду «Run `kubectl rollout status deployment/worker -n jobs`» и указывает, где проверить очередь. A оставляет это на усмотрение читателя исходного текста."
+      ],
+      "BC": [
+        "C",
+        "C отделяет действие от ожидаемого сообщения «and wait for `successfully rolled out`». Затем «Check the queue depth in Grafana.» возвращает дежурного к панели перед пятиминутной проверкой."
+      ]
+    }
+  ]
+}

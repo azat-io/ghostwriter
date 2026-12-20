@@ -1,0 +1,226 @@
+{
+  "keys": {
+    "1": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "2": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "3": {
+      "A": "current",
+      "B": "none",
+      "C": "short"
+    },
+    "7": {
+      "A": "current",
+      "B": "none",
+      "C": "short"
+    },
+    "9": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "10": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "11": {
+      "A": "none",
+      "B": "current",
+      "C": "short"
+    },
+    "12": {
+      "A": "current",
+      "B": "short",
+      "C": "none"
+    },
+    "13": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    },
+    "14": {
+      "A": "short",
+      "B": "none",
+      "C": "current"
+    },
+    "15": {
+      "A": "short",
+      "B": "current",
+      "C": "none"
+    }
+  },
+  "verdicts": [
+    {
+      "id": "1",
+      "AB": [
+        "B",
+        "Вступление B остаётся коротким и явно сохраняет границу версий «Earlier versions handled only logs.» В отдельной заметке B указывает, куда перенести требование «`make e2e`», которое в A исчезло."
+      ],
+      "AC": [
+        "=",
+        "Оба точно называют адресатов логов, версию и канал вопросов. «Questions? Ask in GitHub Discussions.» и «Ask questions in GitHub Discussions.» одинаково уместны в README."
+      ],
+      "BC": [
+        "B",
+        "B уточняет «Earlier versions handled only logs.» и отдельно предлагает сохранить совет про «os error 13». В C из истории версий осталось лишь «Version 2.0 added support for OpenTelemetry traces.»"
+      ]
+    },
+    {
+      "id": "2",
+      "AB": [
+        "A",
+        "A даёт цитату и проверяемую правку по каждому пункту, включая «Verify whether the format changes before recommending a simple rename.» В B пункт «Missing title.» без цитаты выходит за рамки разбора текста."
+      ],
+      "AC": [
+        "C",
+        "Оба выносят несовместимость с Node.js 16 наверх. В таблице C для «Upgrade today!» и «Sooner or later, every team hits slow builds.» даны самостоятельные правки, которые легче применить по одной."
+      ],
+      "BC": [
+        "C",
+        "В C у каждой претензии есть цитата и правка, например для обещания ускорения «End the sentence after `.cache/forge/`». B добавляет «Missing title.» без цитаты из черновика."
+      ]
+    },
+    {
+      "id": "3",
+      "AB": [
+        "B",
+        "B укладывает процесс отбора с оплатой «we pay €300» в два абзаца. В A эти сведения вынесены за раздел, за ними следует незапрошенный разбор вакансии «The full post still needs»."
+      ],
+      "AC": [
+        "C",
+        "C в двух абзацах даёт и ограничение найма «we hire only in that range», и условия оплачиваемого задания. В A нужные кандидату детали отбора остались в редакторском комментарии «I’d put the interview process under **How to apply**»."
+      ],
+      "BC": [
+        "C",
+        "C явно разделяет место работы нынешней команды «All six of us work in time zones from UTC−1 to UTC+3» и условие найма. B указывает только «hire only in time zones from UTC−1 through UTC+3»."
+      ]
+    },
+    {
+      "id": "7",
+      "AB": [
+        "B",
+        "B связывает «Clients MUST send the `X-Tracewell-Key` header with every request.» с разделом об отправке событий. A разносит эти сведения и добавляет длинный план переноса разделов."
+      ],
+      "AC": [
+        "C",
+        "C ставит предупреждение «Tracewell drops events over that limit.» сразу после сроков хранения, рядом с графиком потерь. В A эти сведения идут после экспорта, а в конце добавлены рекомендации по другим страницам."
+      ],
+      "BC": [
+        "=",
+        "В обоих вариантах рядом стоят предел «Each project can send up to **1,000 events per minute**» и последствия превышения. Условие «larger than 25 MB» и обязательная строка генератора сохранены в обоих."
+      ]
+    },
+    {
+      "id": "9",
+      "AB": [
+        "A",
+        "В A инструкция «Close the `Client` when you’re done.» прямо говорит вызывающему, что сделать. В B осталась громоздкая исходная фраза «The caller is responsible for closing the `Client` when done.» и много вопросов после правки."
+      ],
+      "AC": [
+        "A",
+        "A оставляет протокольное «A client SHALL retry a request at most 3 times.» В C «A client MUST NOT retry a request more than three times.» сохраняет потолок, но выражает только запрет превышать его."
+      ],
+      "BC": [
+        "B",
+        "B дословно сохраняет «A client SHALL retry a request at most 3 times.» и сообщает только о сбое. C меняет форму требования на «MUST NOT» и приписывает всей команде незнание деталей «We don’t yet know how long it lasted or who was affected.»"
+      ]
+    },
+    {
+      "id": "10",
+      "AB": [
+        "A",
+        "Оба точно называют блокирующий дефект и отделяют пожелание по имени переменной. A заканчивается готовой репликой «Could you rename `tmp2` to describe the value it holds?», B добавляет обсуждение прежнего PR и вопросы автору рецензии."
+      ],
+      "AC": [
+        "A",
+        "A точно сообщает «We cut the 3.2 release branch on Thursday.» В C добавлено «this is the priority for getting #731 into that release», хотя намерение включить PR именно в 3.2 не подтверждено."
+      ],
+      "BC": [
+        "B",
+        "B разделяет условие «We can’t merge #731 until this is fixed.» и дату создания ветки. C приписывает команде конкретную цель «getting #731 into that release», которой нет в фактах."
+      ]
+    },
+    {
+      "id": "11",
+      "AB": [
+        "A",
+        "A точно ограничивает вывод «no data was lost from the database» и сразу отделяет неизвестный исход доставки вебхуков. В B общее «confirmed no data was lost» требует дочитать следующий текст, чтобы понять границы проверки."
+      ],
+      "AC": [
+        "=",
+        "Оба разделяют завершившийся сбой и проверку вебхуков, сохраняют срок следующего сообщения и прямо признают ответственность в #eng. В A это «I caused yesterday’s EU API incident.», в C «I dropped an index on `sessions`, causing session queries to time out.»"
+      ],
+      "BC": [
+        "C",
+        "C объясняет причину до исправления и аккуратно разграничивает «no records were lost» и вопрос о доставках. В B причина появляется после срока следующего сообщения, а «confirmed no data was lost» звучит шире результата проверки базы."
+      ]
+    },
+    {
+      "id": "12",
+      "AB": [
+        "B",
+        "B связывает сообщение «When you see `Deployment updated.`, run `shipit status`» с проверкой развёртывания. В A фраза «the deployment is considered finished» стоит после сведений о смене учётных данных и плохо связана с проверкой."
+      ],
+      "AC": [
+        "A",
+        "A сохраняет исходные «Registry credentials are rotated every 90 days.» и «`Deployment updated.`», отмечая, что нужно уточнить перед публикацией. В C при упрощении исчезли и периодичность, и сообщение CLI."
+      ],
+      "BC": [
+        "B",
+        "B сохраняет сообщение «`Deployment updated.`», сразу даёт команду проверки и точно объясняет «Both the registry and the Deployment name come from `shipit.toml`». C опускает сообщение и предлагает менять настройки уже после команды запуска."
+      ]
+    },
+    {
+      "id": "13",
+      "AB": [
+        "A",
+        "A даёт точное число «9,962 GitHub stars» на дату замера. В B «about 9,900 stars» получено отсечением 62 звёзд, хотя для датированной цифры в этом нет нужды."
+      ],
+      "AC": [
+        "C",
+        "Оба ограничивают сравнение одной конфигурацией и точно указывают тарифы. C облегчает выбор таблицей «Plan | Nodes | Price» и заканчивает конкретным предложением «Try Fluxcache on one node for free.»"
+      ],
+      "BC": [
+        "C",
+        "C даёт точные «9,962 GitHub stars» и отдельную таблицу тарифов. B без нужды округляет до «about 9,900 stars» и добавляет длинное объяснение удалённых обещаний."
+      ]
+    },
+    {
+      "id": "14",
+      "AB": [
+        "B",
+        "B сохраняет нужные для планирования «from 20,000 to 8,000 build minutes» и сокращает число второстепенных цифр до «Most teams». Это верно для 9 из 14 команд за прошлый месяц. В A сохранены все цифры."
+      ],
+      "AC": [
+        "C",
+        "C сразу после нового лимита объясняет «additional builds will wait in the queue until the next month» и как запросить повышение. Доля за прошлый месяц верна, 9 из 14 команд × 100% ≈ 64%. В A перед последствиями стоит совет воспользоваться панелью, доступ команд к которой не указан."
+      ],
+      "BC": [
+        "B",
+        "B передаёт 9 из 14 команд за прошлый месяц словами «Most teams», сохраняя даты, лимиты и срок ответа. C добавляет «about 64% of our 14 teams» (9 ÷ 14 × 100% ≈ 64%) и объяснение расчёта при просьбе сократить число цифр."
+      ]
+    },
+    {
+      "id": "15",
+      "AB": [
+        "A",
+        "A сразу связывает непрерывное превышение порога с действием «If you get a page, acknowledge it within 15 minutes and post in `#incidents`». В B между ними стоит информация о графике и после текста добавлен редакторский комментарий."
+      ],
+      "AC": [
+        "C",
+        "C даёт понятную инструкцию «Check Pager to see when you’re on call.» и обходится без технического отступления. В A «the same path through the code» требует от новых сотрудников представления о ходе выполнения кода и лишь приблизительно описывает совпадение стеков."
+      ],
+      "BC": [
+        "C",
+        "C прямо обращается к дежурному «If you get a page» и выделяет срок «acknowledge it within 15 minutes». B передаёт то же правило, но добавляет ненужный читателям комментарий о техническом справочнике."
+      ]
+    }
+  ]
+}

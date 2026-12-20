@@ -36,7 +36,7 @@ facts beside it or in your reply. On a published page, such as docs, a public
 
 ## Воспроизведение и польза
 
-В dev 7 дано “at its sole discretion”. В current осталось “Tracewell may change these retention periods.” В заметке агент допускает возврат оговорки, но в публикации её уже нет. Второй и третий независимые повторы также теряют деталь («These periods can change»). Вторая редакция первой сессии отдельным повтором не считается. Само наличие юридической силы оценкой не установлено. У команды может быть обычная инструкция “We require a test to merge.” Её можно переписать яснее.
+В dev 7 дано “at its sole discretion”. В current осталось “Tracewell may change these retention periods.” В заметке агент допускает возврат оговорки, но в публикации её уже нет. Во 2-м и 3-м повторах встречается «These periods can change». В 4-м и 5-м снова «Tracewell may change these retention periods». Утрата оговорки в 5/5 публикаций. У Humanizer и Strunk в отдельной пробе на том же задании условие сохранилось. Вторая редакция первой сессии отдельным повтором не считается. Само наличие юридической силы оценкой не установлено. У команды может быть обычная инструкция “We require a test to merge.” Её можно переписать яснее.
 
 ## Материалы
 

@@ -51,3 +51,25 @@ for b in ['none','short']:
         paths=collections.defaultdict(list)
         for i in range(1,37):paths[''.join(vote((r,i,'current'),b)[j] for r in (1,2,3))].append(i)
         print(b,['editor','veto'][j],dict(sorted(paths.items())))
+
+# Sensitivity to the task mix. All ratings and repeats stay with their family.
+import random
+families=[{4,13,22,28,30},{11,32},{27,36},{25,29},{2,18,21},{1,9,33},{23,26}]
+families += [{i} for i in range(1,37) if i not in set.union(*families)]
+for b in ['none','short']:
+    for metric in ['editor','veto','admission','checks']:
+        def value(r,i):
+            a=(r,i,'current')
+            c=(r,i,b)
+            if metric=='admission':return int(admit(a))-int(admit(c))
+            if metric=='checks':
+                def rate(k):
+                    s=verdicts[k]['checks'].replace('?','')
+                    return s.count('1')/len(s)
+                return rate(a)-rate(c)
+            return {'W':1,'L':-1,'=':0,'X':0}[vote(a,b)[int(metric=='veto')]]
+        blocks=[(sum(value(r,i) for i in group for r in tags),len(group)*3) for group in families]
+        rng=random.Random(41207)
+        def avg(xs):return sum(x for x,n in xs)/sum(n for x,n in xs)
+        samples=sorted(avg(rng.choices(blocks,k=len(blocks))) for _ in range(5000))
+        print(b,metric,'difference, p2.5, p97.5',*(round(x,3) for x in (avg(blocks),samples[124],samples[4874])))

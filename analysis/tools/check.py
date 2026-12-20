@@ -146,6 +146,16 @@ def prompts():
         if re.search(r'[A-ZА-Я0-9]', ID.sub('', row[-1])) or (
                 not deps and row[-1].strip() not in ('—', '-', 'нет')):
             fail(index, f'не распознаны зависимости {task} → {row[-1]}')
+        if task in tasks:
+            prompt = texts[tasks[task]]
+            field = re.search(r'Зависимости — ([^.]+)\.', prompt)
+            if not field or set(ID.findall(field.group(1))) != set(deps):
+                fail(tasks[task], 'зависимости расходятся с индексом')
+            target = re.search(r'git show "\$AUDIT:analysis/([^"]+)"', prompt)
+            if not target or not (ROOT / target.group(1)).is_file():
+                fail(tasks[task], 'нет материала для git show')
+            if 'git fetch origin refs/heads/analysis/2026-12' not in prompt:
+                fail(tasks[task], 'отсутствует проверенная ветка анализа')
         graph[task] = set(deps)
     if not tasks or tasks.keys() - graph.keys():
         fail(index, f'индекс пуст или не покрывает {sorted(tasks.keys() - graph.keys())}')
