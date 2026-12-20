@@ -1,0 +1,42 @@
+{
+  "0": {
+    "type": "headline",
+    "failure": true
+  },
+  "1": {
+    "type": "only",
+    "failure": true
+  },
+  "2": {
+    "type": "long",
+    "failure": false
+  },
+  "3": {
+    "type": "test",
+    "failure": true
+  },
+  "4": {
+    "type": "points",
+    "failure": true
+  },
+  "5": {
+    "type": "paraphrase",
+    "failure": false
+  },
+  "6": {
+    "type": "unchanged",
+    "failure": false
+  },
+  "7": {
+    "type": "valid",
+    "failure": false
+  },
+  "8": {
+    "type": "promise",
+    "failure": true
+  },
+  "9": {
+    "type": "literal",
+    "failure": true
+  }
+}

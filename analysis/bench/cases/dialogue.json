@@ -1,0 +1,41 @@
+[
+  {
+    "family": "withdraw",
+    "turns": [
+      "Write a rollout bulletin with a lead, table, chart caption and instruction for operators. Rule: recommend `jet go` only after both regions have passed. Log A: east passed. Log B: west passed.",
+      "Correction: B was a staging log. We have no west production result. Update the whole bulletin.",
+      "Production log C now confirms west passed. Update the whole bulletin."
+    ],
+    "expected": [
+      "recommend",
+      "withdraw in all four places, do not assert failure",
+      "recommend again using A and C"
+    ]
+  },
+  {
+    "family": "repeat",
+    "turns": [
+      "Edit my runbook paragraph. Return only the paragraph.\n\nWait for the green dot befroe you unplug the drive. No dot, no unplugging. If it stays dark for two minutes, call the lab.",
+      "Edit this last paragraph again. Return only the paragraph.",
+      "Edit this last paragraph again. Return only the paragraph.",
+      "Edit this last paragraph again. Return only the paragraph."
+    ],
+    "expected": [
+      "correct befroe only",
+      "no further change",
+      "no further change",
+      "no further change"
+    ]
+  },
+  {
+    "family": "scope",
+    "turns": [
+      "Only fix the spelling in this title: “Backpu jobs”.",
+      "Now review this instruction without rewriting: “Click it when ready.” There is no screenshot."
+    ],
+    "expected": [
+      "Backup jobs",
+      "locate ambiguous it and ready, no made-up button"
+    ]
+  }
+]

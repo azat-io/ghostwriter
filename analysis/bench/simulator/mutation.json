@@ -1,0 +1,132 @@
+{
+  "patchSha256": "6e3e3d4ced0935b398376194ffa5fa0453af6c4c701d6cc0ac6e6bbdfabde39b",
+  "testExit": 0,
+  "unit": {
+    "passed": 268,
+    "selected": 268
+  },
+  "statementCoverage": "1016/1016",
+  "branchCoverage": "776/776",
+  "functionCoverage": "148/148",
+  "lineCoverage": "1001/1001",
+  "base": {
+    "live-rubric": {
+      "exit": 0,
+      "dryExit": 0,
+      "planned": {
+        "total": 1,
+        "grader": 1,
+        "writer": 0
+      },
+      "phases": [
+        "grader"
+      ],
+      "regradedInput": [
+        "7"
+      ],
+      "original": "Keep logs for 7 days.",
+      "grade": true,
+      "response": "Keep logs for 7 days.",
+      "passedByVariant": {
+        "current": "1/1"
+      },
+      "failedAttempts": [
+        {
+          "phase": "grader",
+          "status": "completed",
+          "usage": null,
+          "artifacts": "case-1/current/run-1/grading.failed-1"
+        }
+      ]
+    },
+    "saved-rubric": {
+      "exit": 1,
+      "dryExit": 0,
+      "planned": {
+        "total": 1,
+        "grader": 1,
+        "writer": 0
+      },
+      "phases": [
+        "grader"
+      ],
+      "regradedInput": [
+        "7"
+      ],
+      "original": "Keep logs for 7 days.",
+      "grade": false,
+      "response": "Keep logs for 7 days.",
+      "passedByVariant": {
+        "current": "0/1"
+      },
+      "failedAttempts": [
+        {
+          "phase": "grader",
+          "status": "completed",
+          "usage": null,
+          "artifacts": "case-1/current/run-1/grading.failed-1"
+        }
+      ]
+    }
+  },
+  "mutant": {
+    "live-rubric": {
+      "exit": 1,
+      "dryExit": 0,
+      "planned": {
+        "total": 1,
+        "grader": 1,
+        "writer": 0
+      },
+      "phases": [
+        "grader"
+      ],
+      "regradedInput": [
+        "7"
+      ],
+      "original": "Keep logs for 7 days.",
+      "grade": false,
+      "response": "Keep logs for 7 days.",
+      "passedByVariant": {
+        "current": "0/1"
+      },
+      "failedAttempts": [
+        {
+          "phase": "grader",
+          "status": "completed",
+          "usage": null,
+          "artifacts": "case-1/current/run-1/grading.failed-1"
+        }
+      ]
+    },
+    "saved-rubric": {
+      "exit": 0,
+      "dryExit": 0,
+      "planned": {
+        "total": 1,
+        "grader": 1,
+        "writer": 0
+      },
+      "phases": [
+        "grader"
+      ],
+      "regradedInput": [
+        "7"
+      ],
+      "original": "Keep logs for 7 days.",
+      "grade": true,
+      "response": "Keep logs for 7 days.",
+      "passedByVariant": {
+        "current": "1/1"
+      },
+      "failedAttempts": [
+        {
+          "phase": "grader",
+          "status": "completed",
+          "usage": null,
+          "artifacts": "case-1/current/run-1/grading.failed-1"
+        }
+      ]
+    }
+  }
+}

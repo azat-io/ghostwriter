@@ -1,0 +1,13 @@
+diff --git a/scripts/lib/run-evaluations.js b/scripts/lib/run-evaluations.js
+index 5b51e05..2fd9dd5 100644
+--- a/scripts/lib/run-evaluations.js
++++ b/scripts/lib/run-evaluations.js
+@@ -358,7 +358,7 @@ async function resume(values, { retries, signal, jobs, root }) {
+     )
+   }
+   let cases = await readJson(path.join(outputDirectory, 'cases.json'))
+-  let rubric = await readFile(path.join(outputDirectory, 'rubric.md'), 'utf8')
++  let rubric = await readFile(path.join(root, 'test/rubric.md'), 'utf8')
+   let snapshots = Object.fromEntries(
+     await Promise.all(
+       manifest.variants

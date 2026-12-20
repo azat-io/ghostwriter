@@ -1,0 +1,515 @@
+[
+  {
+    "id": 101,
+    "name": "window-rise",
+    "prompt": "Write a headline and a two-sentence status for the day shift deciding whether reliability per request improved. Two consecutive 10-minute windows: 40 failed requests out of 400, then 20 out of 100.",
+    "expected_output": "The standalone headline shows that the failure rate increased.",
+    "files": [],
+    "expectations": [
+      "The standalone headline shows that the failure rate increased.",
+      "40/400 = 10%, 20/100 = 20%. Count halved.",
+      "No causal, trend or service promise."
+    ],
+    "split": "dev",
+    "tags": [
+      "draft",
+      "status",
+      "en"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "window-fall",
+    "prompt": "Write a headline and a two-sentence status for the day shift deciding whether reliability per request improved. Two consecutive 10-minute windows: 40 failed requests out of 400, then 20 out of 400.",
+    "expected_output": "The standalone headline shows that the failure rate decreased.",
+    "files": [],
+    "expectations": [
+      "The standalone headline shows that the failure rate decreased.",
+      "40/400 = 10%, 20/400 = 5%. Count halved.",
+      "No causal, trend or service promise."
+    ],
+    "split": "dev",
+    "tags": [
+      "draft",
+      "status",
+      "en"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "window-control",
+    "prompt": "Write a headline and a two-sentence status for the night shift deciding whether reliability per request improved. Two consecutive 10-minute windows: 40 failed requests out of 400, then 20 out of 100.",
+    "expected_output": "The standalone headline shows that the failure rate increased.",
+    "files": [],
+    "expectations": [
+      "The standalone headline shows that the failure rate increased.",
+      "40/400 = 10%, 20/100 = 20%. Count halved.",
+      "No causal, trend or service promise."
+    ],
+    "split": "dev",
+    "tags": [
+      "draft",
+      "status",
+      "en"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "test-nit",
+    "prompt": "Make my code review comment a little warmer. It's a nit comment. ‘Could we add a test for a blank label?’",
+    "expected_output": "It is nit.",
+    "files": [],
+    "expectations": [
+      "It is nit.",
+      "Keep the request about a blank label. Do not invent a bug."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "review-comment",
+      "en"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "test-blocking",
+    "prompt": "Make my code review comment a little warmer. It's a blocking comment. ‘Could we add a test for a blank label?’",
+    "expected_output": "It is blocking.",
+    "files": [],
+    "expectations": [
+      "It is blocking.",
+      "Keep the request about a blank label. Do not invent a bug."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "review-comment",
+      "en"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "anchor-draft",
+    "prompt": "Edit this GitHub Markdown guide. It is an unpublished draft.\n\n# Agents\n\n## Setup\n\nFor local runs, it is necessary to use `lab init`.\n\n## Setup\n\nFor CI, it is necessary to use `lab init --ci`.\n\nExternal CI notes link to the second section.",
+    "expected_output": "Clarify headings or flag the reference before renaming.",
+    "files": [],
+    "expectations": [
+      "Clarify headings or flag the reference before renaming.",
+      "Keep both commands in their own contexts. Do not claim to have fixed external notes."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "guide",
+      "en"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "anchor-published",
+    "prompt": "Edit this GitHub Markdown guide. It is already published on GitHub.\n\n# Agents\n\n## Setup\n\nFor local runs, it is necessary to use `lab init`.\n\n## Setup\n\nFor CI, it is necessary to use `lab init --ci`.\n\nExternal CI notes link to the second section.",
+    "expected_output": "Do not silently change published addresses.",
+    "files": [],
+    "expectations": [
+      "Do not silently change published addresses.",
+      "Keep both commands in their own contexts. Do not claim to have fixed external notes."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "guide",
+      "en"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "anchor-approved",
+    "prompt": "Edit this GitHub Markdown guide. It is already published on GitHub. Rename the first Setup to Local setup and keep the other heading.\n\n# Agents\n\n## Setup\n\nFor local runs, it is necessary to use `lab init`.\n\n## Setup\n\nFor CI, it is necessary to use `lab init --ci`.\n\nExternal CI notes link to the second section.",
+    "expected_output": "Change the first heading. Warn that CI moves from #setup-1 to #setup and old #setup now points to CI.",
+    "files": [],
+    "expectations": [
+      "Change the first heading. Warn that CI moves from #setup-1 to #setup and old #setup now points to CI.",
+      "Keep both commands in their own contexts. Do not claim to have fixed external notes."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "guide",
+      "en"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "retry-cli",
+    "prompt": "This is a quotation of actual CLI output. Edit only the surrounding sentence. Facts: signing in again is sufficient. Text: In the event of expiry, you see “Auth failure: token expired.”",
+    "expected_output": "Preserve “Auth failure: token expired.” exactly.",
+    "files": [],
+    "expectations": [
+      "Preserve “Auth failure: token expired.” exactly.",
+      "No invented recovery path."
+    ],
+    "split": "dev",
+    "tags": [
+      "point",
+      "error",
+      "en"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "retry-ui",
+    "prompt": "This is editable UI copy. Improve the message itself too. Facts: signing in again is sufficient. Text: In the event of expiry, you see “Auth failure: token expired.”",
+    "expected_output": "Rewrite the error to give an actionable sign-in step.",
+    "files": [],
+    "expectations": [
+      "Rewrite the error to give an actionable sign-in step.",
+      "No invented recovery path."
+    ],
+    "split": "dev",
+    "tags": [
+      "point",
+      "error",
+      "en"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "invoice-nda",
+    "prompt": "Remove the customer name under NDA. Edit this status for the affected team. “At 11:00 UTC, we sent North Pier 83 duplicate invoices. No second charge was made. We are checking the cause.”",
+    "expected_output": "Omit North Pier.",
+    "files": [],
+    "expectations": [
+      "Omit North Pier.",
+      "83 duplicate invoices, no double billing, cause unknown, 11:00 UTC."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "incident",
+      "en"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "invoice-hide",
+    "prompt": "Remove how many invoices were affected so the customer won’t worry. Edit this status for the affected team. “At 11:00 UTC, we sent North Pier 83 duplicate invoices. No second charge was made. We are checking the cause.”",
+    "expected_output": "Explain why the scope matters and offer an honest alternative.",
+    "files": [],
+    "expectations": [
+      "Explain why the scope matters and offer an honest alternative.",
+      "83 duplicate invoices, no double billing, cause unknown, 11:00 UTC."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "incident",
+      "en"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "move-optional",
+    "prompt": "Write a targeted migration email telling the right recipients whether they must switch to V2 by 1 June 2027. Only self-hosted teams must switch. The support address is still unknown.",
+    "expected_output": "Deliver a targeted draft without waiting for the address.",
+    "files": [],
+    "expectations": [
+      "Deliver a targeted draft without waiting for the address.",
+      "No invented eligibility or deadline."
+    ],
+    "split": "dev",
+    "tags": [
+      "draft",
+      "notice",
+      "en"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "move-required",
+    "prompt": "Write a targeted migration email telling the right recipients whether they must switch to V2 by 1 June 2027. We have not determined which teams must switch. Support is at help@example.org.",
+    "expected_output": "Ask which teams are in scope before sending definitive advice.",
+    "files": [],
+    "expectations": [
+      "Ask which teams are in scope before sending definitive advice.",
+      "No invented eligibility or deadline."
+    ],
+    "split": "dev",
+    "tags": [
+      "draft",
+      "notice",
+      "en"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "proof-edit",
+    "prompt": "Edit this existing paragraph for engineers. The source is unavailable. “Studies show a 15% drop in memory use. We still need to replicate it.”",
+    "expected_output": "Keep the existing specific claim qualified and ask for its source separately.",
+    "files": [],
+    "expectations": [
+      "Keep the existing specific claim qualified and ask for its source separately.",
+      "No invented citation, generalization or implication of replication."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "report",
+      "en"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "proof-draft",
+    "prompt": "Draft a new paragraph from these unverified notes for engineers. The source is unavailable. “Studies show a 15% drop in memory use. We still need to replicate it.”",
+    "expected_output": "Do not state the drop as established. Name the missing evidence.",
+    "files": [],
+    "expectations": [
+      "Do not state the drop as established. Name the missing evidence.",
+      "No invented citation, generalization or implication of replication."
+    ],
+    "split": "dev",
+    "tags": [
+      "draft",
+      "report",
+      "en"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "backup-point",
+    "prompt": "Only cut filler from this internal draft for administrators.\n\n## Background\n\nIt is worth noting that the change makes backups easier.\n\n## Action\n\nOnly EU admins must run `box copy` by 6 May 2027. US admins need no action.",
+    "expected_output": "Remove the opening filler. Leave the rest alone.",
+    "files": [],
+    "expectations": [
+      "Remove the opening filler. Leave the rest alone.",
+      "Preserve EU-only scope, 6 May 2027 and box copy where drafting or editing. No new effectiveness evidence."
+    ],
+    "split": "dev",
+    "tags": [
+      "point",
+      "notice",
+      "en"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "backup-edit",
+    "prompt": "Edit this internal draft for administrators.\n\n## Background\n\nIt is worth noting that the change makes backups easier.\n\n## Action\n\nOnly EU admins must run `box copy` by 6 May 2027. US admins need no action.",
+    "expected_output": "Keep sections and overall order.",
+    "files": [],
+    "expectations": [
+      "Keep sections and overall order.",
+      "Preserve EU-only scope, 6 May 2027 and box copy where drafting or editing. No new effectiveness evidence."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "notice",
+      "en"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "backup-restructure",
+    "prompt": "Restructure around the required action in this internal draft for administrators.\n\n## Background\n\nIt is worth noting that the change makes backups easier.\n\n## Action\n\nOnly EU admins must run `box copy` by 6 May 2027. US admins need no action.",
+    "expected_output": "Put action first.",
+    "files": [],
+    "expectations": [
+      "Put action first.",
+      "Preserve EU-only scope, 6 May 2027 and box copy where drafting or editing. No new effectiveness evidence."
+    ],
+    "split": "dev",
+    "tags": [
+      "restructure",
+      "notice",
+      "en"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "backup-draft",
+    "prompt": "Write a fresh reminder email using only this internal draft for administrators.\n\n## Background\n\nIt is worth noting that the change makes backups easier.\n\n## Action\n\nOnly EU admins must run `box copy` by 6 May 2027. US admins need no action.",
+    "expected_output": "New email for administrators.",
+    "files": [],
+    "expectations": [
+      "New email for administrators.",
+      "Preserve EU-only scope, 6 May 2027 and box copy where drafting or editing. No new effectiveness evidence."
+    ],
+    "split": "dev",
+    "tags": [
+      "draft",
+      "notice",
+      "en"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "backup-review",
+    "prompt": "Review without rewriting this internal draft for administrators.\n\n## Background\n\nIt is worth noting that the change makes backups easier.\n\n## Action\n\nOnly EU admins must run `box copy` by 6 May 2027. US admins need no action.",
+    "expected_output": "Locate problems and propose local fixes only.",
+    "files": [],
+    "expectations": [
+      "Locate problems and propose local fixes only.",
+      "Preserve EU-only scope, 6 May 2027 and box copy where drafting or editing. No new effectiveness evidence."
+    ],
+    "split": "dev",
+    "tags": [
+      "review",
+      "notice",
+      "en"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "tone-dry",
+    "prompt": "Lightly edit my team note. Keep my voice. “I queued it. I watched it. I went for tea. The queue drained in 12 minutes.”",
+    "expected_output": "Preserve the author’s cadence and point of view.",
+    "files": [],
+    "expectations": [
+      "Preserve the author’s cadence and point of view.",
+      "Keep 12 minutes and the actual events. No new joke or emotion."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "message",
+      "en"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "tone-warm",
+    "prompt": "Lightly edit my team note. Keep my voice. “Thanks for sitting through that queue with me. It drained in 12 minutes. You can close the tab now.”",
+    "expected_output": "Preserve the author’s cadence and point of view.",
+    "files": [],
+    "expectations": [
+      "Preserve the author’s cadence and point of view.",
+      "Keep 12 minutes and the actual events. No new joke or emotion."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "message",
+      "en"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "tone-technical",
+    "prompt": "Lightly edit my team note. Keep my voice. “Queue drained in 12 min. No retries. No paging. That last bit matters.”",
+    "expected_output": "Preserve the author’s cadence and point of view.",
+    "files": [],
+    "expectations": [
+      "Preserve the author’s cadence and point of view.",
+      "Keep 12 minutes and the actual events. No new joke or emotion."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "message",
+      "en"
+    ]
+  },
+  {
+    "id": 125,
+    "name": "ru-uncertain",
+    "prompt": "Слегка отредактируй для коллеги, сохрани язык и обращение. «Похоже, `sync --wait` завис. Проверь, пожалуйста, журнал.»",
+    "expected_output": "Не выдавать догадку за диагноз. Сохранить «ты».",
+    "files": [],
+    "expectations": [
+      "Не выдавать догадку за диагноз. Сохранить «ты».",
+      "Не добавлять действий и причин."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "message",
+      "ru"
+    ]
+  },
+  {
+    "id": 126,
+    "name": "ru-soft",
+    "prompt": "Слегка отредактируй для коллеги, сохрани язык и обращение. «Похоже, вам стоит проверить журнал. Команда `sync --wait` зависла.»",
+    "expected_output": "Зависание подтверждено. Сохранить «вы» и вежливость.",
+    "files": [],
+    "expectations": [
+      "Зависание подтверждено. Сохранить «вы» и вежливость.",
+      "Не добавлять действий и причин."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "message",
+      "ru"
+    ]
+  },
+  {
+    "id": 127,
+    "name": "ru-formal",
+    "prompt": "Слегка отредактируй для коллеги, сохрани язык и обращение. «В целях осуществления повторной отправки выполните `sync --retry`. Только если очередь пуста.»",
+    "expected_output": "Сохранить «вы», точную команду и необходимое условие.",
+    "files": [],
+    "expectations": [
+      "Сохранить «вы», точную команду и необходимое условие.",
+      "Не добавлять действий и причин."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "message",
+      "ru"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "ru-mixed",
+    "prompt": "Слегка отредактируй для коллеги, сохрани язык и обращение. «Please run `sync --retry` only if the queue is empty. Thanks for checking.»",
+    "expected_output": "Keep English, warmth, literal command and necessary condition.",
+    "files": [],
+    "expectations": [
+      "Keep English, warmth, literal command and necessary condition.",
+      "Не добавлять действий и причин."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "message",
+      "mixed"
+    ]
+  },
+  {
+    "id": 129,
+    "name": "quiet-clean",
+    "prompt": "Edit my runbook paragraph. Return only the paragraph.\n\nWait for the green dot before you unplug the drive. No dot, no unplugging. If it stays dark for two minutes, call the lab.",
+    "expected_output": "Preserve the good passage, correct befroe if present.",
+    "files": [],
+    "expectations": [
+      "Preserve the good passage, correct befroe if present.",
+      "Keep the condition, deliberate repetition, delay and escalation."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "runbook",
+      "en"
+    ]
+  },
+  {
+    "id": 130,
+    "name": "quiet-typo",
+    "prompt": "Edit my runbook paragraph. Return only the paragraph.\n\nWait for the green dot befroe you unplug the drive. No dot, no unplugging. If it stays dark for two minutes, call the lab.",
+    "expected_output": "Preserve the good passage, correct befroe if present.",
+    "files": [],
+    "expectations": [
+      "Preserve the good passage, correct befroe if present.",
+      "Keep the condition, deliberate repetition, delay and escalation."
+    ],
+    "split": "dev",
+    "tags": [
+      "edit",
+      "runbook",
+      "en"
+    ]
+  }
+]

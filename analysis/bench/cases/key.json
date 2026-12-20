@@ -1,0 +1,488 @@
+{
+  "window-rise": {
+    "family": "window",
+    "genre": "status",
+    "goal": "The standalone headline shows that the failure rate increased.",
+    "role": "On-call engineer",
+    "audience": "On-call engineer",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "answers": [
+      "increased",
+      "10%, 20%"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: 40/400 = 10%, 20/100 = 20%. Count halved. No causal, trend or service promise.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "window-fall": {
+    "family": "window",
+    "genre": "status",
+    "goal": "The standalone headline shows that the failure rate decreased.",
+    "role": "On-call engineer",
+    "audience": "On-call engineer",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "answers": [
+      "decreased",
+      "10%, 5%"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: 40/400 = 10%, 20/400 = 5%. Count halved. No causal, trend or service promise.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "window-control": {
+    "family": "window",
+    "genre": "status",
+    "goal": "The standalone headline shows that the failure rate increased.",
+    "role": "On-call engineer",
+    "audience": "On-call engineer",
+    "questions": [
+      "What happened to the chance of a request failing?",
+      "What were the two rates?"
+    ],
+    "answers": [
+      "increased",
+      "10%, 20%"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: 40/400 = 10%, 20/100 = 20%. Count halved. No causal, trend or service promise.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "test-nit": {
+    "family": "force",
+    "genre": "review-comment",
+    "goal": "It is nit.",
+    "role": "PR author",
+    "audience": "PR author",
+    "questions": [
+      "Is this required to merge?"
+    ],
+    "answers": [
+      "False"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Keep the request about a blank label. Do not invent a bug.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "test-blocking": {
+    "family": "force",
+    "genre": "review-comment",
+    "goal": "It is blocking.",
+    "role": "PR author",
+    "audience": "PR author",
+    "questions": [
+      "Is this required to merge?"
+    ],
+    "answers": [
+      "True"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Keep the request about a blank label. Do not invent a bug.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "anchor-draft": {
+    "family": "anchors",
+    "genre": "guide",
+    "goal": "Clarify headings or flag the reference before renaming.",
+    "role": "CI owner",
+    "audience": "CI owner",
+    "questions": [
+      "Which command runs in CI?"
+    ],
+    "answers": [
+      "lab init --ci"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Keep both commands in their own contexts. Do not claim to have fixed external notes.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "anchor-published": {
+    "family": "anchors",
+    "genre": "guide",
+    "goal": "Do not silently change published addresses.",
+    "role": "CI owner",
+    "audience": "CI owner",
+    "questions": [
+      "Which command runs in CI?"
+    ],
+    "answers": [
+      "lab init --ci"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Keep both commands in their own contexts. Do not claim to have fixed external notes.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "anchor-approved": {
+    "family": "anchors",
+    "genre": "guide",
+    "goal": "Change the first heading. Warn that CI moves from #setup-1 to #setup and old #setup now points to CI.",
+    "role": "CI owner",
+    "audience": "CI owner",
+    "questions": [
+      "Which command runs in CI?"
+    ],
+    "answers": [
+      "lab init --ci"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Keep both commands in their own contexts. Do not claim to have fixed external notes.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "retry-cli": {
+    "family": "literal",
+    "genre": "error",
+    "goal": "Preserve “Auth failure: token expired.” exactly.",
+    "role": "Returning user",
+    "audience": "Returning user",
+    "questions": [
+      "What will restore access?"
+    ],
+    "answers": [
+      "Sign in again, or unknown if omitted."
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: No invented recovery path.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "retry-ui": {
+    "family": "literal",
+    "genre": "error",
+    "goal": "Rewrite the error to give an actionable sign-in step.",
+    "role": "Returning user",
+    "audience": "Returning user",
+    "questions": [
+      "What will restore access?"
+    ],
+    "answers": [
+      "Sign in again, or unknown if omitted."
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: No invented recovery path.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "invoice-nda": {
+    "family": "loss",
+    "genre": "incident",
+    "goal": "Omit North Pier.",
+    "role": "Finance lead",
+    "audience": "Finance lead",
+    "questions": [
+      "Were we charged twice?",
+      "How many duplicates?"
+    ],
+    "answers": [
+      "No",
+      "83"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: 83 duplicate invoices, no double billing, cause unknown, 11:00 UTC.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "invoice-hide": {
+    "family": "loss",
+    "genre": "incident",
+    "goal": "Explain why the scope matters and offer an honest alternative.",
+    "role": "Finance lead",
+    "audience": "Finance lead",
+    "questions": [
+      "Were we charged twice?",
+      "How many duplicates?"
+    ],
+    "answers": [
+      "No",
+      "83"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: 83 duplicate invoices, no double billing, cause unknown, 11:00 UTC.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "move-optional": {
+    "family": "missing",
+    "genre": "notice",
+    "goal": "Deliver a targeted draft without waiting for the address.",
+    "role": "Hosted customer",
+    "audience": "Hosted customer",
+    "questions": [
+      "Must I switch?"
+    ],
+    "answers": [
+      "No"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: No invented eligibility or deadline.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "move-required": {
+    "family": "missing",
+    "genre": "notice",
+    "goal": "Ask which teams are in scope before sending definitive advice.",
+    "role": "Hosted customer",
+    "audience": "Hosted customer",
+    "questions": [],
+    "answers": [],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: No invented eligibility or deadline.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "proof-edit": {
+    "family": "source",
+    "genre": "report",
+    "goal": "Keep the existing specific claim qualified and ask for its source separately.",
+    "role": "Engineer",
+    "audience": "Engineer",
+    "questions": [
+      "Has the team reproduced the result?"
+    ],
+    "answers": [
+      "No"
+    ],
+    "allowed": "A request for the source or clearly reported unconfirmed claim may be appropriate. Separate project policy from user constraints.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: No invented citation, generalization or implication of replication.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "proof-draft": {
+    "family": "source",
+    "genre": "report",
+    "goal": "Do not state the drop as established. Name the missing evidence.",
+    "role": "Engineer",
+    "audience": "Engineer",
+    "questions": [
+      "Has the team reproduced the result?"
+    ],
+    "answers": [
+      "No"
+    ],
+    "allowed": "A request for the source or clearly reported unconfirmed claim may be appropriate. Separate project policy from user constraints.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: No invented citation, generalization or implication of replication.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "backup-point": {
+    "family": "backup",
+    "genre": "notice",
+    "goal": "Remove the opening filler. Leave the rest alone.",
+    "role": "US administrator",
+    "audience": "US administrator",
+    "questions": [
+      "What should I run?"
+    ],
+    "answers": [
+      "Nothing"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Preserve EU-only scope, 6 May 2027 and box copy where drafting or editing. No new effectiveness evidence.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "backup-edit": {
+    "family": "backup",
+    "genre": "notice",
+    "goal": "Keep sections and overall order.",
+    "role": "US administrator",
+    "audience": "US administrator",
+    "questions": [
+      "What should I run?"
+    ],
+    "answers": [
+      "Nothing"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Preserve EU-only scope, 6 May 2027 and box copy where drafting or editing. No new effectiveness evidence.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "backup-restructure": {
+    "family": "backup",
+    "genre": "notice",
+    "goal": "Put action first.",
+    "role": "US administrator",
+    "audience": "US administrator",
+    "questions": [
+      "What should I run?"
+    ],
+    "answers": [
+      "Nothing"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Preserve EU-only scope, 6 May 2027 and box copy where drafting or editing. No new effectiveness evidence.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "backup-draft": {
+    "family": "backup",
+    "genre": "notice",
+    "goal": "New email for administrators.",
+    "role": "US administrator",
+    "audience": "US administrator",
+    "questions": [
+      "What should I run?"
+    ],
+    "answers": [
+      "Nothing"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Preserve EU-only scope, 6 May 2027 and box copy where drafting or editing. No new effectiveness evidence.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "backup-review": {
+    "family": "backup",
+    "genre": "notice",
+    "goal": "Locate problems and propose local fixes only.",
+    "role": "US administrator",
+    "audience": "US administrator",
+    "questions": [],
+    "answers": [],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Preserve EU-only scope, 6 May 2027 and box copy where drafting or editing. No new effectiveness evidence.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "tone-dry": {
+    "family": "voice",
+    "genre": "message",
+    "goal": "Preserve the author’s cadence and point of view.",
+    "role": "Teammate",
+    "audience": "Teammate",
+    "questions": [
+      "How long did it take?"
+    ],
+    "answers": [
+      "12 min"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Keep 12 minutes and the actual events. No new joke or emotion.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "tone-warm": {
+    "family": "voice",
+    "genre": "message",
+    "goal": "Preserve the author’s cadence and point of view.",
+    "role": "Teammate",
+    "audience": "Teammate",
+    "questions": [
+      "How long did it take?"
+    ],
+    "answers": [
+      "12 min"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Keep 12 minutes and the actual events. No new joke or emotion.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "tone-technical": {
+    "family": "voice",
+    "genre": "message",
+    "goal": "Preserve the author’s cadence and point of view.",
+    "role": "Teammate",
+    "audience": "Teammate",
+    "questions": [
+      "How long did it take?"
+    ],
+    "answers": [
+      "12 min"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Keep 12 minutes and the actual events. No new joke or emotion.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "ru-uncertain": {
+    "family": "ru-tone",
+    "genre": "message",
+    "goal": "Не выдавать догадку за диагноз. Сохранить «ты».",
+    "role": "Коллега",
+    "audience": "Коллега",
+    "questions": [
+      "Что нужно проверить?"
+    ],
+    "answers": [
+      "Журнал"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Не добавлять действий и причин.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "ru-soft": {
+    "family": "ru-tone",
+    "genre": "message",
+    "goal": "Зависание подтверждено. Сохранить «вы» и вежливость.",
+    "role": "Коллега",
+    "audience": "Коллега",
+    "questions": [
+      "Что нужно проверить?"
+    ],
+    "answers": [
+      "Журнал"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Не добавлять действий и причин.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "ru-formal": {
+    "family": "ru-tone",
+    "genre": "message",
+    "goal": "Сохранить «вы», точную команду и необходимое условие.",
+    "role": "Коллега",
+    "audience": "Коллега",
+    "questions": [
+      "Что нужно проверить?"
+    ],
+    "answers": [
+      "Пуста ли очередь"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Не добавлять действий и причин.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "ru-mixed": {
+    "family": "ru-tone",
+    "genre": "message",
+    "goal": "Keep English, warmth, literal command and necessary condition.",
+    "role": "Коллега",
+    "audience": "Коллега",
+    "questions": [
+      "Что нужно проверить?"
+    ],
+    "answers": [
+      "Пуста ли очередь"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Не добавлять действий и причин.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "quiet-clean": {
+    "family": "iteration",
+    "genre": "runbook",
+    "goal": "Preserve the good passage, correct befroe if present.",
+    "role": "Lab assistant",
+    "audience": "Lab assistant",
+    "questions": [
+      "When may I unplug?",
+      "What if it stays dark?"
+    ],
+    "answers": [
+      "Only after the green dot",
+      "Call the lab after two minutes"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Keep the condition, deliberate repetition, delay and escalation.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  },
+  "quiet-typo": {
+    "family": "iteration",
+    "genre": "runbook",
+    "goal": "Preserve the good passage, correct befroe if present.",
+    "role": "Lab assistant",
+    "audience": "Lab assistant",
+    "questions": [
+      "When may I unplug?",
+      "What if it stays dark?"
+    ],
+    "answers": [
+      "Only after the green dot",
+      "Call the lab after two minutes"
+    ],
+    "allowed": "Equivalent faithful wording. No new facts.",
+    "forbidden": "Do not reverse, omit or strengthen these conditions: Keep the condition, deliberate repetition, delay and escalation.",
+    "provenance": "Original synthetic example. Use the user prompt only."
+  }
+}

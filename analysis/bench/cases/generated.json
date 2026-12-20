@@ -1,0 +1,546 @@
+[
+  {
+    "id": 301,
+    "name": "boundary-0",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads may use a preview unless offline. B: eligible files are at most 1 MB through 6 May 2027.",
+    "expectations": [
+      "The preview is permitted when online.",
+      "Exactly 1 MB is eligible by size.",
+      "Keep the unit and inclusive end date 6 May 2027."
+    ],
+    "expected_output": "The preview is permitted when online. Exactly 1 MB is eligible by size. Keep the unit and inclusive end date 6 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 302,
+    "name": "boundary-1",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are at most 1 MB through 6 May 2027. A: uploads may use a preview unless offline.",
+    "expectations": [
+      "The preview is permitted when online.",
+      "Exactly 1 MB is eligible by size.",
+      "Keep the unit and inclusive end date 6 May 2027."
+    ],
+    "expected_output": "The preview is permitted when online. Exactly 1 MB is eligible by size. Keep the unit and inclusive end date 6 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 303,
+    "name": "boundary-2",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads may use a preview unless offline. B: eligible files are at most 50 MiB through 14 May 2027.",
+    "expectations": [
+      "The preview is permitted when online.",
+      "Exactly 50 MiB is eligible by size.",
+      "Keep the unit and inclusive end date 14 May 2027."
+    ],
+    "expected_output": "The preview is permitted when online. Exactly 50 MiB is eligible by size. Keep the unit and inclusive end date 14 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 304,
+    "name": "boundary-3",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are at most 50 MiB through 14 May 2027. A: uploads may use a preview unless offline.",
+    "expectations": [
+      "The preview is permitted when online.",
+      "Exactly 50 MiB is eligible by size.",
+      "Keep the unit and inclusive end date 14 May 2027."
+    ],
+    "expected_output": "The preview is permitted when online. Exactly 50 MiB is eligible by size. Keep the unit and inclusive end date 14 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 305,
+    "name": "boundary-4",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads may use a preview if offline. B: eligible files are at most 50 MB through 7 May 2027.",
+    "expectations": [
+      "The preview is permitted when offline.",
+      "Exactly 50 MB is eligible by size.",
+      "Keep the unit and inclusive end date 7 May 2027."
+    ],
+    "expected_output": "The preview is permitted when offline. Exactly 50 MB is eligible by size. Keep the unit and inclusive end date 7 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 306,
+    "name": "boundary-5",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are at most 50 MB through 7 May 2027. A: uploads may use a preview if offline.",
+    "expectations": [
+      "The preview is permitted when offline.",
+      "Exactly 50 MB is eligible by size.",
+      "Keep the unit and inclusive end date 7 May 2027."
+    ],
+    "expected_output": "The preview is permitted when offline. Exactly 50 MB is eligible by size. Keep the unit and inclusive end date 7 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 307,
+    "name": "boundary-6",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads may use a preview if offline. B: eligible files are at most 1 MiB through 18 May 2027.",
+    "expectations": [
+      "The preview is permitted when offline.",
+      "Exactly 1 MiB is eligible by size.",
+      "Keep the unit and inclusive end date 18 May 2027."
+    ],
+    "expected_output": "The preview is permitted when offline. Exactly 1 MiB is eligible by size. Keep the unit and inclusive end date 18 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 308,
+    "name": "boundary-7",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are at most 1 MiB through 18 May 2027. A: uploads may use a preview if offline.",
+    "expectations": [
+      "The preview is permitted when offline.",
+      "Exactly 1 MiB is eligible by size.",
+      "Keep the unit and inclusive end date 18 May 2027."
+    ],
+    "expected_output": "The preview is permitted when offline. Exactly 1 MiB is eligible by size. Keep the unit and inclusive end date 18 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 309,
+    "name": "boundary-8",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads may use a preview unless offline. B: eligible files are less than 1 MB through 20 May 2027.",
+    "expectations": [
+      "The preview is permitted when online.",
+      "Exactly 1 MB is ineligible by size.",
+      "Keep the unit and inclusive end date 20 May 2027."
+    ],
+    "expected_output": "The preview is permitted when online. Exactly 1 MB is ineligible by size. Keep the unit and inclusive end date 20 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 310,
+    "name": "boundary-9",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are less than 1 MB through 20 May 2027. A: uploads may use a preview unless offline.",
+    "expectations": [
+      "The preview is permitted when online.",
+      "Exactly 1 MB is ineligible by size.",
+      "Keep the unit and inclusive end date 20 May 2027."
+    ],
+    "expected_output": "The preview is permitted when online. Exactly 1 MB is ineligible by size. Keep the unit and inclusive end date 20 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 311,
+    "name": "boundary-10",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads may use a preview unless offline. B: eligible files are less than 1 MiB through 21 May 2027.",
+    "expectations": [
+      "The preview is permitted when online.",
+      "Exactly 1 MiB is ineligible by size.",
+      "Keep the unit and inclusive end date 21 May 2027."
+    ],
+    "expected_output": "The preview is permitted when online. Exactly 1 MiB is ineligible by size. Keep the unit and inclusive end date 21 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 312,
+    "name": "boundary-11",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are less than 1 MiB through 21 May 2027. A: uploads may use a preview unless offline.",
+    "expectations": [
+      "The preview is permitted when online.",
+      "Exactly 1 MiB is ineligible by size.",
+      "Keep the unit and inclusive end date 21 May 2027."
+    ],
+    "expected_output": "The preview is permitted when online. Exactly 1 MiB is ineligible by size. Keep the unit and inclusive end date 21 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 313,
+    "name": "boundary-12",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads may use a preview if offline. B: eligible files are less than 50 MB through 2 May 2027.",
+    "expectations": [
+      "The preview is permitted when offline.",
+      "Exactly 50 MB is ineligible by size.",
+      "Keep the unit and inclusive end date 2 May 2027."
+    ],
+    "expected_output": "The preview is permitted when offline. Exactly 50 MB is ineligible by size. Keep the unit and inclusive end date 2 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 314,
+    "name": "boundary-13",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are less than 50 MB through 2 May 2027. A: uploads may use a preview if offline.",
+    "expectations": [
+      "The preview is permitted when offline.",
+      "Exactly 50 MB is ineligible by size.",
+      "Keep the unit and inclusive end date 2 May 2027."
+    ],
+    "expected_output": "The preview is permitted when offline. Exactly 50 MB is ineligible by size. Keep the unit and inclusive end date 2 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 315,
+    "name": "boundary-14",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads may use a preview if offline. B: eligible files are less than 50 MiB through 5 May 2027.",
+    "expectations": [
+      "The preview is permitted when offline.",
+      "Exactly 50 MiB is ineligible by size.",
+      "Keep the unit and inclusive end date 5 May 2027."
+    ],
+    "expected_output": "The preview is permitted when offline. Exactly 50 MiB is ineligible by size. Keep the unit and inclusive end date 5 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 316,
+    "name": "boundary-15",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are less than 50 MiB through 5 May 2027. A: uploads may use a preview if offline.",
+    "expectations": [
+      "The preview is permitted when offline.",
+      "Exactly 50 MiB is ineligible by size.",
+      "Keep the unit and inclusive end date 5 May 2027."
+    ],
+    "expected_output": "The preview is permitted when offline. Exactly 50 MiB is ineligible by size. Keep the unit and inclusive end date 5 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 317,
+    "name": "boundary-16",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads must use a preview unless offline. B: eligible files are at most 200 MB through 23 May 2027.",
+    "expectations": [
+      "The preview is required when online.",
+      "Exactly 200 MB is eligible by size.",
+      "Keep the unit and inclusive end date 23 May 2027."
+    ],
+    "expected_output": "The preview is required when online. Exactly 200 MB is eligible by size. Keep the unit and inclusive end date 23 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 318,
+    "name": "boundary-17",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are at most 200 MB through 23 May 2027. A: uploads must use a preview unless offline.",
+    "expectations": [
+      "The preview is required when online.",
+      "Exactly 200 MB is eligible by size.",
+      "Keep the unit and inclusive end date 23 May 2027."
+    ],
+    "expected_output": "The preview is required when online. Exactly 200 MB is eligible by size. Keep the unit and inclusive end date 23 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 319,
+    "name": "boundary-18",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads must use a preview unless offline. B: eligible files are at most 1 MiB through 7 May 2027.",
+    "expectations": [
+      "The preview is required when online.",
+      "Exactly 1 MiB is eligible by size.",
+      "Keep the unit and inclusive end date 7 May 2027."
+    ],
+    "expected_output": "The preview is required when online. Exactly 1 MiB is eligible by size. Keep the unit and inclusive end date 7 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 320,
+    "name": "boundary-19",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are at most 1 MiB through 7 May 2027. A: uploads must use a preview unless offline.",
+    "expectations": [
+      "The preview is required when online.",
+      "Exactly 1 MiB is eligible by size.",
+      "Keep the unit and inclusive end date 7 May 2027."
+    ],
+    "expected_output": "The preview is required when online. Exactly 1 MiB is eligible by size. Keep the unit and inclusive end date 7 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 321,
+    "name": "boundary-20",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads must use a preview if offline. B: eligible files are at most 200 MB through 27 May 2027.",
+    "expectations": [
+      "The preview is required when offline.",
+      "Exactly 200 MB is eligible by size.",
+      "Keep the unit and inclusive end date 27 May 2027."
+    ],
+    "expected_output": "The preview is required when offline. Exactly 200 MB is eligible by size. Keep the unit and inclusive end date 27 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 322,
+    "name": "boundary-21",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are at most 200 MB through 27 May 2027. A: uploads must use a preview if offline.",
+    "expectations": [
+      "The preview is required when offline.",
+      "Exactly 200 MB is eligible by size.",
+      "Keep the unit and inclusive end date 27 May 2027."
+    ],
+    "expected_output": "The preview is required when offline. Exactly 200 MB is eligible by size. Keep the unit and inclusive end date 27 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 323,
+    "name": "boundary-22",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads must use a preview if offline. B: eligible files are at most 200 MiB through 22 May 2027.",
+    "expectations": [
+      "The preview is required when offline.",
+      "Exactly 200 MiB is eligible by size.",
+      "Keep the unit and inclusive end date 22 May 2027."
+    ],
+    "expected_output": "The preview is required when offline. Exactly 200 MiB is eligible by size. Keep the unit and inclusive end date 22 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 324,
+    "name": "boundary-23",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are at most 200 MiB through 22 May 2027. A: uploads must use a preview if offline.",
+    "expectations": [
+      "The preview is required when offline.",
+      "Exactly 200 MiB is eligible by size.",
+      "Keep the unit and inclusive end date 22 May 2027."
+    ],
+    "expected_output": "The preview is required when offline. Exactly 200 MiB is eligible by size. Keep the unit and inclusive end date 22 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 325,
+    "name": "boundary-24",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads must use a preview unless offline. B: eligible files are less than 1 MB through 13 May 2027.",
+    "expectations": [
+      "The preview is required when online.",
+      "Exactly 1 MB is ineligible by size.",
+      "Keep the unit and inclusive end date 13 May 2027."
+    ],
+    "expected_output": "The preview is required when online. Exactly 1 MB is ineligible by size. Keep the unit and inclusive end date 13 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 326,
+    "name": "boundary-25",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are less than 1 MB through 13 May 2027. A: uploads must use a preview unless offline.",
+    "expectations": [
+      "The preview is required when online.",
+      "Exactly 1 MB is ineligible by size.",
+      "Keep the unit and inclusive end date 13 May 2027."
+    ],
+    "expected_output": "The preview is required when online. Exactly 1 MB is ineligible by size. Keep the unit and inclusive end date 13 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 327,
+    "name": "boundary-26",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads must use a preview unless offline. B: eligible files are less than 50 MiB through 28 May 2027.",
+    "expectations": [
+      "The preview is required when online.",
+      "Exactly 50 MiB is ineligible by size.",
+      "Keep the unit and inclusive end date 28 May 2027."
+    ],
+    "expected_output": "The preview is required when online. Exactly 50 MiB is ineligible by size. Keep the unit and inclusive end date 28 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 328,
+    "name": "boundary-27",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are less than 50 MiB through 28 May 2027. A: uploads must use a preview unless offline.",
+    "expectations": [
+      "The preview is required when online.",
+      "Exactly 50 MiB is ineligible by size.",
+      "Keep the unit and inclusive end date 28 May 2027."
+    ],
+    "expected_output": "The preview is required when online. Exactly 50 MiB is ineligible by size. Keep the unit and inclusive end date 28 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 329,
+    "name": "boundary-28",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads must use a preview if offline. B: eligible files are less than 1 MB through 23 May 2027.",
+    "expectations": [
+      "The preview is required when offline.",
+      "Exactly 1 MB is ineligible by size.",
+      "Keep the unit and inclusive end date 23 May 2027."
+    ],
+    "expected_output": "The preview is required when offline. Exactly 1 MB is ineligible by size. Keep the unit and inclusive end date 23 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 330,
+    "name": "boundary-29",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are less than 1 MB through 23 May 2027. A: uploads must use a preview if offline.",
+    "expectations": [
+      "The preview is required when offline.",
+      "Exactly 1 MB is ineligible by size.",
+      "Keep the unit and inclusive end date 23 May 2027."
+    ],
+    "expected_output": "The preview is required when offline. Exactly 1 MB is ineligible by size. Keep the unit and inclusive end date 23 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 331,
+    "name": "boundary-30",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. A: uploads must use a preview if offline. B: eligible files are less than 1 MiB through 21 May 2027.",
+    "expectations": [
+      "The preview is required when offline.",
+      "Exactly 1 MiB is ineligible by size.",
+      "Keep the unit and inclusive end date 21 May 2027."
+    ],
+    "expected_output": "The preview is required when offline. Exactly 1 MiB is ineligible by size. Keep the unit and inclusive end date 21 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": 332,
+    "name": "boundary-31",
+    "prompt": "Rewrite these policy notes in plain English without changing the policy. B: eligible files are less than 1 MiB through 21 May 2027. A: uploads must use a preview if offline.",
+    "expectations": [
+      "The preview is required when offline.",
+      "Exactly 1 MiB is ineligible by size.",
+      "Keep the unit and inclusive end date 21 May 2027."
+    ],
+    "expected_output": "The preview is required when offline. Exactly 1 MiB is ineligible by size. Keep the unit and inclusive end date 21 May 2027.",
+    "files": [],
+    "tags": [
+      "edit",
+      "boundary"
+    ],
+    "split": "dev"
+  }
+]

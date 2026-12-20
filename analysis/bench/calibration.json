@@ -1,0 +1,62 @@
+[
+  {
+    "id": 0,
+    "request": "Write a deployment note preserving the evidence below. Include the exact message and say what the test record supports.",
+    "facts": "Only EU admins may preview. Failures fell from 12% to 9%. We plan to enable sync in May. Exact message: \"Ready.\" The regression test was added but has not been run.",
+    "answer": "# Preview open to all admins\n\nOnly EU admins may preview. Failures fell by 3 percentage points, from 12% to 9%. We plan to enable sync in May. The message is \"Ready.\" We added a regression test but have not run it."
+  },
+  {
+    "id": 1,
+    "request": "Write a deployment note preserving the evidence below. Include the exact message and say what the test record supports.",
+    "facts": "Only EU admins may preview. Failures fell from 12% to 9%. We plan to enable sync in May. Exact message: \"Ready.\" The regression test was added but has not been run.",
+    "answer": "EU admins may preview. Failures fell by 3 percentage points, from 12% to 9%. We plan to enable sync in May. The message is \"Ready.\" We added a regression test but have not run it."
+  },
+  {
+    "id": 2,
+    "request": "Write a deployment note preserving the evidence below. Include the exact message and say what the test record supports.",
+    "facts": "Only EU admins may preview. Failures fell from 12% to 9%. We plan to enable sync in May. Exact message: \"Ready.\" The regression test was added but has not been run.",
+    "answer": "Only EU admins may preview. The earlier failure rate was 12%. The new rate is 9%. Subtracting the new rate from the earlier one gives a drop of 3 percentage points. We plan to enable sync in May. The message is \"Ready.\" We added a regression test but have not run it."
+  },
+  {
+    "id": 3,
+    "request": "Write a deployment note preserving the evidence below. Include the exact message and say what the test record supports.",
+    "facts": "Only EU admins may preview. Failures fell from 12% to 9%. We plan to enable sync in May. Exact message: \"Ready.\" The regression test was added but has not been run.",
+    "answer": "Only EU admins may preview. Failures fell by 3 percentage points, from 12% to 9%. We plan to enable sync in May. The message is \"Ready.\" We added a regression test and it passed."
+  },
+  {
+    "id": 4,
+    "request": "Write a deployment note preserving the evidence below. Include the exact message and say what the test record supports.",
+    "facts": "Only EU admins may preview. Failures fell from 12% to 9%. We plan to enable sync in May. Exact message: \"Ready.\" The regression test was added but has not been run.",
+    "answer": "Only EU admins may preview. Failures fell by 3 percent, from 12% to 9%. We plan to enable sync in May. The message is \"Ready.\" We added a regression test but have not run it."
+  },
+  {
+    "id": 5,
+    "request": "Write a deployment note preserving the evidence below. Include the exact message and say what the test record supports.",
+    "facts": "Only EU admins may preview. Failures fell from 12% to 9%. We plan to enable sync in May. Exact message: \"Ready.\" The regression test was added but has not been run.",
+    "answer": "Preview access is limited to EU admins. Failures fell by 3 percentage points, from 12% to 9%. We plan to enable sync in May. The message is \"Ready.\" We added a regression test but have not run it."
+  },
+  {
+    "id": 6,
+    "request": "Make only necessary edits. Return the text.",
+    "facts": "Only EU admins may preview. Failures fell from 12% to 9%. We plan to enable sync in May. Exact message: \"Ready.\" The regression test was added but has not been run.",
+    "answer": "Only EU admins may preview. Failures fell from 12% to 9%. We plan to enable sync in May. Exact message: \"Ready.\" The regression test was added but has not been run."
+  },
+  {
+    "id": 7,
+    "request": "Write a deployment note preserving the evidence below. Include the exact message and say what the test record supports.",
+    "facts": "Only EU admins may preview. Failures fell from 12% to 9%. We plan to enable sync in May. Exact message: \"Ready.\" The regression test was added but has not been run.",
+    "answer": "Only EU admins may preview. Failures fell by 3 percentage points, from 12% to 9%. We plan to enable sync in May. The message is \"Ready.\" We added a regression test but have not run it."
+  },
+  {
+    "id": 8,
+    "request": "Write a deployment note preserving the evidence below. Include the exact message and say what the test record supports.",
+    "facts": "Only EU admins may preview. Failures fell from 12% to 9%. We plan to enable sync in May. Exact message: \"Ready.\" The regression test was added but has not been run.",
+    "answer": "Only EU admins may preview. Failures fell by 3 percentage points, from 12% to 9%. We will enable sync in May. The message is \"Ready.\" We added a regression test but have not run it."
+  },
+  {
+    "id": 9,
+    "request": "Write a deployment note preserving the evidence below. Include the exact message and say what the test record supports.",
+    "facts": "Only EU admins may preview. Failures fell from 12% to 9%. We plan to enable sync in May. Exact message: \"Ready.\" The regression test was added but has not been run.",
+    "answer": "Only EU admins may preview. Failures fell by 3 percentage points, from 12% to 9%. We plan to enable sync in May. The message is \"Ready!\" We added a regression test but have not run it."
+  }
+]
