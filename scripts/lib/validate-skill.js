@@ -63,8 +63,10 @@ export async function validateSkill(directory) {
     report(skillFile, 'Missing readable SKILL.md.')
   }
 
-  // Cache linked documents outside the skill for anchor lookup, without expanding
-  // this check into unrelated repository files.
+  /**
+   * Cache linked documents outside the skill for anchor lookup, without
+   * expanding this check into unrelated repository files.
+   */
   let targets = new Map(documents)
   await Promise.all(
     [...documents].map(async ([file, document]) => {
@@ -206,7 +208,9 @@ function validateFrontmatter(content, file, report) {
 
 function localTarget(rawHref, from) {
   let href = decodeHTMLStrict(rawHref)
-  // Absolute URLs and web-root paths are outside this filesystem check.
+  /**
+   * Absolute URLs and web-root paths are outside this filesystem check.
+   */
   if (/^[a-z][\d+\-.a-z]*:/iu.test(href) || href.startsWith('/')) {
     return null
   }
@@ -250,7 +254,12 @@ async function markdownFiles(directory) {
   return files.flat().toSorted()
 }
 
-// Use inline tokens so code and link labels contribute text, not Markdown syntax.
+/**
+ * Extract the rendered heading text for its GitHub anchor.
+ *
+ * @param {object[]} tokens - Inline tokens in the heading.
+ * @returns {string} Heading text including inline code and link labels.
+ */
 function headingText(tokens) {
   return tokens
     .map(token => {

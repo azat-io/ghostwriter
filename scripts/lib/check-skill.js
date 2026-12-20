@@ -1,6 +1,6 @@
 import { relative } from 'node:path'
 
-import { validateSkill } from './skill-validation.js'
+import { validateSkill } from './validate-skill.js'
 
 /**
  * Validate a skill directory and print the result.

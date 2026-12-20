@@ -43,8 +43,10 @@ export async function discoverHostSkills({ roots } = {}) {
     }),
   )
 
-  // Scan each physical directory once. Alias paths are expanded afterward, with
-  // a separate ancestor set so multiple aliases survive but cycles terminate.
+  /**
+   * Scan each physical directory once. Alias paths are expanded afterward, with
+   * a separate ancestor set so multiple aliases survive but cycles terminate.
+   */
   let visited = new Map()
   async function scan(directory) {
     if (visited.has(directory)) {

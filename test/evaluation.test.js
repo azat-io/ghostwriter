@@ -27,6 +27,7 @@ import {
   readSuite,
   summarize,
 } from '../scripts/lib/evaluation.js'
+import { suiteField } from './suite-field.js'
 
 vi.mock(import('node:fs/promises'), async importOriginal => {
   let actual = await importOriginal()
@@ -124,11 +125,6 @@ function checkTarget(grade, check) {
 function regressionSuite(cases) {
   // cspell:disable-next-line
   return { evals: cases }
-}
-
-// Suite files keep the skill-creator field names, which are snake_case.
-function suiteField(name, value) {
-  return Object.fromEntries([[name, value]])
 }
 
 describe('evaluation', () => {
@@ -881,7 +877,9 @@ describe('evaluation', () => {
         [{ output: skillOutput, exitCode: 0, command }],
         metadata,
       )
-      // Pairing the verdict with its command names the failing case.
+      /**
+       * Pairing the verdict with its command names the failing case.
+       */
       expect({ observed: result.observed, command }).toStrictEqual({
         observed: false,
         command,
@@ -899,7 +897,9 @@ describe('evaluation', () => {
         [{ output: skillOutput, exitCode: 0, command }],
         metadata,
       )
-      // Pairing the verdict with its command names the failing case.
+      /**
+       * Pairing the verdict with its command names the failing case.
+       */
       expect({ observed: result.observed, command }).toStrictEqual({
         observed: null,
         command,

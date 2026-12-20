@@ -5,6 +5,7 @@ import { join } from 'node:path'
 import { tmpdir } from 'node:os'
 
 import { checkFixtures } from '../scripts/lib/check-fixtures.js'
+import { suiteField } from './suite-field.js'
 
 async function fixtures({ regression, triggers }) {
   let directory = await mkdtemp(join(tmpdir(), 'check-fixtures-test-'))
@@ -66,11 +67,6 @@ function triggerQuery(id, label) {
 function regressionSuite(cases) {
   // cspell:disable-next-line
   return { evals: cases }
-}
-
-// Suite files keep the skill-creator field names, which are snake_case.
-function suiteField(name, value) {
-  return Object.fromEntries([[name, value]])
 }
 
 describe('check-fixtures', () => {

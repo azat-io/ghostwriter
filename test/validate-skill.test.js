@@ -3,13 +3,14 @@ import { onTestFinished, describe, expect, it, vi } from 'vitest'
 import { join } from 'node:path'
 import { tmpdir } from 'node:os'
 
-import { validateSkill } from '../scripts/lib/skill-validation.js'
+import { validateSkill } from '../scripts/lib/validate-skill.js'
 
 vi.mock(import('node:fs/promises'), async importOriginal => {
   let actual = await importOriginal()
   return { ...actual, readFile: vi.fn(actual.readFile) }
 })
 
+const GREEK_LETTERS = '\u{3B1}\u{3B2}'
 let frontmatter =
   '---\nname: example\ndescription: Edits technical text.\n---\n'
 
@@ -175,11 +176,11 @@ describe('validateSkill', () => {
     let skill = await fixture({
       'rules/example.md': [
         '[Encoded][target]',
-        '[Spaces](<nested/other rule.md#greek-\u{3B1}\u{3B2}>)',
-        '[With query](nested/other%20rule.md?raw=1#greek-\u{3B1}\u{3B2})',
+        `[Spaces](<nested/other rule.md#greek-${GREEK_LETTERS}>)`,
+        `[With query](nested/other%20rule.md?raw=1#greek-${GREEK_LETTERS})`,
         '[target]: nested/other%20rule.md#greek-%CE%B1%CE%B2',
       ].join('\n'),
-      'rules/nested/other rule.md': '# Greek \u{3B1}\u{3B2}\n',
+      'rules/nested/other rule.md': `# Greek ${GREEK_LETTERS}\n`,
     })
     expect((await validateSkill(skill)).errors).toStrictEqual([])
   })

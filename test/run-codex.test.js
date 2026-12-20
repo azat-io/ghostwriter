@@ -17,7 +17,7 @@ import { spawn } from 'node:child_process'
 import { join } from 'node:path'
 import { tmpdir } from 'node:os'
 
-import { detectCodexCLI, runCodex } from '../scripts/lib/codex-runner.js'
+import { detectCodexCLI, runCodex } from '../scripts/lib/run-codex.js'
 
 vi.mock(import('node:fs/promises'), async importOriginal => {
   let actual = await importOriginal()

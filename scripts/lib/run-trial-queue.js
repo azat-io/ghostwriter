@@ -69,7 +69,9 @@ export async function runTrialQueue({
       return
     }
     let trial = trials[next++]
-    // Each active trial gets its own signal, including its CLI preflight.
+    /**
+     * Each active trial gets its own signal, including its CLI preflight.
+     */
     let trialSignal = AbortSignal.any([controller.signal])
     let result
     try {
@@ -84,7 +86,9 @@ export async function runTrialQueue({
       stop(result.error || `Trial ended with ${result.status}.`)
     }
     await persistResult(trial, result)
-    // Each worker finishes and saves its trial before taking another.
+    /**
+     * Each worker finishes and saves its trial before taking another.
+     */
     await worker()
   }
   try {

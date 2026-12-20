@@ -28,9 +28,9 @@ import {
   readSuite,
   summarize,
 } from './evaluation.js'
-import { detectCodexCLI, runCodex } from './codex-runner.js'
-import { discoverHostSkills } from './host-skills.js'
-import { runTrialQueue } from './trial-queue.js'
+import { discoverHostSkills } from './discover-host-skills.js'
+import { detectCodexCLI, runCodex } from './run-codex.js'
+import { runTrialQueue } from './run-trial-queue.js'
 
 let projectRoot = fileURLToPath(new URL('../../', import.meta.url))
 let help = `Run Ghostwriter evaluations with Codex (model calls use your account).
@@ -259,7 +259,10 @@ export async function runEvaluations(
           variant === 'current' ?
             path.join(root, 'skills/ghostwriter')
           : path.resolve(values.baseline)
-        // Reject symlinks before copying, including the root of a supplied snapshot.
+        /**
+         * Reject symlinks before copying, including the root of a supplied
+         * snapshot.
+         */
         await fingerprint(source)
         let resolved = await realpath(source)
         let outputRelative = path.relative(resolved, outputDirectory)
@@ -302,7 +305,10 @@ export async function runEvaluations(
     snapshots,
     cli,
   })
-  // Expectations stay in the report. Only prompts and input files reach task workspaces.
+  /**
+   * Expectations stay in the report. Only prompts and input files reach task
+   * workspaces.
+   */
   await saveJson(path.join(outputDirectory, 'cases.json'), cases)
   await writeFile(path.join(outputDirectory, 'rubric.md'), rubric)
   return executeRun({
@@ -399,7 +405,9 @@ async function resume(values, { retries, signal, jobs, root }) {
     if (record?.status === 'completed') {
       return []
     }
-    // A finished writer response needs only a new grade.
+    /**
+     * A finished writer response needs only a new grade.
+     */
     let regrade =
       settings.grade &&
       ['grading_failed', 'aborted'].includes(record?.status) &&
@@ -695,7 +703,10 @@ async function executeTrial(trial, options) {
         error: previous.record.error,
         phase: 'grader',
       })
-      // Grade the saved writer response again instead of repeating the writer call.
+      /**
+       * Grade the saved writer response again instead of repeating the writer
+       * call.
+       */
       result = await gradeResult(
         {
           ...previous.record,
@@ -808,7 +819,9 @@ async function writeAndGrade(metadata, { variant, item }, context) {
     }
   }
   if (result.status === 'completed' && settings.grade) {
-    // GradeResult handles an abort itself, so the writer's response is kept.
+    /**
+     * `gradeResult` handles cancellation and keeps the writer's response.
+     */
     result = await gradeResult(result, item, context)
   }
   return result
@@ -842,7 +855,14 @@ async function readSnapshot(directory, label = directory) {
   return { sha256: await fingerprint(directory), path: directory, metadata }
 }
 
-// Moves a failed attempt to the first free `NAME.failed-N` beside it.
+/**
+ * Move a failed attempt to the next numbered `NAME.failed-N` directory.
+ *
+ * @param {string} directory - Trial or grading directory to move.
+ * @param {string} outputDirectory - Root of the evaluation results.
+ * @returns {Promise<string | null>} Relative path to the saved attempt, or null
+ *   if the directory was missing.
+ */
 async function setAside(directory, outputDirectory) {
   let parent = path.dirname(directory)
   let prefix = `${path.basename(directory)}.failed-`

@@ -18,6 +18,7 @@ import { fileURLToPath } from 'node:url'
 import { tmpdir } from 'node:os'
 
 import { runEvaluations } from '../scripts/lib/run-evaluations.js'
+import { suiteField } from './suite-field.js'
 
 const SCRIPT = fileURLToPath(
   new URL('../scripts/run-evaluations.js', import.meta.url),
@@ -27,7 +28,7 @@ const LIVE = { timeout: 30_000 }
 const OUTDATED =
   'Installed Codex CLI lacks required options/features: --output-schema.'
 
-async function fakeRuntime(mode = 'success', { input = null, root } = {}) {
+async function fakeRuntime({ mode = 'success', input = null, root } = {}) {
   let directory = await mkdtemp(join(tmpdir(), 'evaluation-jobs-'))
   onTestFinished(() => rm(directory, { recursive: true, force: true }))
   let binaries = join(directory, 'bin')
@@ -181,7 +182,9 @@ else {
   }
   return {
     async expectOffline(...created) {
-      // Offline commands must not invoke Codex or create result artifacts.
+      /**
+       * Offline commands must not invoke Codex or create result artifacts.
+       */
       expect((await readdir(directory)).toSorted()).toStrictEqual(
         ['bin', ...created].toSorted(),
       )
@@ -191,14 +194,14 @@ else {
         join(output, `case-${caseId}`, variant, `run-${repeat}`, 'result.json'),
       )
     },
-    resume(arguments_ = [], options = {}) {
-      return run(['--resume', output, ...arguments_], options)
-    },
-    start(arguments_ = [], options = {}) {
+    start(arguments_, options = {}) {
       return run([...defaults, ...arguments_], options)
     },
     startProcess(arguments_ = []) {
       return launch([...defaults, ...arguments_])
+    },
+    resume(arguments_ = []) {
+      return run(['--resume', output, ...arguments_])
     },
     printed() {
       return info.mock.calls.map(call => call.join(' '))
@@ -282,7 +285,9 @@ async function runOffline(arguments_) {
   })
   reportOnFailure(arguments_, () => result.stderr)
   expect(result.error).toBeUndefined()
-  // Offline commands must not invoke Codex or create result artifacts.
+  /**
+   * Offline commands must not invoke Codex or create result artifacts.
+   */
   await expect(readdir(directory)).resolves.toStrictEqual(['bin'])
   return result
 }
@@ -362,11 +367,6 @@ async function readJson(filename) {
   return JSON.parse(await readFile(filename, 'utf8'))
 }
 
-// Suite files use snake_case keys.
-function suiteField(name, value) {
-  return { [name]: value }
-}
-
 describe('run-evaluations', () => {
   it('cli help and listing work offline without generating artifacts', async () => {
     let help = await runOffline(['--help'])
@@ -390,7 +390,7 @@ describe('run-evaluations', () => {
     { name: 'no arguments', arguments_: [] },
     { arguments_: ['--help'], name: '--help' },
   ])('prints help for $name without model calls', async ({ arguments_ }) => {
-    let runtime = await fakeRuntime('offline')
+    let runtime = await fakeRuntime({ mode: 'offline' })
     await expect(runtime.run(arguments_)).resolves.toBe(0)
     expect(runtime.printed()).toHaveLength(1)
     expect(runtime.printed()[0]).toContain('--dry-run')
@@ -399,7 +399,7 @@ describe('run-evaluations', () => {
   })
 
   it('lists the cases of the chosen suite and split', async () => {
-    let runtime = await fakeRuntime('offline')
+    let runtime = await fakeRuntime({ mode: 'offline' })
     let triggers = await readJson(join(ROOT, 'test/fixtures/triggers.json'))
     let query = triggers.queries.find(item => item.id === 11)
     await expect(runtime.run(['--list'])).resolves.toBe(0)
@@ -422,7 +422,7 @@ describe('run-evaluations', () => {
   })
 
   it('a graded dry run counts both model calls and honors variants and repeats', async () => {
-    let runtime = await fakeRuntime('offline')
+    let runtime = await fakeRuntime({ mode: 'offline' })
     await expect(
       runtime.run([
         '--dry-run',
@@ -458,7 +458,7 @@ describe('run-evaluations', () => {
   })
 
   it('trigger dry runs omit the no-skill variant', async () => {
-    let runtime = await fakeRuntime('offline')
+    let runtime = await fakeRuntime({ mode: 'offline' })
     await expect(
       runtime.run([
         '--dry-run',
@@ -498,7 +498,7 @@ describe('run-evaluations', () => {
   ])(
     'a dry run with $arguments_ plans the $variants variants',
     async ({ arguments_, variants }) => {
-      let runtime = await fakeRuntime('offline')
+      let runtime = await fakeRuntime({ mode: 'offline' })
       await expect(
         runtime.run(['--dry-run', '--case', '1', ...arguments_]),
       ).resolves.toBe(0)
@@ -508,7 +508,7 @@ describe('run-evaluations', () => {
   )
 
   it('live runs require explicit case selection before probing Codex', async () => {
-    let runtime = await fakeRuntime('offline')
+    let runtime = await fakeRuntime({ mode: 'offline' })
     await expect(runtime.run(['--model', 'test-model'])).rejects.toThrow(
       'Select --case or --all before making model calls',
     )
@@ -516,7 +516,7 @@ describe('run-evaluations', () => {
   })
 
   it('rejects unknown cases and missing models without invoking Codex', async () => {
-    let runtime = await fakeRuntime('offline')
+    let runtime = await fakeRuntime({ mode: 'offline' })
     await expect(
       runtime.run(['--dry-run', '--case', 'missing-case']),
     ).rejects.toThrow('Unknown case in dev: missing-case')
@@ -530,7 +530,7 @@ describe('run-evaluations', () => {
   })
 
   it('requires an explicit live grader and accepts deliberate same-model grading', async () => {
-    let runtime = await fakeRuntime('offline')
+    let runtime = await fakeRuntime({ mode: 'offline' })
     await expect(
       runtime.run(['--case', '33', '--model', 'writer-model', '--grade']),
     ).rejects.toThrow('Choose an explicit --grader-model with --grade')
@@ -641,7 +641,7 @@ describe('run-evaluations', () => {
   ])(
     'rejects $arguments_ without model calls',
     async ({ arguments_, message }) => {
-      let runtime = await fakeRuntime('offline')
+      let runtime = await fakeRuntime({ mode: 'offline' })
       await expect(
         runtime.run(['--dry-run', '--case', '1', ...arguments_]),
       ).rejects.toThrow(message)
@@ -656,7 +656,7 @@ describe('run-evaluations', () => {
   ])(
     'resume refuses --$option because it reuses the saved settings',
     async ({ arguments_, option }) => {
-      let runtime = await fakeRuntime('offline')
+      let runtime = await fakeRuntime({ mode: 'offline' })
       await expect(runtime.resume(arguments_)).rejects.toThrow(
         `--resume reuses the saved settings; --${option} cannot change them`,
       )
@@ -665,7 +665,7 @@ describe('run-evaluations', () => {
   )
 
   it('resume of a missing results directory fails with the filesystem error', async () => {
-    let runtime = await fakeRuntime('offline')
+    let runtime = await fakeRuntime({ mode: 'offline' })
     await expect(runtime.resume(['--dry-run'])).rejects.toMatchObject({
       code: 'ENOENT',
     })
@@ -686,7 +686,7 @@ describe('run-evaluations', () => {
       name: 'a manifest without grader settings',
     },
   ])('resume refuses $name that predates --resume', async ({ manifest }) => {
-    let runtime = await fakeRuntime('offline')
+    let runtime = await fakeRuntime({ mode: 'offline' })
     await mkdir(runtime.output)
     await saveJson(join(runtime.output, 'manifest.json'), manifest)
     await expect(runtime.resume()).rejects.toThrow(
@@ -782,7 +782,7 @@ describe('run-evaluations', () => {
           ),
         ),
       ).resolves.toStrictEqual(records[0].grade)
-      await expect(runtime.start()).rejects.toMatchObject({ code: 'EEXIST' })
+      await expect(runtime.start([])).rejects.toMatchObject({ code: 'EEXIST' })
       await expect(runtime.calls()).resolves.toHaveLength(calls.length)
       await expect(
         readJson(join(runtime.output, 'summary.json')),
@@ -794,7 +794,7 @@ describe('run-evaluations', () => {
     'fatal infrastructure failure aborts in-flight trials and lists queued trials as skipped',
     LIVE,
     async () => {
-      let runtime = await fakeRuntime('failure')
+      let runtime = await fakeRuntime({ mode: 'failure' })
       await expect(runtime.start(['--retries', '0'])).resolves.toBe(1)
       let summary = await readJson(join(runtime.output, 'summary.json'))
       expect(summary.execution.started).toBe(2)
@@ -825,7 +825,7 @@ describe('run-evaluations', () => {
     'resume runs the trials an interrupted run skipped and sets aside the rest',
     LIVE,
     async () => {
-      let runtime = await fakeRuntime('failure')
+      let runtime = await fakeRuntime({ mode: 'failure' })
       await expect(runtime.start(['--retries', '0'])).resolves.toBe(1)
       let callsBefore = await runtime.calls()
       await runtime.setMode('success')
@@ -859,7 +859,7 @@ describe('run-evaluations', () => {
     'repeated failures of a trial are set aside under increasing attempt numbers',
     LIVE,
     async () => {
-      let runtime = await fakeRuntime('fail-last')
+      let runtime = await fakeRuntime({ mode: 'fail-last' })
       await expect(runtime.start(['--jobs', '1'])).resolves.toBe(1)
       let failed = await runtime.result(34, 'none', 2)
       expect(failed.status).toBe('failed')
@@ -900,7 +900,8 @@ describe('run-evaluations', () => {
     LIVE,
     async () => {
       let project = await projectRoot()
-      let runtime = await fakeRuntime('delete-input', {
+      let runtime = await fakeRuntime({
+        mode: 'delete-input',
         input: project.input,
         root: project.root,
       })
@@ -937,7 +938,7 @@ describe('run-evaluations', () => {
     'sigint saves every started trial and cleans scratch workspaces',
     LIVE,
     async () => {
-      let runtime = await fakeRuntime('hang')
+      let runtime = await fakeRuntime({ mode: 'hang' })
       let execution = runtime.startProcess()
       let calls = await waitForCalls(runtime.log)
       execution.child.kill('SIGINT')
@@ -966,7 +967,7 @@ describe('run-evaluations', () => {
     'a failed writer call and an invalid grade are retried once with their artifacts kept',
     LIVE,
     async () => {
-      let runtime = await fakeRuntime('flaky')
+      let runtime = await fakeRuntime({ mode: 'flaky' })
       await expect(
         runtime.start(['--grade', '--grader-model', 'grader']),
       ).resolves.toBe(0)
@@ -1014,7 +1015,7 @@ describe('run-evaluations', () => {
     'a failing grade exits with 1 after every trial completes',
     LIVE,
     async () => {
-      let runtime = await fakeRuntime('reject')
+      let runtime = await fakeRuntime({ mode: 'reject' })
       await expect(
         runtime.start(['--runs', '1', '--grade', '--grader-model', 'grader']),
       ).resolves.toBe(1)
@@ -1047,7 +1048,7 @@ describe('run-evaluations', () => {
     'trigger runs score observed skill reads against the expected activation',
     LIVE,
     async () => {
-      let runtime = await fakeRuntime('triggers')
+      let runtime = await fakeRuntime({ mode: 'triggers' })
       await expect(
         runtime.run([
           '--suite',
@@ -1115,7 +1116,7 @@ describe('run-evaluations', () => {
     'trigger runs whose observed reads all match exit with 0',
     LIVE,
     async () => {
-      let runtime = await fakeRuntime('triggers')
+      let runtime = await fakeRuntime({ mode: 'triggers' })
       await expect(
         runtime.run([
           '--suite',
@@ -1139,8 +1140,8 @@ describe('run-evaluations', () => {
     'an outdated Codex CLI stops new and resumed runs before any model call',
     LIVE,
     async () => {
-      let runtime = await fakeRuntime('outdated')
-      await expect(runtime.start()).rejects.toThrow(OUTDATED)
+      let runtime = await fakeRuntime({ mode: 'outdated' })
+      await expect(runtime.start([])).rejects.toThrow(OUTDATED)
       await expect(stat(runtime.output)).rejects.toMatchObject({
         code: 'ENOENT',
       })
@@ -1315,7 +1316,7 @@ describe('run-evaluations', () => {
     LIVE,
     async () => {
       let project = await projectRoot()
-      let runtime = await fakeRuntime('success', { root: project.root })
+      let runtime = await fakeRuntime({ root: project.root })
       let note = await readFile(project.input, 'utf8')
       await expect(
         runtime.run([
@@ -1365,7 +1366,8 @@ describe('run-evaluations', () => {
     LIVE,
     async () => {
       let project = await projectRoot()
-      let runtime = await fakeRuntime('delete-input', {
+      let runtime = await fakeRuntime({
+        mode: 'delete-input',
         input: project.input,
         root: project.root,
       })
@@ -1421,7 +1423,7 @@ describe('run-evaluations', () => {
     LIVE,
     async () => {
       let project = await projectRoot()
-      let runtime = await fakeRuntime('success', { root: project.root })
+      let runtime = await fakeRuntime({ root: project.root })
       await expect(
         runtime.run([
           '--case',
@@ -1454,7 +1456,7 @@ describe('run-evaluations', () => {
     'resume reruns only unfinished trials and keeps the failed attempt',
     LIVE,
     async () => {
-      let runtime = await fakeRuntime('fail-last')
+      let runtime = await fakeRuntime({ mode: 'fail-last' })
       await expect(
         runtime.start(['--jobs', '1', '--retries', '0']),
       ).resolves.toBe(1)
@@ -1540,7 +1542,7 @@ describe('run-evaluations', () => {
     'resume grades a saved writer response without calling the writer again',
     LIVE,
     async () => {
-      let runtime = await fakeRuntime('fail-last-grader')
+      let runtime = await fakeRuntime({ mode: 'fail-last-grader' })
       await expect(
         runtime.start([
           '--grade',
@@ -1580,7 +1582,7 @@ describe('run-evaluations', () => {
     'resume grades a response whose grading was interrupted',
     LIVE,
     async () => {
-      let runtime = await fakeRuntime('hang-grader')
+      let runtime = await fakeRuntime({ mode: 'hang-grader' })
       let controller = new AbortController()
       onTestFinished(() => controller.abort())
       let execution = runtime.start(

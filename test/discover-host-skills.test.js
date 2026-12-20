@@ -10,7 +10,7 @@ import { onTestFinished, describe, expect, it, vi } from 'vitest'
 import { join } from 'node:path'
 import { tmpdir } from 'node:os'
 
-import { discoverHostSkills } from '../scripts/lib/host-skills.js'
+import { discoverHostSkills } from '../scripts/lib/discover-host-skills.js'
 
 async function skill(directory) {
   await mkdir(directory, { recursive: true })

@@ -355,5 +355,5 @@ not open a public issue, and allow time for a fix before disclosure.
 
 ## Tips
 
-- `pnpm test` runs every `test:*` script with a regex run, `pnpm run /^test:/`,
-  which needs a pnpm version that supports it, such as pnpm 12.
+- `pnpm test` uses `pnpm run "/^test:/"` to run every `test:*` script. Keep the
+  double quotes so Windows preserves the `^` in the pattern.

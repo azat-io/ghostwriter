@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest'
 
-import { runTrialQueue } from '../scripts/lib/trial-queue.js'
+import { runTrialQueue } from '../scripts/lib/run-trial-queue.js'
 
 async function failFirstTrial(trial, signal) {
   if (trial === 1) {

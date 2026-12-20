@@ -75,7 +75,7 @@ else {
   let info = vi.spyOn(console, 'info').mockImplementation(() => {})
   onTestFinished(() => info.mockRestore())
   return {
-    start(arguments_ = [], options = {}) {
+    start(arguments_, options = {}) {
       return runEvaluations(
         [
           '--case',
@@ -118,7 +118,9 @@ async function failRename(suffix) {
   })
 }
 
-// Removes the target like rm does, then reports that removal failed.
+/**
+ * Removes the target like rm does, then reports that removal failed.
+ */
 async function failNextRm() {
   let actual = await vi.importActual('node:fs/promises')
   onTestFinished(() => vi.mocked(rm).mockReset())
@@ -154,7 +156,7 @@ describe('run-evaluations failures', () => {
     async () => {
       let runtime = await fakeRuntime()
       await failNextRm()
-      await expect(runtime.start()).resolves.toBe(1)
+      await expect(runtime.start([])).resolves.toBe(1)
       let record = await runtime.result(1)
       expect(record).toMatchObject({
         error: 'Workspace cleanup failed: EBUSY: resource busy or locked',
